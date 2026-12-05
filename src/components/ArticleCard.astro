@@ -1,0 +1,29 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href: string;
+  type?: string;
+}
+const { title, description, href, type = "guide" } = Astro.props;
+const labels: Record<string, string> = {
+  service: "包车服务",
+  commercial: "服务方案",
+  route: "路线",
+  guide: "户外指南",
+  "destination-guide": "目的地指南",
+  destination: "目的地",
+  informational: "交通指南",
+  scenario: "场景方案",
+};
+---
+
+<a class="card" href={href}>
+  <div class="stripe"></div>
+  <div class="card-body">
+    <span class="tag">{labels[type] || "户外交通"}</span>
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <span class="arrow">阅读全文 →</span>
+  </div>
+</a>

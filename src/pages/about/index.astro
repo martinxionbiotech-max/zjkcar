@@ -1,0 +1,39 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const title = "关于 ZJK Outdoor Transit";
+const description = "面向北京、张家口、崇礼、坝上与大同周边户外旅行的带司机交通规划，服务徒步、滑雪、露营、摄影和团队出行。";
+---
+
+<BaseLayout title={title} description={description} canonical="/about/">
+  <section class="page-hero">
+    <div class="shell">
+      <span class="kicker">About / Field office</span>
+      <h1>为户外行程做交通，<br />不是为城市通勤做租车。</h1>
+      <p>ZJK Outdoor Transit 关注北京及周边户外目的地的实际交通结构：山口、雪场、营地、徒步终点、装备和返程时间。</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <div class="article-grid">
+        <div class="prose">
+          <h2>我们解决什么问题</h2>
+          <p>户外旅行的交通难点往往不是“从北京到张家口”这段路，而是抵达之后：徒步起点能不能到、线性路线终点谁去接、雪板和露营装备怎么放、拍摄日出时司机能否等待、多人团队如何在返程时保持同一节奏。</p>
+          <p>我们把行程拆成四个部分：乘客与装备、起终点、活动时间窗口、备选方案。车辆和接送安排围绕这四件事确认，而不是先套一个固定套餐。</p>
+          <h2>服务区域</h2>
+          <p>北京、张家口、崇礼、张北、沽源、丰宁、草原天路、大同及周边山区、草原和雪场。跨区域路线与多日行程需要单独确认道路、停车、住宿和司机时间。</p>
+          <h2>适合谁</h2>
+          <p>徒步与登山小队、滑雪家庭和团队、露营与摄影出行、越野跑与骑行团队、需要多地点接驳的朋友或公司团队。具体车型、载客人数和装备空间按实际人数确认。</p>
+          <h2>边界</h2>
+          <p>路线开放状态、景区交通管制、天气和道路条件会影响行程。出发前应以当地官方公告和现场指引为准；车辆能到达的位置，不等于徒步路线允许进入。我们提供交通规划与带司机服务，不替代户外领队、保险或安全决策。</p>
+        </div>
+        <aside class="aside-card">
+          <span class="kicker">Plan with us</span>
+          <h2>把行程说清楚</h2>
+          <p>人数、装备、起终点、活动时长和返程时间，是确认车辆的基础。</p>
+          <a class="btn" href="/contact/">提交需求 →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

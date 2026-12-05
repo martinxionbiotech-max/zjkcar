@@ -1,0 +1,33 @@
+---
+const path = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const nav = [
+  ["服务", "/services/"],
+  ["路线", "/routes/"],
+  ["目的地", "/destinations/"],
+  ["指南", "/guides/"],
+  ["关于", "/about/"],
+];
+const active = (href: string) => path === href.replace(/\/+$/, "") || path.startsWith(href);
+---
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="ZJK Outdoor Transit 首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-type">ZJK<span>/</span>TRANSIT</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      {nav.map(([label, href]) => (
+        <a href={href} class={active(href) ? "active" : undefined}>{label}</a>
+      ))}
+    </nav>
+    <a class="header-action" href="/contact/">规划行程 <span aria-hidden="true">↗</span></a>
+    <details class="mobile-nav">
+      <summary aria-label="打开导航"><span></span><span></span></summary>
+      <div class="mobile-panel">
+        {nav.map(([label, href]) => <a href={href}>{label}</a>)}
+        <a class="mobile-cta" href="/contact/">规划行程</a>
+      </div>
+    </details>
+  </div>
+</header>

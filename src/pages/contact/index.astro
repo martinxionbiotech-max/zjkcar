@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const title = "提交户外行程需求";
+const description = "说明出发地、人数、装备、徒步起终点、活动时间和返程计划，获取北京及周边户外带司机交通方案。";
+---
+
+<BaseLayout title={title} description={description} canonical="/contact/">
+  <section class="page-hero">
+    <div class="shell">
+      <span class="kicker">Contact / Brief</span>
+      <h1>把行程说清楚，<br />车辆才有答案。</h1>
+      <p>请尽量写清出发地、人数、装备、活动路线、起点与终点、返程时间和是否需要多日等待。</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <div class="article-grid">
+        <div class="prose">
+          <h2>行程需求清单</h2>
+          <ul>
+            <li>出发地与集合地点</li>
+            <li>人数、行李数量与装备类型（雪具、帐篷、摄影器材、自行车等）</li>
+            <li>徒步/登山/滑雪的起点与终点，是否为线性穿越</li>
+            <li>活动日期、出发时间与预计结束时间</li>
+            <li>单日还是多日；是否需要跨城市或酒店接驳</li>
+            <li>返程目的地、返程时间与时间弹性</li>
+          </ul>
+          <h2>提交方式</h2>
+          <p>请把上述信息发送到 <a href="mailto:booking@zjkcar.com">booking@zjkcar.com</a>。如果已有路线轨迹、活动链接或住宿地址，也可以一并附上。</p>
+          <div class="callout">
+            <p><strong>说明：</strong>车辆可达位置、景区开放状态、道路管制和天气会改变实际方案。报价前需要确认路线与时间，不以固定套餐替代现场判断。</p>
+          </div>
+        </div>
+        <aside class="aside-card">
+          <span class="kicker">Response</span>
+          <h2>我们会确认什么</h2>
+          <p>车型与座位、装备空间、司机等待时间、集合点是否可停车，以及返程是否需要异地接应。</p>
+          <a class="btn" href="mailto:booking@zjkcar.com">发送行程邮件 →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

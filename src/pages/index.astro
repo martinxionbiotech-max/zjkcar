@@ -1,0 +1,125 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Topo from "../components/Topo.astro";
+import ArticleCard from "../components/ArticleCard.astro";
+
+const all = await getCollection("articles");
+const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
+const routes = all.filter((entry) => entry.data.type === "route").slice(0, 4);
+const guides = all.filter((entry) => ["guide", "destination-guide", "informational"].includes(entry.data.type)).slice(0, 6);
+
+const title = "北京张家口户外包车与交通规划";
+const description = "北京、张家口、崇礼、坝上与大同周边的户外旅行带司机包车：徒步起终点接送、滑雪装备运输、露营与摄影交通。";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "ZJK Outdoor Transit",
+  url: "https://zjkcar.com",
+  description,
+};
+---
+
+<BaseLayout title={title} description={description} canonical="/" jsonLd={jsonLd}>
+  <section class="hero">
+    <Topo />
+    <div class="shell hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Beijing · Zhangjiakou · Datong</span>
+        <h1>去山里，<br /><em>不被交通困住。</em></h1>
+        <p class="hero-lead">为徒步、滑雪、露营、摄影和户外团队提供带司机交通规划。不是从 A 到 B 的固定套餐，而是把起点、终点、装备、等待和返程接起来。</p>
+        <div class="hero-actions">
+          <a class="btn" href="/services/">查看服务 →</a>
+          <a class="btn ghost" href="/guides/">阅读交通指南</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <span class="panel-label">Trip structure / 01</span>
+        <h2>先确认这四件事</h2>
+        <ul>
+          <li><b>人数</b><span>乘客、装备与行李决定车型</span></li>
+          <li><b>起终点</b><span>环线、穿越或异地接应</span></li>
+          <li><b>时间</b><span>出发、活动、返程窗口</span></li>
+          <li><b>装备</b><span>雪具、露营、摄影器材</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="shell hero-meta">
+      <span>北京 / 张家口 / 崇礼 / 坝上 / 大同</span>
+      <span>Outdoor transport planning</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Territories</span><h2>去哪里，路怎么走</h2></div>
+        <p>目的地不是孤立的名字。山口、雪场、草原道路和返程节点，决定一天能完成什么。</p>
+      </div>
+      <div class="region-list">
+        <a class="region" href="/routes/beijing-to-zhangjiakou/">张家口<small>山地 · 草原 · 雪场</small></a>
+        <a class="region" href="/services/chongli-charter/">崇礼<small>滑雪 · 酒店接驳</small></a>
+        <a class="region" href="/services/bashang-grassland-charter/">坝上<small>草原 · 摄影 · 多日</small></a>
+        <a class="region" href="/services/datong-charter/">大同<small>古城 · 石窟 · 恒山</small></a>
+      </div>
+      <div style="margin-top:2.2rem" class="activity-row">
+        <span>Hiking / 徒步</span><span>Mountain hiking / 登山</span><span>Skiing / 滑雪</span><span>Camping / 露营</span><span>Cycling / 骑行</span><span>Photography / 摄影</span><span>Trail running / 越野跑</span><span>Family trips / 家庭出行</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Services</span><h2>按场景安排车辆</h2></div>
+        <a class="section-link" href="/services/">全部服务 →</a>
+      </div>
+      <div class="grid grid-3">
+        {services.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Routes</span><h2>热门路线</h2></div>
+        <a class="section-link" href="/routes/">全部路线 →</a>
+      </div>
+      <div class="grid grid-4">
+        {routes.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Field notes</span><h2>出发前先读</h2></div>
+        <a class="section-link" href="/guides/">全部指南 →</a>
+      </div>
+      <div class="grid grid-3">
+        {guides.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head"><div><span class="kicker">How it works</span><h2>从需求到车辆</h2></div></div>
+      <div class="grid grid-3">
+        <div class="card"><div class="stripe"></div><div class="card-body"><span class="tag">01 / Brief</span><h3>说明行程</h3><p>出发地、人数、装备、活动路线、起终点和返程时间。</p></div></div>
+        <div class="card"><div class="stripe"></div><div class="card-body"><span class="tag">02 / Plan</span><h3>确认结构</h3><p>判断是环线、穿越还是多地点接驳，确认车辆与等待安排。</p></div></div>
+        <div class="card"><div class="stripe"></div><div class="card-body"><span class="tag">03 / Go</span><h3>按计划执行</h3><p>提前确认集合点、司机联系方式和天气/道路变化下的备选方案。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <Topo />
+    <div class="shell">
+      <div><h2>把路线、装备和时间发给我们。</h2><p>我们会按实际行程判断车辆、接送和等待安排，而不是先给一个固定价格。</p></div>
+      <a class="btn" href="/contact/">提交行程需求 →</a>
+    </div>
+  </section>
+</BaseLayout>
