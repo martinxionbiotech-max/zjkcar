@@ -1,0 +1,56 @@
+---
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+
+<figure class:list={["region-map", compact ? "compact" : ""]}>
+  <svg viewBox="0 0 920 520" role="img" aria-labelledby="map-title map-desc">
+    <title id="map-title">北京、张家口、崇礼、坝上和大同户外交通结构示意</title>
+    <desc id="map-desc">示意性路线图，不是导航地图。节点包括北京、张家口、崇礼、坝上和大同。</desc>
+    <g class="contours" fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M-20 410C120 360 160 390 270 320s170-80 285-20 180 100 365 30"/>
+      <path d="M-20 440C120 390 160 420 270 350s170-80 285-20 180 100 365 30"/>
+      <path d="M-20 470C120 420 160 450 270 380s170-80 285-20 180 100 365 30"/>
+      <path d="M-20 500C120 450 160 480 270 410s170-80 285-20 180 100 365 30"/>
+      <path d="M-20 350C120 300 160 330 270 260s170-80 285-20 180 100 365 30"/>
+      <path d="M-20 320C120 270 160 300 270 230s170-80 285-20 180 100 365 30"/>
+    </g>
+    <g class="region-fill">
+      <path d="M250 180C360 130 500 120 620 170s150 130 90 220-230 100-370 40S150 270 250 180Z"/>
+      <path d="M100 180C180 110 300 120 360 180s-40 150-150 130S40 250 100 180Z"/>
+    </g>
+    <g class="routes" fill="none" stroke-linecap="round">
+      <path d="M720 380C650 340 560 320 480 300S350 250 280 210" />
+      <path d="M480 300C500 240 500 200 520 160" />
+      <path d="M520 160C470 130 400 100 330 90" />
+      <path d="M480 300C400 320 300 300 210 270" />
+      <path d="M280 210C240 230 210 250 210 270" />
+    </g>
+    <g class="nodes">
+      <g transform="translate(720 380)"><circle r="8"/><text x="16" y="5">北京</text><text class="sub" x="16" y="22">BEIJING</text></g>
+      <g transform="translate(480 300)"><circle r="7"/><text x="16" y="5">张家口</text><text class="sub" x="16" y="22">ZHANGJIAKOU</text></g>
+      <g transform="translate(520 160)"><circle r="7"/><text x="16" y="5">崇礼</text><text class="sub" x="16" y="22">CHONGLI</text></g>
+      <g transform="translate(330 90)"><circle r="6"/><text x="16" y="5">坝上</text><text class="sub" x="16" y="22">BASHANG</text></g>
+      <g transform="translate(210 270)"><circle r="7"/><text x="-16" y="5" text-anchor="end">大同</text><text class="sub" x="-16" y="22" text-anchor="end">DATONG</text></g>
+    </g>
+    <g class="labels">
+      <text x="42" y="42">41°N / MOUNTAIN &amp; GRASSLAND</text>
+      <text x="42" y="62">TRANSPORT STRUCTURE / NOT TO SCALE</text>
+    </g>
+  </svg>
+  <figcaption>示意性交通结构：北京出发，向西北连接张家口、崇礼与坝上，向西连接大同。实际路线、道路和景区开放状态以出发前确认信息为准。</figcaption>
+</figure>
+
+<style>
+  .region-map { margin: 0; border: 1px solid var(--line); background: var(--paper-2); }
+  .region-map svg { display: block; width: 100%; height: auto; color: var(--forest); }
+  .contours { opacity: .2; }
+  .region-fill path { fill: rgba(29,75,58,.05); stroke: rgba(29,75,58,.18); stroke-width: 1; }
+  .routes path { stroke: var(--trail); stroke-width: 2.2; stroke-dasharray: 7 5; opacity: .9; }
+  .nodes circle { fill: var(--forest); stroke: var(--paper); stroke-width: 2; }
+  .nodes text { font-family: var(--sans); font-size: 15px; font-weight: 600; fill: var(--forest-2); }
+  .nodes text.sub { font-family: var(--mono); font-size: 7px; letter-spacing: .08em; fill: var(--muted); font-weight: 400; }
+  .labels text { font-family: var(--mono); font-size: 7px; letter-spacing: .1em; fill: var(--muted); }
+  figcaption { padding: .85rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; line-height: 1.6; }
+  .compact svg { max-height: 360px; }
+</style>

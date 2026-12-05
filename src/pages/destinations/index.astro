@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
+import RegionMap from "../../components/RegionMap.astro";
 
 const all = await getCollection("articles");
 const items = all.filter((entry) => entry.data.type === "destination").sort((a, b) => a.data.title.localeCompare(b.data.title, "zh-CN"));
@@ -16,6 +17,21 @@ const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", na
       <span class="kicker">Territories / 04</span>
       <h1>去哪里，<br />取决于路怎么走。</h1>
       <p>草原、山地、雪场、长城与古道，不同地形对车辆、接驳和返程的要求不同。先理解目的地，再安排交通。</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <div class="article-grid">
+        <div class="prose">
+          <h2>目的地不是一个地名，而是一组交通条件</h2>
+          <p>草原天路、崇礼雪场、坝上草原和大同周边看起来都属于“北京周边”，但它们的交通结构并不一样。草原天路的核心问题往往是沿线停留和返程时间；崇礼雪场更关注酒店接驳、雪具运输和雪场入口；坝上草原则涉及更长的行车距离、住宿位置和多日行程；大同周边还涉及古城、石窟、悬空寺与恒山之间的跨区域串联。</p>
+          <p>因此，选择目的地时，先不要只问“远不远”，而要看：车辆能到哪里、活动入口在哪里、同行人员是否需要不同强度的安排、返程是否与末班交通冲突。对于徒步和摄影，真正的起点可能不在停车场；对于滑雪，装备数量可能比人数更决定车型。</p>
+          <p>我们建议把目的地分成四类：城市边缘的半日目的地、山地一日路线、需要住宿的多日区域、以及跨城市的文化与自然组合。分类之后，车辆的等待时间、司机住宿和接驳点才有讨论基础。</p>
+          <h2>区域交通结构</h2>
+          <p>下图是北京、张家口、崇礼、坝上与大同之间的示意关系，不是导航地图。实际路线、道路开放、景区交通管制和停车位置会随季节变化，出发前需要再次确认。</p>
+        </div>
+        <RegionMap compact />
+      </div>
     </div>
   </section>
   <section class="page-list">

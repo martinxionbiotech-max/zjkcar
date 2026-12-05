@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Topo from "../components/Topo.astro";
 import ArticleCard from "../components/ArticleCard.astro";
+import RegionMap from "../components/RegionMap.astro";
 
 const all = await getCollection("articles");
 const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
@@ -64,6 +65,14 @@ const jsonLd = {
       </div>
       <div style="margin-top:2.2rem" class="activity-row">
         <span>Hiking / 徒步</span><span>Mountain hiking / 登山</span><span>Skiing / 滑雪</span><span>Camping / 露营</span><span>Cycling / 骑行</span><span>Photography / 摄影</span><span>Trail running / 越野跑</span><span>Family trips / 家庭出行</span>
+      </div>
+      <div class="article-grid" style="margin-top:3.5rem">
+        <div class="prose">
+          <h2>路线不是一条线，<br />是一天的节奏。</h2>
+          <p>北京出发的户外交通，往往要先判断三件事：目的地是否允许车辆到达活动入口、路线是环线还是异地结束、返程是否与活动时间冲突。滑雪还要加上雪具数量，徒步要加上终点接应，摄影要加上日出前的出发时间。</p>
+          <p>这张图只表达区域之间的关系，不是导航地图。真正安排车辆时，仍要确认具体山路、景区管理、停车位置和当天的天气。</p>
+        </div>
+        <RegionMap compact />
       </div>
     </div>
   </section>
