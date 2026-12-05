@@ -1,4 +1,5 @@
 ---
+import RouteThumb from "./RouteThumb.astro";
 interface Props {
   title: string;
   description: string;
@@ -19,6 +20,7 @@ const labels: Record<string, string> = {
 ---
 
 <a class="card" href={href}>
+  {type === "route" && <RouteThumb />}
   <div class="stripe"></div>
   <div class="card-body">
     <span class="tag">{labels[type] || "户外交通"}</span>

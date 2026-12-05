@@ -18,6 +18,7 @@ const {
 } = Astro.props;
 
 const site = "https://zjkcar.com";
+const ogImage = `${site}/og-default.png`;
 const fullTitle = title.includes("ZJK") ? title : `${title} | ZJK Outdoor Transit`;
 const canonicalUrl = canonical
   ? canonical.startsWith("http") ? canonical : `${site}${canonical}`
@@ -39,7 +40,12 @@ const ld = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ZJK Outdoor Transit — 北京与张家口户外旅行交通" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     {ld.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",

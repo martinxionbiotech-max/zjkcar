@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SocialIcon from "../../components/SocialIcon.astro";
 
 const title = "提交户外行程需求";
 const description = "说明出发地、人数、装备、徒步起终点、活动时间和返程计划，获取北京及周边户外带司机交通方案。";
@@ -27,7 +28,8 @@ const description = "说明出发地、人数、装备、徒步起终点、活�
             <li>返程目的地、返程时间与时间弹性</li>
           </ul>
           <h2>提交方式</h2>
-          <p>请把上述信息发送到 <a href="mailto:booking@zjkcar.com">booking@zjkcar.com</a>。如果已有路线轨迹、活动链接或住宿地址，也可以一并附上。</p>
+          <p class="contact-line"><SocialIcon name="email" /> <a href="mailto:booking@zjkcar.com">booking@zjkcar.com</a></p>
+          <p>如果已有路线轨迹、活动链接或住宿地址，也可以一并附上。</p>
           <div class="callout">
             <p><strong>说明：</strong>车辆可达位置、景区开放状态、道路管制和天气会改变实际方案。报价前需要确认路线与时间，不以固定套餐替代现场判断。</p>
           </div>
