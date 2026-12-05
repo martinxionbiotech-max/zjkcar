@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f2eee5"/>
+  <g fill="none" stroke="#1d4b3a" opacity=".12">
+    <path d="M-40 520C160 450 220 500 390 390s270-100 430-20 210 120 450 30"/>
+    <path d="M-40 560C160 490 220 540 390 430s270-100 430-20 210 120 450 30"/>
+    <path d="M-40 600C160 530 220 580 390 470s270-100 430-20 210 120 450 30"/>
+  </g>
+  <path d="M0 610 180 470l120 70 180-150 170 130 150-95 180 120 220-130v215H0Z" fill="#1d4b3a" opacity=".18"/>
+  <text x="72" y="92" font-family="Consolas,monospace" font-size="15" letter-spacing="4" fill="#c36536">ZJK / OUTDOOR TRANSIT</text>
+  <text x="72" y="220" font-family="Georgia,serif" font-size="62" fill="#143529">北京与张家口</text>
+  <text x="72" y="306" font-family="Georgia,serif" font-size="62" fill="#143529">户外旅行交通</text>
+  <text x="72" y="370" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#667268">徒步 · 滑雪 · 露营 · 摄影 · 团队出行</text>
+  <text x="72" y="540" font-family="Consolas,monospace" font-size="14" letter-spacing="2" fill="#1d4b3a">BEIJING · ZHANGJIAKOU · CHONGLI · BASHANG · DATONG</text>
+  <circle cx="930" cy="160" r="5" fill="#c36536"/>
+  <circle cx="1010" cy="210" r="5" fill="#1d4b3a"/>
+  <path d="M930 160 1010 210" stroke="#c36536" stroke-width="2" stroke-dasharray="7 5"/>
+</svg>

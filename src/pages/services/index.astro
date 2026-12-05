@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
+import ServiceIcon from "../../components/ServiceIcon.astro";
 
 const all = await getCollection("articles");
 const items = all
@@ -26,6 +27,19 @@ const jsonLd = {
       <span class="kicker">Services / 01</span>
       <h1>不是租一辆车，<br />而是把户外行程接起来。</h1>
       <p>按人数、装备、起终点和活动时间安排车辆。滑雪、徒步、露营、摄影和跨区域旅行，需要的是接驳、等待与返程的组合，而不是一个固定套餐。</p>
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="shell">
+      <div class="activity-row">
+        <ServiceIcon name="pickup" label="起终点接送" />
+        <ServiceIcon name="vehicle" label="带司机包车" />
+        <ServiceIcon name="ski" label="滑雪装备运输" />
+        <ServiceIcon name="camp" label="露营装备运输" />
+        <ServiceIcon name="photo" label="摄影多地点转场" />
+        <ServiceIcon name="group" label="团队与家庭出行" />
+        <ServiceIcon name="multi" label="多日连续用车" />
+      </div>
     </div>
   </section>
   <section class="page-list">

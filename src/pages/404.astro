@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Topo from "../components/Topo.astro";
+import MountainRidge from "../components/MountainRidge.astro";
+---
+
+<BaseLayout title="页面不存在" description="这个页面不在 ZJK Outdoor Transit 的路线图上。">
+  <section class="hero" style="min-height:70vh">
+    <Topo />
+    <MountainRidge />
+    <div class="shell hero-inner" style="min-height:70vh">
+      <div class="hero-copy">
+        <span class="eyebrow">404 / Off route</span>
+        <h1>这条路<br /><em>不在图上。</em></h1>
+        <p class="hero-lead">页面可能已经移动，或者链接写错了。回到首页重新选择目的地、路线或指南。</p>
+        <div class="hero-actions"><a class="btn" href="/">回到首页 →</a><a class="btn ghost" href="/guides/">浏览指南</a></div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

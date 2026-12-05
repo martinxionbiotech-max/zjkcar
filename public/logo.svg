@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64">
+  <rect x="2" y="2" width="60" height="60" rx="2" fill="none" stroke="#1d4b3a" stroke-width="2"/>
+  <path d="M14 48 26 20l9 15 5-8 15 21" fill="none" stroke="#1d4b3a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="48" cy="18" r="4" fill="#c36536"/>
+  <text x="78" y="30" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#1d2924">ZJK / TRANSIT</text>
+  <text x="78" y="48" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="9" letter-spacing="2" fill="#667268">OUTDOOR TRANSPORT PLANNING</text>
+</svg>
