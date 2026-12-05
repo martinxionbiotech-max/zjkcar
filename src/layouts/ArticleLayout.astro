@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import { entity } from "../data/entity";
 
 interface Props {
   title: string;
@@ -28,8 +29,18 @@ const articleLd = {
   headline: title,
   description,
   mainEntityOfPage: `https://zjkcar.com${canonical}`,
-  author: { "@type": "Organization", name: "ZJK Outdoor Transit" },
-  publisher: { "@type": "Organization", name: "ZJK Outdoor Transit" },
+  author: {
+    "@type": "Organization",
+    "@id": "https://zjktravel.com#organization",
+    name: entity.name,
+    url: entity.url,
+  },
+  publisher: {
+    "@type": "Organization",
+    "@id": "https://zjktravel.com#organization",
+    name: entity.name,
+    url: entity.url,
+  },
   datePublished: date,
   dateModified: date,
 };
@@ -53,7 +64,12 @@ const serviceLd = ["service", "commercial"].includes(type)
       description,
       serviceType: label,
       areaServed: ["北京", "张家口", "崇礼", "坝上", "大同"],
-      provider: { "@type": "Organization", name: "ZJK Outdoor Transit", url: "https://zjkcar.com" },
+      provider: {
+        "@type": "TravelAgency",
+        "@id": "https://zjktravel.com#organization",
+        name: entity.name,
+        url: entity.url,
+      },
       url: `https://zjkcar.com${canonical}`,
     }
   : null;

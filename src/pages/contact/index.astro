@@ -1,9 +1,10 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SocialIcon from "../../components/SocialIcon.astro";
+import { entity } from "../../data/entity";
 
-const title = "提交户外行程需求";
-const description = "说明出发地、人数、装备、徒步起终点、活动时间和返程计划，获取北京及周边户外带司机交通方案。";
+const title = "联系 ZJK Outdoor Transit｜美景国际旅行社";
+const description = "联系张家口美景国际旅行社，说明出发地、人数、装备、起终点和返程计划，获取北京及周边户外交通方案。";
 ---
 
 <BaseLayout title={title} description={description} canonical="/contact/">
@@ -11,7 +12,7 @@ const description = "说明出发地、人数、装备、徒步起终点、活�
     <div class="shell">
       <span class="kicker">Contact / Brief</span>
       <h1>把行程说清楚，<br />车辆才有答案。</h1>
-      <p>请尽量写清出发地、人数、装备、活动路线、起点与终点、返程时间和是否需要多日等待。</p>
+      <p>ZJK Outdoor Transit 由 {entity.legalName} 运营。请说明出发地、人数、装备、活动路线、起终点、返程时间和是否需要多日等待。</p>
     </div>
   </section>
   <section class="section">
@@ -27,9 +28,14 @@ const description = "说明出发地、人数、装备、徒步起终点、活�
             <li>单日还是多日；是否需要跨城市或酒店接驳</li>
             <li>返程目的地、返程时间与时间弹性</li>
           </ul>
-          <h2>提交方式</h2>
-          <p class="contact-line"><SocialIcon name="email" /> <a href="mailto:booking@zjkcar.com">booking@zjkcar.com</a></p>
-          <p>如果已有路线轨迹、活动链接或住宿地址，也可以一并附上。</p>
+          <h2>直接联系</h2>
+          <div class="contact-details">
+            <p class="contact-line"><SocialIcon name="phone" /> <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}（兰经理）</a></p>
+            <p class="contact-line"><SocialIcon name="wechat" /> <span>微信同号 · 服务时间 08:00–21:00</span></p>
+            <p class="contact-line"><SocialIcon name="email" /> <a href={`mailto:${entity.email}`}>{entity.email}</a></p>
+            <p class="contact-line"><SocialIcon name="pin" /> <span>{entity.addressDisplay}</span></p>
+          </div>
+          <p>如果已有路线轨迹、活动链接或住宿地址，可以在邮件或微信中一并附上。</p>
           <div class="callout">
             <p><strong>说明：</strong>车辆可达位置、景区开放状态、道路管制和天气会改变实际方案。报价前需要确认路线与时间，不以固定套餐替代现场判断。</p>
           </div>
@@ -48,7 +54,7 @@ const description = "说明出发地、人数、装备、徒步起终点、活�
           <span class="kicker">Response</span>
           <h2>我们会确认什么</h2>
           <p>车型与座位、装备空间、司机等待时间、集合点是否可停车，以及返程是否需要异地接应。</p>
-          <a class="btn" href="mailto:booking@zjkcar.com">发送行程邮件 →</a>
+          <a class="btn" href={`mailto:${entity.email}`}>发送行程邮件 →</a>
         </aside>
       </div>
     </div>

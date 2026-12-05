@@ -1,6 +1,7 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import { entity } from "../data/entity";
 import "../styles/global.css";
 
 interface Props {
@@ -18,12 +19,52 @@ const {
 } = Astro.props;
 
 const site = "https://zjkcar.com";
+const entityId = "https://zjktravel.com#organization";
 const ogImage = `${site}/og-default.png`;
 const fullTitle = title.includes("ZJK") ? title : `${title} | ZJK Outdoor Transit`;
 const canonicalUrl = canonical
   ? canonical.startsWith("http") ? canonical : `${site}${canonical}`
   : `${site}${Astro.url.pathname}`;
 const ld = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
+const entityLd = {
+  "@context": "https://schema.org",
+  "@type": ["TravelAgency", "LocalBusiness"],
+  "@id": entityId,
+  name: entity.name,
+  legalName: entity.legalName,
+  alternateName: entity.alternateName,
+  brand: { "@type": "Brand", name: entity.brand },
+  description: entity.description,
+  url: entity.url,
+  telephone: entity.telephone,
+  email: entity.email,
+  image: ogImage,
+  logo: `${site}/logo.svg`,
+  foundingDate: entity.foundingDate,
+  numberOfEmployees: entity.numberOfEmployees,
+  address: entity.address,
+  areaServed: entity.areaServed,
+  knowsAbout: entity.knowsAbout,
+  openingHoursSpecification: entity.openingHoursSpecification,
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: entity.telephone,
+    email: entity.email,
+    contactType: "customer service",
+    areaServed: "CN",
+    availableLanguage: ["zh-CN"],
+  },
+  sameAs: entity.sameAs,
+};
+const websiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site}/#website`,
+  name: `ZJK Outdoor Transit | ${entity.name}`,
+  url: site,
+  inLanguage: "zh-CN",
+  publisher: { "@id": entityId },
+};
 ---
 
 <!doctype html>
@@ -33,6 +74,8 @@ const ld = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={entity.legalName} />
+    <link rel="me" href={entity.url} />
     <link rel="canonical" href={canonicalUrl} />
     <meta name="theme-color" content="#f2eee5" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,14 +90,8 @@ const ld = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
     {ld.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
-    <script type="application/ld+json" set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "ZJK Outdoor Transit",
-      "url": site,
-      "areaServed": ["北京", "张家口", "崇礼", "坝上", "大同"],
-      "description": description
-    })} />
+    <script type="application/ld+json" set:html={JSON.stringify(entityLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>

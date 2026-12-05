@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { entity } from "../../data/entity";
 
-const title = "关于 ZJK Outdoor Transit";
-const description = "面向北京、张家口、崇礼、坝上与大同周边户外旅行的带司机交通规划，服务徒步、滑雪、露营、摄影和团队出行。";
+const title = "关于 ZJK Outdoor Transit｜美景国际旅行社";
+const description = "ZJK Outdoor Transit 由张家口美景国际旅行社有限公司运营，提供北京、张家口、崇礼、坝上与大同周边户外交通规划。";
 ---
 
 <BaseLayout title={title} description={description} canonical="/about/">
@@ -10,13 +11,25 @@ const description = "面向北京、张家口、崇礼、坝上与大同周边�
     <div class="shell">
       <span class="kicker">About / Field office</span>
       <h1>为户外行程做交通，<br />不是为城市通勤做租车。</h1>
-      <p>ZJK Outdoor Transit 关注北京及周边户外目的地的实际交通结构：山口、雪场、营地、徒步终点、装备和返程时间。</p>
+      <p>ZJK Outdoor Transit 是张家口美景国际旅行社有限公司旗下的户外交通内容与服务品牌，关注北京及周边目的地的山口、雪场、营地、徒步终点、装备和返程时间。</p>
     </div>
   </section>
   <section class="section">
     <div class="shell">
       <div class="article-grid">
         <div class="prose">
+          <h2>运营主体</h2>
+          <p>ZJK Outdoor Transit 由 <strong>{entity.legalName}</strong> 运营。美景国际旅行社成立于 {entity.foundingDate} 年，长期服务张家口、崇礼、坝上及周边目的地的旅行与团队接待。</p>
+          <p>{entity.description}</p>
+          <ul>
+            <li>电话 / 微信：<a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}（兰经理）</a></li>
+            <li>邮箱：<a href={`mailto:${entity.email}`}>{entity.email}</a></li>
+            <li>地址：{entity.addressDisplay}</li>
+            <li>服务时间：周一至周日 08:00–21:00</li>
+          </ul>
+          <h2>内容、经验与核对</h2>
+          <p>站内文章基于本地接待经验、路线结构和常见出行问题整理。道路、景区、铁路、雪场和天气信息会变化，页面中的具体安排应在出发前通过官方渠道再次核对。页尾列出的官方来源用于这个核对过程，不替代现场公告。</p>
+          <p>涉及价格、车辆可用性、司机住宿、景区开放和交通管制的内容，以确认后的方案和当天信息为准。</p>
           <h2>我们解决什么问题</h2>
           <p>户外旅行的交通难点往往不是“从北京到张家口”这段路，而是抵达之后：徒步起点能不能到、线性路线终点谁去接、雪板和露营装备怎么放、拍摄日出时司机能否等待、多人团队如何在返程时保持同一节奏。</p>
           <p>我们把行程拆成四个部分：乘客与装备、起终点、活动时间窗口、备选方案。车辆和接送安排围绕这四件事确认，而不是先套一个固定套餐。</p>

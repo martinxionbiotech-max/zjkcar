@@ -6,6 +6,7 @@ import ArticleCard from "../components/ArticleCard.astro";
 import RegionMap from "../components/RegionMap.astro";
 import ActivityIcon from "../components/ActivityIcon.astro";
 import MountainRidge from "../components/MountainRidge.astro";
+import { entity } from "../data/entity";
 
 const all = await getCollection("articles");
 const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
@@ -53,6 +54,15 @@ const jsonLd = {
       <span>Outdoor transport planning</span>
     </div>
   </section>
+
+  <div class="trust-bar">
+    <div class="shell trust-inner">
+      <span><strong>{entity.name}</strong> 运营</span>
+      <span>成立于 {entity.foundingDate}</span>
+      <span>河北省文旅厅备案旅行社</span>
+      <a href={`tel:${entity.telephone}`}>咨询 {entity.telephoneDisplay}</a>
+    </div>
+  </div>
 
   <section class="section">
     <div class="shell">

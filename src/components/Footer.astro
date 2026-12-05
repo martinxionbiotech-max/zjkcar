@@ -1,5 +1,6 @@
 ---
 import BrandLogo from "./BrandLogo.astro";
+import { entity } from "../data/entity";
 const year = new Date().getFullYear();
 ---
 
@@ -8,6 +9,12 @@ const year = new Date().getFullYear();
     <div class="footer-lead">
       <BrandLogo light />
       <p>北京、张家口、崇礼、坝上、大同及周边户外旅行的带司机交通规划。</p>
+      <p class="footer-operator">由 {entity.legalName} 运营</p>
+      <p class="footer-contact">
+        <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}（兰经理）</a><br />
+        <a href={`mailto:${entity.email}`}>{entity.email}</a>
+      </p>
+      <p class="footer-note">{entity.addressDisplay}</p>
     </div>
     <div>
       <h2>服务</h2>
@@ -26,11 +33,13 @@ const year = new Date().getFullYear();
     <div>
       <h2>联系</h2>
       <a href="/contact/">提交行程需求</a>
+      <a href={`tel:${entity.telephone}`}>电话 / 微信咨询</a>
+      <a href={`mailto:${entity.email}`}>邮件咨询</a>
       <p class="footer-note">具体车辆、路线、集合点与费用以确认后的方案为准。</p>
     </div>
   </div>
   <div class="shell footer-bottom">
-    <span>© {year} ZJK / TRANSIT</span>
-    <span>Outdoor transport planning · Beijing · Zhangjiakou · Datong</span>
+    <span>© {year} {entity.legalName}</span>
+    <span>ZJK / TRANSIT · Outdoor transport planning</span>
   </div>
 </footer>
