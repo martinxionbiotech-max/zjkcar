@@ -90,6 +90,11 @@ date: "2026-12-05"
 
 *示意图，不是导航地图；实际路线以出发前确认信息为准。*
 
+
+![大同古城、云冈、悬空寺与恒山示意](/maps/datong-sites.svg)
+
+*示意图，不是导航地图。*
+
 ## 相关内容
 
 - [大同到云冈石窟交通](/guides/datong-yungang-grottoes-transportation/)

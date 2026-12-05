@@ -84,6 +84,11 @@ date: "2026-12-05"
 
 旺季、周末和摄影季节建议提前确认。住宿位置会直接影响第二天的交通结构。
 
+
+![坝上草原主要区域示意](/maps/bashang-points.svg)
+
+*示意图，不是导航地图。*
+
 ## 相关内容
 
 - [坝上草原交通全指南](/guides/bashang-grassland-transportation/)

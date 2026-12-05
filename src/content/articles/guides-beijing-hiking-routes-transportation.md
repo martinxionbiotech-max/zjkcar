@@ -222,3 +222,7 @@ content_type: pillar
 ![北京户外区域交通结构示意](/maps/beijing.svg)
 
 *示意图，不是导航地图；实际路线以出发前确认信息为准。*
+
+![北京主要户外区域与入口方向示意](/maps/beijing-trailheads.svg)
+
+*示意图，不是导航地图。*
