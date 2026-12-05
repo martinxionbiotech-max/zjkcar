@@ -1,0 +1,10 @@
+---
+interface Props { class?: string }
+const { class: className = "" } = Astro.props;
+---
+
+<svg class:list={["mountain-ridge", className]} viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+  <path class="ridge-back" d="M0 210 150 120l125 62L420 62l160 105 120-47 180 70 155-85 205 95 200-58 180 68v50H0Z" />
+  <path class="ridge-mid" d="M0 235 130 170l145 38 145-58 128 64 170-29 155 44 160-72 148 50 139-34 160 50v37H0Z" />
+  <path class="ridge-front" d="M0 250 190 205l120 20 180-30 130 25 180-16 170 24 150-28 180 18 160-21v63H0Z" />
+</svg>

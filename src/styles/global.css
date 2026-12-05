@@ -220,3 +220,135 @@ p { margin: 0 0 1.15rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Brand lockup */
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--forest-2);
+  text-decoration: none;
+}
+.brand-svg {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  color: var(--forest);
+}
+.brand-word {
+  font-family: var(--mono);
+  font-size: .8rem;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.brand-word span { color: var(--trail); margin-inline: .16rem; }
+.brand-lockup.is-light { color: var(--paper); }
+.brand-lockup.is-light .brand-svg { color: var(--paper); }
+.brand-lockup.is-light .brand-word span { color: var(--trail); }
+.brand-lockup.is-compact { gap: .4rem; }
+.brand-lockup.is-compact .brand-svg { width: 23px; height: 23px; }
+.brand-lockup.is-compact .brand-word { font-size: .7rem; }
+
+/* Activity icon pills */
+.activity-row { gap: .55rem; }
+.activity-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  border: 1px solid var(--line);
+  padding: .45rem .7rem;
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1;
+}
+.activity-pill svg { width: 17px; height: 17px; color: var(--forest); }
+.activity-row .activity-pill > span {
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+  display: inline;
+}
+.activity-pill:hover { border-color: var(--forest); color: var(--forest); }
+
+/* Mountain silhouettes */
+.mountain-ridge {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(120px, 18vw, 220px);
+  z-index: 1;
+  pointer-events: none;
+}
+.hero > .mountain-ridge { opacity: .78; }
+.ridge-back { fill: rgba(29, 75, 58, .10); }
+.ridge-mid { fill: rgba(29, 75, 58, .17); }
+.ridge-front { fill: rgba(29, 75, 58, .25); }
+.cta-band > .mountain-ridge .ridge-back { fill: rgba(242, 238, 229, .05); }
+.cta-band > .mountain-ridge .ridge-mid { fill: rgba(242, 238, 229, .08); }
+.cta-band > .mountain-ridge .ridge-front { fill: rgba(242, 238, 229, .12); }
+
+/* Route map + elevation profile */
+.route-map,
+.elevation-profile {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.route-map-head,
+.profile-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: 1rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+}
+.route-map-head .kicker,
+.profile-head .kicker { margin: 0; }
+.route-map-head strong,
+.profile-head strong { font-family: var(--serif); font-weight: 500; font-size: 1rem; }
+.route-map svg,
+.elevation-profile svg { display: block; width: 100%; height: auto; color: var(--forest); }
+.route-map .contour { opacity: .15; }
+.route-line path { stroke: var(--trail); stroke-width: 2.4; stroke-dasharray: 8 5; }
+.route-nodes circle { fill: var(--forest); stroke: var(--paper); stroke-width: 2; }
+.route-nodes text { font-family: var(--sans); font-size: 14px; font-weight: 600; fill: var(--forest-2); }
+.route-nodes .sub { font-family: var(--mono); font-size: 7px; letter-spacing: .08em; fill: var(--muted); font-weight: 400; }
+.route-caption text { font-family: var(--mono); font-size: 7px; letter-spacing: .1em; fill: var(--muted); }
+.route-map figcaption,
+.elevation-profile figcaption { padding: .75rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .75rem; line-height: 1.6; }
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 1.2rem;
+  list-style: none;
+  padding: .65rem 1rem;
+  margin: 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: .6rem;
+  letter-spacing: .03em;
+}
+.map-legend li { display: inline-flex; align-items: center; gap: .4rem; }
+.legend-line { width: 18px; height: 0; border-top: 2px dashed var(--trail); }
+.legend-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--forest); }
+.legend-ring { width: 9px; height: 9px; border: 1px solid var(--forest); border-radius: 50%; }
+.legend-note { color: var(--muted); }
+.profile-grid { color: var(--forest); }
+.profile-area { fill: rgba(29, 75, 58, .12); }
+.profile-line { fill: none; stroke: var(--forest); stroke-width: 2.2; }
+.profile-labels text { font-family: var(--mono); font-size: 8px; letter-spacing: .06em; fill: var(--muted); }
+.profile-dot { fill: var(--trail); }
+.profile-note { font-family: var(--mono); font-size: 8px; fill: var(--trail); }
+
+@media (max-width: 680px) {
+  .brand-word { font-size: .68rem; }
+  .brand-svg { width: 24px; height: 24px; }
+  .route-map-head, .profile-head { display: block; }
+  .route-map-head strong, .profile-head strong { display: block; margin-top: .35rem; }
+  .map-legend { gap: .45rem .7rem; }
+}

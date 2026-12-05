@@ -1,0 +1,26 @@
+---
+interface Props {
+  name: string;
+  label: string;
+}
+const { name, label } = Astro.props;
+const icons: Record<string, string> = {
+  hiking: '<path d="M3 17 8 6l3 6 2-3 4 8"/><path d="M8 6v11M13 12v5"/><circle cx="15" cy="5" r="1.5"/>',
+  mountain: '<path d="M2 18 8 5l4 8 3-5 5 10"/><path d="M8 5l2 5 2-2 2 5"/>',
+  ski: '<path d="M3 17c4-1 7-5 9-10l2-3"/><path d="M8 13l3 3M12 8l3 3"/><circle cx="16" cy="4" r="1.5"/>',
+  camping: '<path d="M3 18 9 6l6 12"/><path d="M6 18l3-6 3 6M15 18h3V8l-3-2"/>',
+  cycling: '<circle cx="5" cy="15" r="3"/><circle cx="16" cy="15" r="3"/><path d="M5 15l4-6h4l3 6M9 9h5l-2 6M12 7h2"/>',
+  trail: '<path d="M4 18c3 0 3-4 6-4s3 3 6 2 2-4 2-4"/><circle cx="7" cy="8" r="1.5"/><circle cx="16" cy="5" r="1.5"/>',
+  photography: '<rect x="2" y="6" width="16" height="11" rx="1"/><circle cx="10" cy="12" r="3"/><path d="M6 6l2-3h4l2 3"/>',
+  climbing: '<path d="M5 18V9l4-3 3 5 3-2v9"/><path d="M9 6l1-3M12 11l4-4M3 18h15"/>',
+  family: '<circle cx="7" cy="6" r="2"/><circle cx="15" cy="6" r="2"/><path d="M4 18v-5l3-2 3 2v5M12 18v-4l3-2 3 2v4"/>',
+  pet: '<circle cx="10" cy="12" r="4"/><circle cx="4" cy="7" r="1.5"/><circle cx="8" cy="4" r="1.5"/><circle cx="13" cy="4" r="1.5"/><circle cx="17" cy="7" r="1.5"/>',
+  team: '<circle cx="6" cy="7" r="2"/><circle cx="14" cy="7" r="2"/><path d="M2 18v-5l4-2 4 2v5M10 18v-4l4-2 4 2v4"/>',
+};
+const icon = icons[name] || icons.hiking;
+---
+
+<span class="activity-pill">
+  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icon} />
+  <span>{label}</span>
+</span>

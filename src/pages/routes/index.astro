@@ -2,6 +2,8 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
+import RouteMap from "../../components/RouteMap.astro";
+import ElevationProfile from "../../components/ElevationProfile.astro";
 
 const all = await getCollection("articles");
 const items = all.filter((entry) => entry.data.type === "route").sort((a, b) => a.data.title.localeCompare(b.data.title, "zh-CN"));
@@ -25,6 +27,18 @@ const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", na
         <p>同样是“北京到张家口”，自驾直达、公共交通加接驳、带司机包车的安排完全不同。路线页需要先回答四个问题：从哪里出发、在哪里进入活动区域、活动结束后从哪里离开、返程是否还回到原起点。</p>
         <p>单程路线适合直接把团队送到入口，再约定另一个终点接应；环线路线可以把车辆停在起点附近，活动结束后原车返回；跨城市路线则要同时考虑司机时间、住宿和第二天是否继续用车。把这些结构说清楚，比只比较公里数更有用。</p>
         <p>道路开放、景区交通管制、停车位置和天气会改变实际路线。页面的路线建议用于规划，不替代出发前的官方信息和现场判断。</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Route anatomy</span><h2>把路线拆成节点</h2></div>
+        <p>路线不是从城市名到城市名，而是从集合点、山口、活动入口到终点接应。</p>
+      </div>
+      <div class="grid grid-2">
+        <RouteMap />
+        <ElevationProfile />
       </div>
     </div>
   </section>

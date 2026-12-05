@@ -1,0 +1,32 @@
+---
+interface Props { label?: string }
+const { label = "示意路线剖面" } = Astro.props;
+---
+
+<figure class="elevation-profile">
+  <div class="profile-head">
+    <span class="kicker">Elevation profile / 01</span>
+    <strong>{label}</strong>
+  </div>
+  <svg viewBox="0 0 900 260" role="img" aria-labelledby="elevation-title elevation-desc">
+    <title id="elevation-title">路线海拔剖面示意</title>
+    <desc id="elevation-desc">显示距离和相对海拔变化的示意图，不是具体路线数据。</desc>
+    <g class="profile-grid" stroke="currentColor" stroke-width="1" opacity=".18">
+      <path d="M60 40H860M60 100H860M60 160H860M60 220H860"/>
+      <path d="M60 40V220M260 40V220M460 40V220M660 40V220M860 40V220"/>
+    </g>
+    <path class="profile-area" d="M60 205 150 165 230 185 300 115 360 140 440 80 510 125 590 95 650 155 740 125 820 180 860 170V220H60Z" />
+    <path class="profile-line" d="M60 205 150 165 230 185 300 115 360 140 440 80 510 125 590 95 650 155 740 125 820 180 860 170" />
+    <g class="profile-labels">
+      <text x="60" y="245">0 km</text>
+      <text x="260" y="245">5 km</text>
+      <text x="460" y="245">10 km</text>
+      <text x="660" y="245">15 km</text>
+      <text x="860" y="245" text-anchor="end">20 km</text>
+      <text x="60" y="28">ELEVATION / RELATIVE</text>
+    </g>
+    <circle cx="440" cy="80" r="4" class="profile-dot" />
+    <text x="452" y="75" class="profile-note">high point</text>
+  </svg>
+  <figcaption>示意剖面用于说明“距离、爬升和终点关系”，不是某条具体路线的测量数据。实际徒步请使用轨迹、海拔和现场信息。</figcaption>
+</figure>

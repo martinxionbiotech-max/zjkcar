@@ -1,0 +1,17 @@
+---
+interface Props {
+  href?: string;
+  light?: boolean;
+  compact?: boolean;
+}
+const { href = "/", light = false, compact = false } = Astro.props;
+---
+
+<a class:list={["brand-lockup", light && "is-light", compact && "is-compact"]} href={href} aria-label="ZJK Outdoor Transit 首页">
+  <svg class="brand-svg" viewBox="0 0 40 40" aria-hidden="true">
+    <rect x="2" y="2" width="36" height="36" rx="1" fill="none" stroke="currentColor" stroke-width="1.4" />
+    <path d="M7 27 15 14l5 8 4-6 9 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+    <circle cx="27" cy="10" r="2.4" fill="var(--trail)" />
+  </svg>
+  <span class="brand-word">ZJK<span>/</span>TRANSIT</span>
+</a>

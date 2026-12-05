@@ -4,6 +4,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Topo from "../components/Topo.astro";
 import ArticleCard from "../components/ArticleCard.astro";
 import RegionMap from "../components/RegionMap.astro";
+import ActivityIcon from "../components/ActivityIcon.astro";
+import MountainRidge from "../components/MountainRidge.astro";
 
 const all = await getCollection("articles");
 const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
@@ -24,6 +26,7 @@ const jsonLd = {
 <BaseLayout title={title} description={description} canonical="/" jsonLd={jsonLd}>
   <section class="hero">
     <Topo />
+    <MountainRidge />
     <div class="shell hero-inner">
       <div class="hero-copy">
         <span class="eyebrow">Beijing · Zhangjiakou · Datong</span>
@@ -64,7 +67,14 @@ const jsonLd = {
         <a class="region" href="/services/datong-charter/">大同<small>古城 · 石窟 · 恒山</small></a>
       </div>
       <div style="margin-top:2.2rem" class="activity-row">
-        <span>Hiking / 徒步</span><span>Mountain hiking / 登山</span><span>Skiing / 滑雪</span><span>Camping / 露营</span><span>Cycling / 骑行</span><span>Photography / 摄影</span><span>Trail running / 越野跑</span><span>Family trips / 家庭出行</span>
+        <ActivityIcon name="hiking" label="徒步" />
+        <ActivityIcon name="mountain" label="登山" />
+        <ActivityIcon name="ski" label="滑雪" />
+        <ActivityIcon name="camping" label="露营" />
+        <ActivityIcon name="cycling" label="骑行" />
+        <ActivityIcon name="photography" label="摄影" />
+        <ActivityIcon name="trail" label="越野跑" />
+        <ActivityIcon name="family" label="家庭出行" />
       </div>
       <div class="article-grid" style="margin-top:3.5rem">
         <div class="prose">
