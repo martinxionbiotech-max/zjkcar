@@ -397,3 +397,17 @@ primary_keyword: 大同包车
 - [北京周边家庭包车服务](/services/beijing-family-charter/)
 - [北京周边小团体包车服务](/services/beijing-small-group-charter/)
 - [北京包车费用计算指南](/guides/beijing-charter-pricing-guide/)
+
+## 例子推演
+
+示例：6 人从北京出发，带 4 套雪具和两天行李。若走高铁，需要把“车站到酒店”和“酒店到雪场”两段接驳分开计算；若包车，则要确认 7 座或 9 座车的装载、司机等待和返程时间。报价前把人数、装备、起终点和等待时长分开，才能比较不同方案。
+
+*示例只用于说明决策结构，不代表实际报价或车辆可用性。*
+
+## 外部来源与核对口径
+
+以下页面用于出发前核对官方信息，不替代现场公告：
+
+- [大同市人民政府](https://www.dt.gov.cn/)
+- [文化和旅游部](https://www.mct.gov.cn/)
+- [中国铁路 12306](https://www.12306.cn/index/)
