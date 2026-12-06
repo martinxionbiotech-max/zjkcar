@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Transfer Between Chongli Ski Resorts? Transportation",
-  "description": "How do you transfer between the multiple ski resorts in Chongli? Compare the applicable scenarios of hotel shuttles, self-driving, taxis, and chauffeured car",
+  "title": "Getting Between Chongli Ski Resorts",
+  "description": "Compare hotel shuttles, self-driving, taxis, and chauffeured cars for transfers between Chongli's ski resorts.",
   "slug": "/guides/chongli-ski-resort-transfer/",
   "type": "guide",
   "date": "2026-12-06",

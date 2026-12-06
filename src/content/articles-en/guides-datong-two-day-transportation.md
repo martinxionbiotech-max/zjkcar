@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to plan two days in Datong? Transportation for the",
-  "description": "How should transportation be arranged for two days in Datong? Compare two-day combinations of the Yungang Grottoes, the ancient city, the Hanging Temple, and",
+  "title": "Two Days in Datong: Transport and Route Options",
+  "description": "Plan transport for two days in Datong, comparing routes that combine the Yungang Grottoes, ancient city, Hanging Temple, and more.",
   "slug": "/guides/datong-two-day-transportation/",
   "type": "guide",
   "date": "2026-12-06",

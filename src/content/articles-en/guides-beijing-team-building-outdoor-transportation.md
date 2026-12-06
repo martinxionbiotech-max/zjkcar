@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How should outdoor team-building transportation around",
-  "description": "For a company team-building trip to the outdoors around Beijing, how should vehicles be arranged? Explain the team transportation structure from assembly",
+  "title": "Outdoor Team-Building Transport in Beijing",
+  "description": "Arranging vehicles for a company team-building trip outdoors around Beijing: the transport structure from assembly through the return trip.",
   "slug": "/guides/beijing-team-building-outdoor-transportation/",
   "type": "guide",
   "date": "2026-12-06",

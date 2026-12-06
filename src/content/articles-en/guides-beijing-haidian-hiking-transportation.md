@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to arrange transportation for hiking in Haidian",
-  "description": "Hiking transportation in the western mountainous area of Haidian, Beijing: public transit, self-driving parking, entrance connections, and return-trip",
+  "title": "Haidian Hiking Transport: How to Arrange It",
+  "description": "Hiking transport in the western mountains of Haidian, Beijing: public transit, self-driving parking, trailhead connections, and return-trip planning.",
   "slug": "/guides/beijing-haidian-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

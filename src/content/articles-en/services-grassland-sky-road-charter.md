@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Grassland Sky Road Charter Service | Departures from",
-  "description": "We provide chauffeured charter consultations and route transfer arrangements for the Grassland Sky Road, supporting departures from Beijing, Zhangjiakou",
+  "title": "Grassland Sky Road Charter Service with Beijing Departures",
+  "description": "Chauffeured charter service and route transfer arrangements for the Grassland Sky Road, with departures from Beijing, Zhangjiakou, and nearby areas.",
   "slug": "/services/grassland-sky-road-charter/",
   "type": "service",
   "date": "2026-12-06",

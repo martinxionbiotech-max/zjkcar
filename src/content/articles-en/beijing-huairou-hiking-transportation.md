@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking from Beijing to Huairou: Transport Guide",
-  "description": "When hiking from Beijing to Huairou, how should you arrange public transportation, self-driving, or a chartered car with a driver? This article introduces",
+  "title": "Beijing to Huairou Hiking Transport Guide",
+  "description": "Hiking from Beijing to Huairou? Compare public transportation, self-driving, and a chartered car with a driver for getting there.",
   "slug": "/guides/beijing-huairou-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

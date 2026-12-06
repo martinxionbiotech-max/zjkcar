@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Photography and Hiking",
-  "description": "How to arrange transportation for photography hikes around Beijing? This covers pre-dawn departures for sunrise photography, photography equipment transport",
+  "title": "Beijing Photography Hike Transport: How to Arrange It",
+  "description": "How to arrange transport for photography hikes around Beijing, including pre-dawn departures for sunrise shoots and photography equipment transport.",
   "slug": "/guides/beijing-photography-hiking-transportation/",
   "type": "informational",
   "date": "2026-12-06",

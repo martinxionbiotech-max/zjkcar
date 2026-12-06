@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Small-Group Charter Car Service Around Beijing | For",
-  "description": "Chauffeur-driven charter service for small groups of 2–9 people in and around Beijing, suitable for family trips, outings with friends, hiking, photography",
+  "title": "Beijing Small-Group Charter Car Service for 2-9 People",
+  "description": "Chauffeur-driven charter service for small groups of 2-9 people in and around Beijing, suited to family trips, outings with friends, hiking, and",
   "slug": "/services/beijing-small-group-charter/",
   "type": "service",
   "date": "2026-12-06",

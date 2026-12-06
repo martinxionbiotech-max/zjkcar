@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing to Zhangjiakou Charter Car Guide: Transfer Routes",
-  "description": "When traveling from Beijing to Zhangjiakou, should you choose the high-speed rail, self-driving, or a charter car with a driver? This article introduces the",
+  "title": "Beijing to Zhangjiakou Charter Car Guide",
+  "description": "Compare high-speed rail, self-driving, and charter car with driver options for traveling from Beijing to Zhangjiakou.",
   "slug": "/routes/beijing-to-zhangjiakou/",
   "type": "route",
   "date": "2026-12-06",

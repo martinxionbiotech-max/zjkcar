@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How should transportation be arranged for sunrise",
-  "description": "Sunrise photography transportation around Beijing: early morning departure, parking at shooting locations, transport of photography equipment, waiting and",
+  "title": "Sunrise Photography Transport Around Beijing",
+  "description": "Sunrise photography transport around Beijing: early departures, parking at shooting locations, moving photo gear, waiting, and the return trip.",
   "slug": "/guides/beijing-photography-sunrise-transportation/",
   "type": "guide",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "What's the Difference Between Chartered Cars and Car",
-  "description": "When traveling around Beijing, should you choose a chauffeur-driven chartered car, a self-drive rental, or ride-hailing? Analyze the applicable scenarios of",
+  "title": "Chartered Cars vs. Car Rental in Beijing",
+  "description": "Traveling around Beijing: compare a chauffeur-driven chartered car, a self-drive rental, and ride-hailing, and see which scenario fits each option.",
   "slug": "/guides/beijing-charter-vs-car-rental/",
   "type": "guide",
   "date": "2026-12-06",

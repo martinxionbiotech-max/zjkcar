@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Trailhead Drop-off & Endpoint Pickup Service | Linear",
-  "description": "Planning a linear hike, mountain traverse, or climbing trip from Beijing? We provide trailhead drop-off, remote endpoint pickup, group round-trip, and",
+  "title": "Trailhead Drop-Off and Endpoint Pickup Service for Hikers",
+  "description": "For linear hikes, mountain traverses, or climbing trips from Beijing, we provide trailhead drop-off, remote endpoint pickup, and group round-trip",
   "slug": "/services/hiking-trailhead-pickup/",
   "type": "commercial",
   "date": "2026-12-06",

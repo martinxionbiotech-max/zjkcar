@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Outdoor Travel Transport Guide Around Beijing: How to",
-  "description": "Planning a hiking, mountaineering, skiing, or group trip from Beijing to Zhangjiakou, Chongli, or the Datong area? This article helps you plan a more suitable",
+  "title": "Outdoor Trip Transport Guide Around Beijing",
+  "description": "Planning a hiking, mountaineering, skiing, or group trip from Beijing to Zhangjiakou, Chongli, or the Datong area? Plan a more suitable transport setup.",
   "slug": "/guides/beijing-outdoor-transportation/",
   "type": "guide",
   "date": "2026-12-06",

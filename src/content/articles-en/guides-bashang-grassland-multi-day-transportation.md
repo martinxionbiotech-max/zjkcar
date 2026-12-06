@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to arrange multi-day transportation in Bashang",
-  "description": "How should transportation be arranged for a multi-day itinerary in Bashang Grassland? Compare accommodation and transfers in Zhangbei, Guyuan, and Fengning",
+  "title": "Bashang Grassland Multi-Day Transport Planning",
+  "description": "How to arrange transport for a multi-day Bashang Grassland itinerary, comparing lodging and transfers in Zhangbei, Guyuan, and Fengning.",
   "slug": "/guides/bashang-grassland-multi-day-transportation/",
   "type": "guide",
   "date": "2026-12-06",

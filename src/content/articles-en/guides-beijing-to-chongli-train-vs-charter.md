@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing to Chongli: High-Speed Rail or Private Car?",
-  "description": "Skiing from Beijing to Chongli—how to choose between high-speed rail and a private car? Compare time, ski equipment, hotel transfers, group size, and",
+  "title": "Beijing to Chongli: Train or Private Car?",
+  "description": "Skiing from Beijing to Chongli: choose between high-speed rail and a private car by comparing time, ski gear, hotel transfers, and group size.",
   "slug": "/guides/beijing-to-chongli-train-vs-charter/",
   "type": "guide",
   "date": "2026-12-06",

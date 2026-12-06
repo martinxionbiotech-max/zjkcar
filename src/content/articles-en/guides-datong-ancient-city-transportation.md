@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How should transportation in Datong Ancient City be",
-  "description": "How do you get to Datong Ancient City, how do you get around, and how do you connect to the Yungang Grottoes and the Hanging Temple? This article introduces",
+  "title": "Datong Ancient City: Getting There and Around",
+  "description": "How to reach Datong Ancient City, get around it, and connect to the Yungang Grottoes and the Hanging Temple.",
   "slug": "/guides/datong-ancient-city-transportation/",
   "type": "guide",
   "date": "2026-12-06",

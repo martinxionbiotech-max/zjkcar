@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Rock Climbing, Hiking",
-  "description": "How should transportation be arranged for rock climbing, hiking, and outdoor adventure activities around Beijing? This covers climbing gear transport, team",
+  "title": "Beijing Climbing and Outdoor Adventure Transport",
+  "description": "How to arrange transport for rock climbing, hiking, and outdoor adventures around Beijing, including climbing gear transport and team logistics.",
   "slug": "/guides/beijing-climbing-outdoor-transportation/",
   "type": "informational",
   "date": "2026-12-06",

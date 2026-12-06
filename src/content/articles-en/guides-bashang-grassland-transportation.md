@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Complete Transportation Guide to Bashang Grassland: How to",
-  "description": "How do you get to Bashang Grassland from Beijing? Compare the entrances, driving distances, accommodation options, and multi-day transportation arrangements",
+  "title": "Bashang Grassland Transport Guide: How to Get There",
+  "description": "How do you get to Bashang Grassland from Beijing? Compare entrances, driving distances, lodging options, and multi-day transport arrangements.",
   "slug": "/guides/bashang-grassland-transportation/",
   "type": "guide",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking from Beijing to Yanqing: Transport Guide",
-  "description": "How to arrange public transportation, self-driving, or private car with driver for hiking from Beijing to Yanqing? This article introduces transportation",
+  "title": "Beijing to Yanqing Hiking Transport Guide",
+  "description": "How to arrange public transportation, self-driving, or a private car with driver for hiking from Beijing to Yanqing.",
   "slug": "/guides/beijing-yanqing-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing to Zhangjiakou Charter Service | Cross-Regional",
-  "description": "Chauffeur-driven charter service from Beijing to Zhangjiakou, covering travel transportation needs to Chongli, Zhangbei, Grassland Sky Road and Bashang. Learn",
+  "title": "Beijing to Zhangjiakou Charter Service for Cross-Regional",
+  "description": "Chauffeur-driven charter service from Beijing to Zhangjiakou, covering travel to Chongli, Zhangbei, Grassland Sky Road, and Bashang.",
   "slug": "/services/beijing-to-zhangjiakou-charter/",
   "type": "commercial",
   "date": "2026-12-06",

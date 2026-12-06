@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing Area Team Building Charter Bus Service | Corporate",
-  "description": "Chauffeur-driven charter bus service for corporate team building, outdoor development, and group activities in Beijing and surrounding areas. Supports group",
+  "title": "Beijing Team Building Charter Bus Service for Corporate",
+  "description": "Chauffeur-driven charter bus service for corporate team building, outdoor development, and group activities in Beijing and surrounding areas.",
   "slug": "/services/beijing-team-building-charter/",
   "type": "service",
   "date": "2026-12-06",

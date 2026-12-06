@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Camping Charter Service Around Beijing | Campsite Transfers",
-  "description": "Chauffeur-driven charter transportation for camping around Beijing, suitable for family camping, gatherings with friends, and outdoor groups, with support for",
+  "title": "Beijing Camping Charter Service: Campsite Transfers",
+  "description": "Chauffeur-driven charter transport for camping around Beijing, suited to family camping, gatherings with friends, and outdoor groups.",
   "slug": "/services/beijing-camping-charter/",
   "type": "service",
   "date": "2026-12-06",

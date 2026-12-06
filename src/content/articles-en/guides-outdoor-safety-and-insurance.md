@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Prepare for Outdoor Travel Safety and Insurance?",
-  "description": "How to prepare for safety and insurance for outdoor travel around Beijing? Pre-trip checks covering route assessment, weather, communications, retreat",
+  "title": "Outdoor Travel Safety and Insurance: How to Prepare",
+  "description": "Prepare safety and insurance for outdoor travel around Beijing, with pre-trip checks on route, weather, communications, and retreat.",
   "slug": "/guides/outdoor-safety-and-insurance/",
   "type": "guide",
   "date": "2026-12-06",

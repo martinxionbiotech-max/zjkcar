@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking from Beijing to Mentougou: Transport Guide",
-  "description": "A transportation guide for hiking in Mentougou, Beijing, covering public transit, self-driving, and chartered vehicle options for Lingshan, Baihuashan, and",
+  "title": "Mentougou Hiking Transport Guide from Beijing",
+  "description": "A transport guide for hiking in Mentougou, Beijing, covering public transit, self-driving, and chartered vehicle options for Lingshan, Baihuashan, and",
   "slug": "/guides/beijing-mentougou-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

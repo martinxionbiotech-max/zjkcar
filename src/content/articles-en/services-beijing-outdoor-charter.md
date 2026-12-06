@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Outdoor Chartered Car Service Around Beijing | Hiking",
-  "description": "Providing chauffeured chartered car transportation from Beijing to Zhangjiakou, Chongli, Grassland Sky Road, Datong and surrounding areas. Supporting drop-off",
+  "title": "Beijing Outdoor Chartered Car Service",
+  "description": "Chauffeured charter transport from Beijing to Zhangjiakou, Chongli, Grassland Sky Road, Datong, and nearby areas, with hiking drop-off support.",
   "slug": "/services/beijing-outdoor-charter/",
   "type": "commercial",
   "date": "2026-12-06",

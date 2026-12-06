@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to arrange transportation for hiking from Beijing to",
-  "description": "Transportation planning for hiking from Beijing to Pinggu: mountain area entrances, last-mile public transit connections, endpoint pickups for linear routes",
+  "title": "Pinggu Hiking Transport from Beijing",
+  "description": "Transport planning for hiking from Beijing to Pinggu: mountain entrances, last-mile public transit connections, and endpoint pickups for linear routes.",
   "slug": "/guides/beijing-pinggu-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

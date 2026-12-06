@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Zhangbei Grassland Hiking Guide: Grassland Routes",
-  "description": "How to plan a hike on the Zhangbei Grassland? This article covers grassland hiking route selection, trailhead location, endpoint pickup for linear hikes",
+  "title": "Zhangbei Grassland Hiking Guide: Routes and Logistics",
+  "description": "Plan a Zhangbei Grassland hike with guidance on route selection, trailhead locations, and endpoint pickup for linear routes.",
   "slug": "/guides/zhangbei-grassland-hiking/",
   "type": "destination-guide",
   "date": "2026-12-06",

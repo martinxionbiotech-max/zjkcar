@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Chongli Charter Car Service | Ski Resort Transfers, Hotel",
-  "description": "Providing chauffeured charter car consultation for ski trips in Chongli and surrounding areas, including Zhangjiakou Station transfers, hotel-to-ski-resort",
+  "title": "Chongli Charter Car Service for Ski Resort and Hotel",
+  "description": "Chauffeured charter car service for ski trips in Chongli and surrounding areas, including Zhangjiakou Station transfers and hotel-to-ski-resort rides.",
   "slug": "/services/chongli-charter/",
   "type": "service",
   "date": "2026-12-06",

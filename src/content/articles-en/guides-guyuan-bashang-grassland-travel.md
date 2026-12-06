@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Guyuan Bashang Grassland Travel Guide: Grassland Hiking",
-  "description": "A transportation guide for traveling to Guyuan Bashang Grassland, covering grassland hiking, sightseeing around the lakes, multi-location photography",
+  "title": "Guyuan Bashang Grassland: Hiking and Transport",
+  "description": "A transport guide to Guyuan Bashang Grassland, covering grassland hiking, lakeside sightseeing, and multi-stop photography.",
   "slug": "/guides/guyuan-bashang-grassland-travel/",
   "type": "destination-guide",
   "date": "2026-12-06",

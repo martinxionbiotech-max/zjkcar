@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Zhangjiakou Charter Car Service | Chongli, Grassland Sky",
-  "description": "Providing driver-included charter car consultation and transfer arrangements in Zhangjiakou and surrounding areas, suitable for Chongli skiing, Grassland Sky",
+  "title": "Zhangjiakou Charter Car Service for Chongli and Grassland",
+  "description": "Driver-included charter car service and transfer arrangements in Zhangjiakou and surrounding areas, suited to Chongli skiing and Grassland Sky Road trips.",
   "slug": "/services/zhangjiakou-charter/",
   "type": "service",
   "date": "2026-12-06",

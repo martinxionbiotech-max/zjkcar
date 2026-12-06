@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing Area Hiking Transportation Guide: Trailhead",
-  "description": "How to arrange transportation for hiking around Beijing? This article covers trailhead transfers, mountain roads, parking, ascent and descent times, pickup at",
+  "title": "Beijing Mountain Hiking Transport Guide",
+  "description": "How to arrange transport for hiking around Beijing, covering trailhead transfers, mountain roads, parking, ascent and descent times, and pickup points.",
   "slug": "/guides/beijing-mountain-hiking-transportation/",
   "type": "guide",
   "date": "2026-12-06",

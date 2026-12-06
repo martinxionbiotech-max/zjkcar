@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Hiking Routes in",
-  "description": "How to arrange transportation for hiking trips in Zhangjiakou? This article introduces trailhead drop-off, endpoint pickup for point-to-point traverses, loop",
+  "title": "Zhangjiakou Hiking Transportation Guide",
+  "description": "Learn how to arrange transport for Zhangjiakou hikes, including trailhead drop-off, endpoint pickup for point-to-point traverses, and loop options.",
   "slug": "/guides/zhangjiakou-hiking-transportation/",
   "type": "guide",
   "date": "2026-12-06",

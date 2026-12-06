@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Cycling Events Around",
-  "description": "How to get to cycling routes around Beijing? This article covers bicycle transport, cycling team meetups, start/finish support, return arrangements after",
+  "title": "Cycling Event Transport Around Beijing: A Guide",
+  "description": "How to reach cycling routes around Beijing, with bicycle transport, team meetups, start and finish support, and return arrangements after rides.",
   "slug": "/guides/beijing-cycling-transportation/",
   "type": "informational",
   "date": "2026-12-06",

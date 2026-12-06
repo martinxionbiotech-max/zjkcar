@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Outdoor Gear Transport Checklist: Ski Equipment, Camping",
-  "description": "How to confirm gear space when chartering a vehicle for outdoor trips? Transport checklist, vehicle type selection, and loading precautions for ski equipment",
+  "title": "Outdoor Gear Transport Checklist for Charter Vehicles",
+  "description": "Confirm gear space when chartering for outdoor trips, with a checklist, vehicle type selection, and loading tips for ski and camping gear.",
   "slug": "/guides/outdoor-gear-transport-checklist/",
   "type": "guide",
   "date": "2026-12-06",

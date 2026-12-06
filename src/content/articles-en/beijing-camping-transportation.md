@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Camping Around Beijing? A",
-  "description": "How do you get to camping spots around Beijing? This article introduces transportation options for camping around Beijing, camp shuttles, transport of tents",
+  "title": "Camping Transport Around Beijing: How to Arrange It",
+  "description": "Learn how to reach camping spots around Beijing, including camp shuttles, tent and gear transport, and the transportation options available.",
   "slug": "/guides/beijing-camping-transportation/",
   "type": "informational",
   "date": "2026-12-06",

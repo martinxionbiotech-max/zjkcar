@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Get from Datong to Mount Heng? Transportation",
-  "description": "What transportation options are available from Datong to Mount Heng? This article introduces public transportation, self-driving, and chauffeured car options",
+  "title": "Datong to Mount Heng Transport Options",
+  "description": "Compare public transportation, self-driving, and chauffeured car options for getting from Datong to Mount Heng.",
   "slug": "/routes/datong-to-mount-hengshan/",
   "type": "route",
   "date": "2026-12-06",

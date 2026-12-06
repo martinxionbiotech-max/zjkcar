@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Get from Datong to the Hanging Temple?",
-  "description": "What transportation options are available from Datong to the Hanging Temple? This article introduces public transportation, self-driving, and chauffeured car",
+  "title": "Datong to the Hanging Temple Transport Options",
+  "description": "Compare public transportation, self-driving, and chauffeured car options for getting from Datong to the Hanging Temple.",
   "slug": "/routes/datong-to-xuankong-temple/",
   "type": "route",
   "date": "2026-12-06",

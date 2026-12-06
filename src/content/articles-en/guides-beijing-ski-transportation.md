@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Complete Guide to Ski Transport from Beijing to Chongli",
-  "description": "For skiing from Beijing to Chongli, how do you compare high-speed rail connections, chartered cars with drivers, and self-driving? This article breaks down",
+  "title": "Beijing to Chongli Ski Transport Guide",
+  "description": "Skiing from Beijing to Chongli: compare high-speed rail connections, chauffeured chartered cars, and self-driving, with each option broken down.",
   "slug": "/guides/beijing-ski-transportation/",
   "type": "guide",
   "date": "2026-12-06",

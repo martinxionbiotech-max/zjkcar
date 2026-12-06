@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Ski Charter Service Around Beijing | Beijing to Chongli Ski",
-  "description": "Chauffeur-driven charter transportation from Beijing to Chongli and nearby ski destinations, suitable for individuals, families, and ski groups, with support",
+  "title": "Beijing Ski Charter Service to Chongli and Nearby Resorts",
+  "description": "Chauffeur-driven charter transportation from Beijing to Chongli and nearby ski destinations, suited to individuals, families, and ski groups.",
   "slug": "/services/beijing-ski-charter/",
   "type": "service",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How Should Transportation Be Arranged for Photography on",
-  "description": "How should transportation be arranged for photography on Bashang Grassland? This article introduces sunrise and sunset shooting locations, transportation of",
+  "title": "Bashang Grassland Photography Transport Guide",
+  "description": "How to arrange transport for photography on Bashang Grassland, including sunrise and sunset shooting locations and photography gear transport.",
   "slug": "/guides/bashang-photography-transportation/",
   "type": "guide",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing Airport & Train Station Outdoor Travel Transfer",
-  "description": "Beijing airport and train station pickup plus chauffeured charter services for outdoor travel. Suitable for out-of-town tourists, hiking groups, ski trips",
+  "title": "Beijing Airport and Train Station Transfers for Outdoor",
+  "description": "Beijing airport and train station pickup plus chauffeured charter services for outdoor travel, suited to out-of-town tourists, hiking groups, and ski",
   "slug": "/services/beijing-station-airport-transfer/",
   "type": "service",
   "date": "2026-12-06",

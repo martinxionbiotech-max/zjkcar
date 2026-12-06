@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Choose a Chongli Ski Resort? Genting, Thaiwoo",
-  "description": "Comparing Chongli's main ski resorts from the perspectives of accommodation, transportation, ski runs, rentals, and group composition—not ranked by",
+  "title": "Choosing a Chongli Ski Resort: Genting, Thaiwoo",
+  "description": "Compare Chongli's main ski resorts by lodging, transport, runs, rentals, and group type, without a ranking.",
   "slug": "/guides/chongli-ski-resorts-comparison/",
   "type": "guide",
   "date": "2026-12-06",

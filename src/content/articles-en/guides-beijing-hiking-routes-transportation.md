@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking Routes Around Beijing with Transportation Tips: How",
-  "description": "Plan hiking trips around Beijing by starting from the trailhead, endpoint, parking, public transit last-mile connections, and return arrangements, suitable for",
+  "title": "Beijing Hiking Routes and Transport Tips",
+  "description": "Plan Beijing hikes around the trailhead, endpoint, parking, public transit last-mile connections, and return arrangements, with options for different",
   "slug": "/guides/beijing-hiking-routes-transportation/",
   "type": "guide",
   "date": "2026-12-06",

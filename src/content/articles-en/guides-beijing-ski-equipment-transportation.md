@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Guide to Ski Equipment Transport and Resort Transfers",
-  "description": "When traveling from Beijing to Chongli for skiing, besides passenger transport, you also need to consider transporting skis, boots, helmets, and luggage. Learn",
+  "title": "Ski Gear Transport and Resort Transfers Guide",
+  "description": "Traveling from Beijing to Chongli to ski? Beyond passengers, plan how to move skis, boots, helmets, and luggage, and learn the transfer options.",
   "slug": "/guides/beijing-ski-equipment-transportation/",
   "type": "guide",
   "date": "2026-12-06",

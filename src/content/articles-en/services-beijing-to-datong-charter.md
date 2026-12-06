@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing to Datong Chartered Car Service | Cross-City",
-  "description": "Chauffeur-driven chartered car consultation from Beijing to Datong, suitable for family trips, travel with friends, ancient city tours, and transfers to",
+  "title": "Beijing to Datong Chartered Car Service for Cross-City",
+  "description": "Chauffeur-driven chartered car service from Beijing to Datong, suited to family trips, travel with friends, ancient city tours, and transfers.",
   "slug": "/services/beijing-to-datong-charter/",
   "type": "commercial",
   "date": "2026-12-06",

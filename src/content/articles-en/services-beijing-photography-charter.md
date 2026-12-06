@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing Area Photography Charter Service | Sunrise &",
-  "description": "Chauffeur-driven charter service for landscape photography around Beijing, suitable for photography enthusiasts, photographers, and small teams, supporting",
+  "title": "Beijing Photography Charter Service",
+  "description": "Chauffeur-driven charter service for landscape photography around Beijing, suited to photography enthusiasts, photographers, and small teams.",
   "slug": "/services/beijing-photography-charter/",
   "type": "service",
   "date": "2026-12-06",

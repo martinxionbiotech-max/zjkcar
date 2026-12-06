@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Bashang Grassland Chartered Car Service | Departures from",
-  "description": "Chartered car with driver inquiries for Bashang Grassland, supporting departures from Beijing, grassland accommodation transfers, roadside photography, family",
+  "title": "Bashang Grassland Chartered Car Service",
+  "description": "Chartered car with driver for Bashang Grassland, with departures from Beijing, lodging transfers, roadside photography stops, and family trips.",
   "slug": "/services/bashang-grassland-charter/",
   "type": "service",
   "date": "2026-12-06",

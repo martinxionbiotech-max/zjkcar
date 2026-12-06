@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How should families arrange outdoor transportation around",
-  "description": "How should transportation be arranged for outdoor trips around Beijing with children, elderly family members, or strollers? Explain the decision structure for",
+  "title": "Family Outdoor Transport Around Beijing",
+  "description": "How to arrange transport for outdoor trips around Beijing with children, elderly family members, or strollers, and how to structure the decision.",
   "slug": "/guides/beijing-family-outdoor-transportation/",
   "type": "guide",
   "date": "2026-12-06",

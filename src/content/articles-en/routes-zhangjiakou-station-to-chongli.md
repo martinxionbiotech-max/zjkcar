@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Get from Zhangjiakou Station to Chongli? High-Speed",
-  "description": "After arriving at Zhangjiakou Station by high-speed rail, how do you get to hotels and ski resorts in Chongli? This article compares public transport, taxis",
+  "title": "Zhangjiakou Station to Chongli Transport Guide",
+  "description": "Compare public transport, taxis, and other options for reaching Chongli hotels and ski resorts after arriving at Zhangjiakou Station by high-speed rail.",
   "slug": "/routes/zhangjiakou-station-to-chongli/",
   "type": "route",
   "date": "2026-12-06",

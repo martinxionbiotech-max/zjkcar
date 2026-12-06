@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking from Beijing to Fangshan: Transport Guide",
-  "description": "A transportation guide for hiking in Fangshan, Beijing, covering public transit, self-driving, and chartered vehicle options for mountain hiking in Fangshan",
+  "title": "Fangshan Hiking Transport Guide from Beijing",
+  "description": "A transport guide for hiking in Fangshan, Beijing, covering public transit, self-driving, and chartered vehicle options for mountain hikes in Fangshan.",
   "slug": "/guides/beijing-fangshan-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

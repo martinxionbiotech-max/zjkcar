@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Datong Chartered Car Service | Transfers to Datong Ancient",
-  "description": "Providing consultation for chauffeured car service and attraction transfers in Datong, covering itinerary planning for Datong Ancient City, Yungang Grottoes",
+  "title": "Datong Chartered Car Service and Ancient City Transfers",
+  "description": "Chauffeured car service and attraction transfers in Datong, covering itinerary planning for Datong Ancient City, Yungang Grottoes, and nearby sites.",
   "slug": "/services/datong-charter/",
   "type": "service",
   "date": "2026-12-06",

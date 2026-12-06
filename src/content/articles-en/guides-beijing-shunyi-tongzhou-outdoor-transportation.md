@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How should transportation be arranged for outdoor",
-  "description": "How should transportation be arranged for camping, cycling, family outdoor activities, and team activities around Shunyi and Tongzhou? Compare the applicable",
+  "title": "Shunyi and Tongzhou Outdoor Transport",
+  "description": "How to arrange transport for camping, cycling, family outdoor activities, and team activities around Shunyi and Tongzhou, and which options fit each.",
   "slug": "/guides/beijing-shunyi-tongzhou-outdoor-transportation/",
   "type": "guide",
   "date": "2026-12-06",

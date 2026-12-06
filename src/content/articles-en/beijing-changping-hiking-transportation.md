@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Hiking from Beijing to Changping: Transport Guide",
-  "description": "How do you get from Beijing to Changping for hiking? Starting from the Changping mountains, the Ming Tombs area, Juyongguan, and Great Wall scenic areas, this",
+  "title": "Beijing to Changping Hiking Transport Guide",
+  "description": "How do you get from Beijing to Changping for hiking? Covers the Changping mountains, Ming Tombs area, Juyongguan, and Great Wall scenic areas.",
   "slug": "/guides/beijing-changping-hiking-transportation/",
   "type": "informational",
   "date": "2026-12-06",

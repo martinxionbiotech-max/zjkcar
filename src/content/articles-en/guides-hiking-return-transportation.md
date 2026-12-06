@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange the Return Trip After Hiking? A Guide to",
-  "description": "How do you get back after hiking around Beijing? This article covers mountain public transportation, hiking delays, group pickup, pickup at different",
+  "title": "Getting Back After a Hike: Return Transport",
+  "description": "Plan your return after hiking around Beijing, covering mountain buses, delays, group pickup, and pickup at different points.",
   "slug": "/guides/hiking-trip-return-transportation/",
   "type": "scenario",
   "date": "2026-12-06",

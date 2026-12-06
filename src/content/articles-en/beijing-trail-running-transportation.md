@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How to Arrange Transportation for Trail Running Around",
-  "description": "How to arrange transportation for trail running and mountain running around Beijing? This article covers running group meetups, race start/finish shuttles",
+  "title": "Trail Running Transport Around Beijing: A Guide",
+  "description": "How to arrange transport for trail and mountain running around Beijing, including running group meetups and race start and finish shuttles.",
   "slug": "/guides/beijing-trail-running-transportation/",
   "type": "informational",
   "date": "2026-12-06",

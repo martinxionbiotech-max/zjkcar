@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Beijing to Datong Travel Transport Guide: Ancient City",
-  "description": "Traveling from Beijing to Datong, Shanxi—how to choose between high-speed rail, self-driving, or a chauffeured private car? This article covers transport",
+  "title": "Beijing to Datong Transport Guide",
+  "description": "Compare high-speed rail, self-driving, and chauffeured private car options for traveling from Beijing to Datong, Shanxi.",
   "slug": "/routes/beijing-to-datong/",
   "type": "route",
   "date": "2026-12-06",

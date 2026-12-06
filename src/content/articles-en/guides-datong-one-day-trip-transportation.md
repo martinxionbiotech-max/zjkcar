@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Datong One-Day Tour Transportation Guide | How to Arrange",
-  "description": "How to plan a one-day tour in Datong? This article introduces the geographical locations, transportation options, route combinations, and time planning for",
+  "title": "Datong One-Day Trip: Transport and Route Planning",
+  "description": "Plan a one-day Datong trip with site locations, transport options, route combinations, and time planning.",
   "slug": "/guides/datong-one-day-trip-transportation/",
   "type": "guide",
   "date": "2026-12-06",

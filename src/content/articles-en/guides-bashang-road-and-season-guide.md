@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Bashang Grassland Road and Seasonal Guide: Road Closures",
-  "description": "How do you judge the roads, weather, and travel windows in different seasons on the Bashang Grassland? An explanation of traffic conditions, sunrise and",
+  "title": "Bashang Grassland Road and Season Guide",
+  "description": "How to judge roads, weather, and travel windows across seasons on Bashang Grassland, with traffic conditions and sunrise and sunset notes.",
   "slug": "/guides/bashang-road-and-season-guide/",
   "type": "guide",
   "date": "2026-12-06",

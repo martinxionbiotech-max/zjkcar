@@ -1,7 +1,7 @@
 ---
 {
-  "title": "How Are Charter Vehicle Costs Calculated for Outdoor Trips",
-  "description": "What factors determine the cost of chartering a vehicle with a driver for trips around Beijing? Learn about the cost components of one-way, round-trip",
+  "title": "Charter Vehicle Costs for Beijing Outdoor Trips",
+  "description": "What determines the cost of chartering a vehicle with a driver for trips around Beijing? Learn the cost components of one-way and round-trip charters.",
   "slug": "/guides/beijing-charter-pricing-guide/",
   "type": "guide",
   "date": "2026-12-06",
