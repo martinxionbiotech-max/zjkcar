@@ -372,8 +372,7 @@ Before publishing, verify:
 
 In particular, do not add unverified fixed travel times, fixed prices, or fixed shuttle schedules to the page.
 
-## Example Walkthrough
-
+## Scenario
 Example: Departing from Beijing at 18:00 on Friday, 2 people with light luggage can first compare high-speed rail plus shuttle; 5 people with ski equipment need to compare a full vehicle charter. If you must be back in Beijing before 16:00 on Sunday, the return time should be calculated backward from the time skiing ends, rather than looking only at one-way kilometers.
 
 *The example is only used to illustrate the decision structure and does not represent actual schedules, fares, or traffic conditions.*

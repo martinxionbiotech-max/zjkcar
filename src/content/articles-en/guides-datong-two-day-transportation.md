@@ -51,8 +51,7 @@ For a two-day itinerary, I recommend changing accommodation only once, or simply
 
 A few verification notes on this table. For high-speed rail plus taxi, check whether ride-hailing coverage is reliable at the Yungang and Hunyuan ends on the day you travel, and have a backup number for a local taxi. For self-driving, confirm parking at each site before you leave, and don't assume mountain-road conditions match what you see on a map. For a chartered car, ask upfront whether waiting time and the driver's overnight stay are included, and whether the quote covers cross-county travel. Those are the questions that turn a quoted price into a real one.
 
-## Example Walkthrough
-
+## Scenario
 Take a group of four, two days, Day 1 Yungang plus the ancient city, Day 2 Xuankong Temple plus Mount Hengshan. Stay in the city center the first night, leave early for Hunyuan on the second day, and return in the afternoon. If the return train on the second day is early, I would drop Mount Hengshan and keep only the Xuankong Temple. Squeezing time on the mountain to catch a train is the worst version of this trip.
 
 Run the same group through the other structure and the trade-off becomes clear. With Day 1 as Yungang and Day 2 as the ancient city, nobody has to wake before dawn, and the station run is short. You see less, but you see it calmly. That's the choice each traveler has to make, and there's no single right answer.

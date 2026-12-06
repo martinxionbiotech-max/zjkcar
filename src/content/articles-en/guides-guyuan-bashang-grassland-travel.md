@@ -651,8 +651,7 @@ Key items to verify:
 
 This article does not provide unverified specific route distances, drive times, attraction opening hours, or market prices. If real operational data becomes available later, it can be gradually added.
 
-## Example Scenario
-
+## Scenario
 Example: Four people go to the same mountain area for a weekend. Two want to hike a loop, and two want to wait at the endpoint for pickup. For the loop portion, one vehicle can be shared to wait. For a linear route, the endpoint location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure differs, and so does the transportation plan.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*

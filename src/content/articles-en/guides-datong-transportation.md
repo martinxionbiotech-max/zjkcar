@@ -103,8 +103,7 @@ You can complete one key direction, but it's not recommended to cram Yungang, th
 *Distance reference: Datong Old City–Yungang 15–20 km; Old City–Hanging Temple/Hengshan 60–70 km.*
 
 
-## Example Walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing," 2 people traveling light can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances and return-trip waiting. Listing the four variables—people, gear, start/end points and time—usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure and does not represent an actual route or quote.*

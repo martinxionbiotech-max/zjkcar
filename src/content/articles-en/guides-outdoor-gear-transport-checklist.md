@@ -93,8 +93,7 @@ Usually yes, but gear shape matters too. Several small items may affect loading 
 
 It depends on the day's vehicle space and other passengers' luggage. Stating it in advance is more reliable than adding on the fly.
 
-## Example Walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light gear can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. List the four variables—people, gear, origin/destination, and timing—and the plan usually becomes clearer.
 
 *Examples are for illustrating the decision structure only and do not represent actual routes or quotes.*

@@ -54,8 +54,7 @@ No dependence on long mountain roads
 
 Do not make "hiking intensity" the sole goal of a family trip. When the children are doing well, walk more. When they are not, have a fallback point to retreat to.
 
-## Example walkthrough
-
+## Scenario
 Example: 4 adults, 2 children, a stroller and two days of luggage, traveling from Beijing to Chongli. By high-speed rail, you need to account for platform transfers, shuttle buses and the hotel entrance. By chartered car, you need to confirm child seats, trunk space and whether temporary parking is possible at the hotel door. In this combination, fewer transfers matter more than the per-person ticket price.
 
 ## The Author's Take

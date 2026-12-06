@@ -52,8 +52,7 @@ After the sunrise shoot ends, the team may continue to another location or retur
 
 If you still need to catch a high-speed train or a flight that day, don't estimate the return time based on "we leave as soon as the shoot is done." Packing equipment, breakfast, and road congestion all need to be factored in. A shoot that ends at 07:00 can easily turn into a 09:00 departure once the gear is stowed and everyone has eaten.
 
-## Example Walkthrough
-
+## Scenario
 Take a three-person photography team with sunrise at 05:30 and a 20-minute walk from the parking point to the shooting location. They should be at the parking point by 04:30 at the latest, which means leaving the hotel at 03:50. If they also need to change clothes and organize equipment in the car, the departure time moves even earlier. Confirming the parking spot and the shooting location the night before is far more reliable than trying to find the way at dawn.
 
 ## The Author's Take

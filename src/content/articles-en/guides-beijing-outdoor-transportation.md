@@ -250,8 +250,7 @@ For group teams, confirming the meeting point, vehicle space, and return arrange
 
 > Editor's note: The specific routes, public transport, scenic area opening, road, and transfer information in this article should be verified before publication, and the last verification date should be noted on the relevant pages. The number of people and activity durations in the case are used only to illustrate transport decisions and should not be treated as actual route commitments or pricing bases.
 
-## Example walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing," two people with light packs can prioritize public transport plus local transfers. Five people with camping or photography equipment need to first confirm vehicle loading, the activity entrance, and return waiting. Listing the four variables — people, equipment, start/finish points, and time — usually makes the options clearer.
 
 *The example is used only to illustrate the decision structure and does not represent an actual route or quote.*

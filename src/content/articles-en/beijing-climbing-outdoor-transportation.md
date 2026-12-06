@@ -739,8 +739,7 @@ Do not use unauthorized event or club images to pass them off as service cases o
 
 ---
 
-## Example Walkthrough
-
+## Scenario
 Example: 2 people hiking light and 6 people carrying photography equipment are two different transport plans. The former can compare public transport and short-distance shuttles. The latter requires first confirming gear volume, start-point parking, end-point pickup, and driver waiting time. Do not choose a vehicle based on passenger count alone.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

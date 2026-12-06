@@ -672,8 +672,7 @@ To inquire, submit your travel date, number of people, departure point, activity
 ---
 
 
-## Example Walkthrough
-
+## Scenario
 Example: Four people head to the same mountain area for the weekend; two want to hike a loop and two want to be picked up at the endpoint. The loop portion can share one vehicle waiting; a linear route requires listing the endpoint location, pickup time, and return method separately. Same destination, different route structure, different transport plan.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*

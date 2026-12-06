@@ -532,8 +532,7 @@ This article does not provide unverified hiking route distances, elevations, dri
 | Region | Southwest Beijing |
 | Content status | Pending fact verification and publishing |
 
-## Example Scenario
-
+## Scenario
 Example: Four people go to the same mountain area for the weekend. Two want to hike a loop, and two want to be picked up at the endpoint. For the loop portion, one vehicle can be shared for waiting. For a linear route, the endpoint location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure differs, so the transportation plan differs too.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

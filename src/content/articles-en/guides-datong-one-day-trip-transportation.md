@@ -503,8 +503,7 @@ For visitors who need consecutive transfers between multiple attractions, family
 - [Beijing charter cost calculation guide](/en/guides/beijing-charter-pricing-guide/)
 - [General guide to outdoor travel transportation around Beijing](/en/guides/beijing-outdoor-transportation/)
 
-## Example scenario
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light luggage can prioritize public transportation plus local connections; 5 people with camping or photography equipment need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start and end points, and time—usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

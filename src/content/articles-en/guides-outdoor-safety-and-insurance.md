@@ -70,8 +70,7 @@ Mountain weather changes quickly. In strong winds, heavy rain, lightning, snowfa
 
 Set the turnaround time before you start walking, and write it where everyone can see it. A turnaround time is not a suggestion; it is the point at which the group turns around no matter how close the summit looks. Pair it with a weather trigger: if thunder is heard, if visibility drops below a set distance, or if wind makes standing unstable, the group stops and reassesses. Deciding these rules on the trail, when everyone is tired and invested, is much harder than deciding them at the trailhead.
 
-## Example Scenario
-
+## Scenario
 Example: 6 people plan a one-day hike, with a vehicle picking them up at the endpoint. The weather deteriorates in the afternoon, and the group is two hours behind schedule. At this point, priority should be given to contacting the driver to explain the delay, confirming the waiting window at the endpoint, and assessing whether to turn back; do not speed up the descent just to catch the vehicle.
 
 Speeding up on a wet descent to save the driver a wait is how minor delays turn into injuries. The driver's time is recoverable; a fall on slick rock is not. If contact can't be made, the group should default to the safer option: slow down, stay together, and use the alternate pickup point if one was agreed.

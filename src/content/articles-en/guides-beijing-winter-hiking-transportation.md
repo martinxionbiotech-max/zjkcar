@@ -54,8 +54,7 @@ Return not dependent on nighttime mountain roads
 
 Point-to-point traverses require stricter endpoint pickup and delay contingency plans. Teams should agree on a "latest turnaround time," not just look at the estimated completion time.
 
-## Example Walkthrough
-
+## Scenario
 Example: 5 people, winter day hike, planned return to the parking point at 15:30. If the highest point is reached only at 14:00, based on winter daylight and descent speed, turnaround should begin; if you insist on finishing, the return may run into darkness. Transportation arrangements should include the "latest pickup time" in the plan.
 
 ## The Author's Take

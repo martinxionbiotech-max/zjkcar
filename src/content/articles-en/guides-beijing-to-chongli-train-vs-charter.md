@@ -74,8 +74,7 @@ Usually it's less economical than high-speed rail, but if you have lots of ski e
 Yes. Arranging the outbound and return legs separately is sometimes more suitable than a private car or public transport the whole way.
 
 
-## Example walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*

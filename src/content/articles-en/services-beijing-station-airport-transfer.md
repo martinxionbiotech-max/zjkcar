@@ -517,8 +517,7 @@ If you are preparing to depart from Beijing for Zhangjiakou, Chongli, Caoyuan Ti
 12. Follow the website's existing SEO, breadcrumb, and structured data standards. Do not fabricate Review, AggregateRating, or unverified LocalBusiness data.
 13. This page should establish reasonable internal links with the outdoor charter main service page, ski charter page, hiking start/end pickup page, and team building charter page.
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If they take the high-speed rail, the two legs of "station to hotel" and "hotel to ski resort" need to be calculated separately. If they charter a vehicle, you need to confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time. Before quoting, separate the number of people, equipment, start/end points, and waiting time so different plans can be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

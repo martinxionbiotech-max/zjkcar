@@ -552,8 +552,7 @@ If you are planning a trip to Zhangjiakou, Chongli, Grassland Sky Road, or Basha
 ---
 
 
-## Example Scenario
-
+## Scenario
 Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if using a chartered car, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different plans be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

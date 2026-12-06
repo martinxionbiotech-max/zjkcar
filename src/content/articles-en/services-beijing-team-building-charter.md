@@ -506,8 +506,7 @@ If you are preparing to organize a company team-building event around Beijing, o
 11. This page should establish internal links with the main outdoor charter service page, camping charter service page, and destination guides.
 12. It is recommended to establish a separate inquiry process for corporate clients in the future, but the existing website forms and actual business processing capabilities should be confirmed first before deciding whether to develop it.
 
-## Example Scenario
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days' luggage. If traveling by high-speed rail, the "station to hotel" and "hotel to ski resort" transfer segments need to be calculated separately. If using a charter vehicle, confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time. Before quoting, separate the number of people, equipment, origin/destination, and waiting time so different options can be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

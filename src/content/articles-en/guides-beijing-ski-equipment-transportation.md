@@ -571,8 +571,7 @@ If using vehicle images, ensure the images accurately match the actual service v
 - Check whether all internal links have been published.
 - Check whether the commercial inquiry entry at `/services/beijing-ski-charter/` is valid.
 
-## Example Scenario
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light gear can prioritize public transport plus local transfers. 5 people with camping or photography equipment need to first confirm vehicle loading, activity access points, and return waiting. Listing the four variables—people, equipment, origin/destination, and time—usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

@@ -395,8 +395,7 @@ Beijing family charter service with driver, suitable for outings with children, 
 7. Do not add Review, AggregateRating or LocalBusiness structured data without a genuine operational basis.
 8. Keep the page focused on family travel transport needs and do not expand it into a general family travel guide, to avoid keyword overlap with tourism content pages.
 
-## Example Walkthrough
-
+## Scenario
 Example: A family of 5 with 3 sets of ski equipment and children's luggage travels from Beijing to Chongli for two nights. Self-driving requires confirming winter tires and parking; high-speed rail requires solving station transfers; chartering requires factoring in ski equipment loading, hotel waiting and the return trip together. With the same number of people but different equipment, the vehicle type and cost will change.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

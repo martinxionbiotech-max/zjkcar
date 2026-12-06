@@ -497,8 +497,7 @@ Key items to verify:
 
 Special note: do not imply that the website has a partnership with any ski resort or hotel unless a provable partnership actually exists.
 
-## Example Walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing", 2 people with light luggage can prioritize public transport plus local transfers. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

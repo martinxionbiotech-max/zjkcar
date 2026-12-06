@@ -637,8 +637,7 @@ Whether it is a one-way transfer from Beijing to Zhangjiakou, pickup at Zhangjia
 ---
 
 
-## Example Scenario
-
+## Scenario
 Example: Departing Beijing at 18:00 on Friday, 2 people with light luggage should first compare high-speed rail plus shuttle; 5 people with ski equipment should compare a full-vehicle charter. If you must be back in Beijing before 16:00 on Sunday, calculate the return time backward from the skiing finish time, rather than looking only at one-way kilometers.
 
 *The example is only used to illustrate the decision structure and does not represent actual schedules, fares, or traffic conditions.*

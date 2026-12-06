@@ -119,8 +119,7 @@ Most hotels provide a storage area or have related arrangements, but policies di
 *Distance reference: Beijing–Chongli approx. 220–240 km; Beijing–Zhangjiakou approx. 200 km; Taizicheng station–resorts 5–20 km.*
 
 
-## Example walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing", 2 people with light packing can prioritize public transport plus local shuttles; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances and return waiting. Listing the four variables of people, gear, start/end points and time usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure and does not represent an actual route or quote.*

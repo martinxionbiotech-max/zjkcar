@@ -529,8 +529,7 @@ Whether it's Beijing to Chongli, Zhangjiakou Station to the hotel, or transfers 
 ---
 
 
-## Example Scenario
-
+## Scenario
 Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time need to be confirmed. Only by separating the number of people, equipment, start/end points, and waiting time before quoting can different plans be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

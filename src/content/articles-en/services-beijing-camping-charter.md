@@ -546,8 +546,7 @@ Departing from Beijing for Zhangjiakou, Chongli, Grassland Sky Road, and other c
 10. Follow the existing website's SEO, breadcrumb, and page structured data standards, and do not fabricate reviews, star ratings, or company qualifications.
 11. This page should establish internal links with the Beijing outdoor charter service and Grassland Sky Road travel pages to connect camping scenarios with regional destinations.
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Before quoting, separate the number of people, equipment, start and end points, and waiting duration so different plans can be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

@@ -57,8 +57,7 @@ The return trip deserves more structure than the outbound trip, not less. People
 
 Before departure, each vehicle leader confirms their list against the boarding list and reports to the overall organizer. Only when every vehicle leader has confirmed does the convoy leave. Anyone leaving on their own should confirm in writing in advance, with a message to the organizer stating the time and method of departure. Discovering someone is missing at departure time is the worst possible outcome, and a written confirmation prevents it.
 
-## Example walkthrough
-
+## Scenario
 Example: 24 people, 2 vehicles, half a day at one campsite and half a day at one scenic area. In the morning, the two vehicles depart from different meeting points, and in the afternoon they meet at the scenic area parking lot; the return trip takes attendance by vehicle. If only one bus is booked, the second transfer and material transport will be harder to coordinate.
 
 Walk through that example in detail. Vehicle A picks up 13 people at the main meeting point at 7:30. Vehicle B picks up 11 people at the backup point at 7:45. Both arrive at the campsite by 8:30, and the vehicle leaders confirm their lists before anyone starts the activity. At noon, materials for the afternoon session are moved into Vehicle A, which will arrive at the scenic area first. Vehicle B carries the water and first-aid kit. At the scenic area, Vehicle A waits in the designated lot until Vehicle B arrives, then both unload. On the return trip, each vehicle leader checks their own list, and the organizer confirms with both leaders before the convoy leaves. If one bus had been booked instead, the morning pickup would take longer, the afternoon transfer would require the same bus to shuttle twice, and the materials would compete with passengers for space.

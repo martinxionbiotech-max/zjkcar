@@ -398,8 +398,7 @@ We will confirm vehicle arrangements and quotes based on the specific destinatio
 - [Beijing Multi-Day Outdoor Travel Charter Service](/en/services/beijing-multi-day-charter/)
 - [Beijing Charter Cost Calculation Guide](/en/guides/beijing-charter-pricing-guide/)
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski gear and two days of luggage. By high-speed rail, the "station to hotel" and "hotel to ski resort" transfers must be calculated separately. By charter, you need to confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return timing. Only by separating headcount, equipment, origin/destination, and waiting time before quoting can you compare different options.
 
 *The example is for illustrating the decision structure only and does not represent an actual quote or vehicle availability.*

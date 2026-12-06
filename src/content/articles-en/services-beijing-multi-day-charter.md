@@ -534,8 +534,7 @@ If you are preparing to travel from Beijing to Zhangjiakou, Chongli, Grassland S
 13. This page should have reasonable internal links to the general outdoor charter service page and the team-building, camping, photography and ski service pages.
 14. It is recommended to use this page as the commercial entry point for multi-day charters and to link it with specific destination and route guides.
 
-## Example walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing, with 4 sets of ski equipment and two days' luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, you need to confirm the loading, driver waiting, and return timing for a 7-seat or 9-seat vehicle. Before quoting, separate the number of people, equipment, origin and destination, and waiting time so that different options can be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

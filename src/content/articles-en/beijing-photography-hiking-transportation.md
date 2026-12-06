@@ -811,8 +811,7 @@ Do not use works from other photographers or photography agencies to pass off as
 
 ---
 
-## Example Illustration
-
+## Scenario
 Example: 2 people hiking light and 6 people carrying photography equipment are two different transportation plans. The former can compare public transportation and short-distance shuttles. The latter must first confirm equipment volume, starting point parking, endpoint pickup, and driver waiting time. Do not choose a vehicle based only on the number of people.
 
 *The example is only used to illustrate the decision structure and does not represent actual routes or quotes.*

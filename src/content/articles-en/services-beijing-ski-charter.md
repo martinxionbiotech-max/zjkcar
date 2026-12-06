@@ -455,8 +455,7 @@ For skiers traveling from Beijing to Chongli, especially groups traveling togeth
 10. Follow the existing website's structured data conventions for Article, BreadcrumbList, or Service pages; do not fabricate reviews, star ratings, or unverified business qualifications.
 11. This page should establish bidirectional internal links with the Beijing to Chongli Skiing Transport Guide, creating a relationship where informational pages capture traffic and commercial pages convert inquiries.
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments must be calculated separately; if chartering a vehicle, confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time. Before quoting, separate the number of people, equipment, origin/destination, and waiting duration to compare different options.
 
 *The example is for illustrating the decision structure only and does not represent actual pricing or vehicle availability.*

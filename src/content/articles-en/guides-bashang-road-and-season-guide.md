@@ -54,8 +54,7 @@ Photography itineraries should be arranged around light, not the number of attra
 - That day's cloud cover and wind;
 - Whether there is backup accommodation for the return.
 
-## Example walkthroughs
-
+## Scenario
 Example: 4 people, two days and one night, visiting Zhangbei in mid-September. Arrive on the first afternoon and shoot in the evening; return after sunrise on the second day. The transport focus is the accommodation-to-viewpoint leg, the pre-dawn departure, and the return trip on the second day—not stringing together three counties in one day.
 
 Example: 5 people in winter want to do a same-day round trip from Beijing to Grassland Sky Road. I would first confirm road and open status, then judge whether it is worth setting out; if the information is unclear, switching to a winter destination that can be confirmed is more reliable.

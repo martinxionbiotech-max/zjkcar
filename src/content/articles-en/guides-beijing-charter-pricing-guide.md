@@ -690,8 +690,7 @@ If vehicle types are shown, they should match the vehicle types actually availab
 - Check whether the `/contact/` contact entry is working.
 - Check whether all internal links have been published.
 
-## Example Walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light luggage can prioritize public transportation plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. Listing the four variables of people, gear, origin/destination, and timing usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

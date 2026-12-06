@@ -586,8 +586,7 @@ Key items to confirm:
 
 This article does not provide unverified hiking route distances, elevations, driving times, scenic area opening hours, or charter quotes.
 
-## Example Scenario
-
+## Scenario
 Example: Four people go to the same mountain area for the weekend. Two want to hike a loop, and two want to be picked up at the endpoint. The loop portion can share one vehicle waiting; for the point-to-point route, the endpoint location, pickup time, and return method need to be listed separately. Same destination, different route structures, different transportation plans.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*

@@ -325,8 +325,7 @@ Do not fabricate train schedules, resort opening status, hotel transfers, vehicl
 
 If specific resorts are added later, create separate destination or resort topic pages and link them to this page through internal links.
 
-## Example walkthrough
-
+## Scenario
 Example: two people with light luggage leaving Beijing at 18:00 on Friday should compare high-speed rail plus transfers first. Five people with ski gear need to compare a full-vehicle charter. If they must be back in Beijing before 16:00 on Sunday, calculate the return time backward from when skiing ends, not from one-way kilometers alone.
 
 *The example illustrates the decision structure only. It does not represent actual schedules, ticket prices or traffic conditions.*

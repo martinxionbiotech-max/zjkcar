@@ -386,8 +386,7 @@ If you already have a GPX, KML, or map route, you can also provide route informa
 ---
 
 
-## Example scenario
-
+## Scenario
 Example: The team originally planned to return from the endpoint at 16:00, but the hike was actually delayed to 17:30. If the driver only waits at the start point, the team will need to call another vehicle. If endpoint pickup and a waiting window are agreed in advance, the return trip will be more controllable. The route's finish time should be treated as part of the transport plan.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

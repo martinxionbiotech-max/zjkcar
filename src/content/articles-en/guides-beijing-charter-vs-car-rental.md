@@ -608,8 +608,7 @@ Images should highlight the differences between transportation methods, rather t
 - Check the `/contact/` contact entry.
 - Check whether all internal links have been published.
 
-## Example walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, origin and destination, and time—usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

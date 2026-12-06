@@ -558,8 +558,7 @@ Images should not imply that vehicles already have unconfirmed pet-specific conf
 - Check whether the `/contact/` contact entry is valid.
 - Check whether all internal links have been published.
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different options be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

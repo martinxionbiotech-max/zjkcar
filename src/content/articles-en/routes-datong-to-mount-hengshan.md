@@ -525,8 +525,7 @@ If the page indeed displays verified frequently asked questions, FAQPage can be 
 - Confirm the actual coverage of the charter service.
 - Confirm that all internal link target pages have been published.
 
-## Example Simulation
-
+## Scenario
 Example: Departing from Beijing at 18:00 on Friday, two people with light gear can first compare high-speed rail plus transfer; five people with ski equipment should compare a full-vehicle charter. If they must return to Beijing before 16:00 on Sunday, the return time should be calculated backward from the end time of skiing, rather than only looking at one-way kilometers.
 
 *The example is only used to illustrate the decision structure and does not represent actual schedules, ticket prices, or access conditions.*

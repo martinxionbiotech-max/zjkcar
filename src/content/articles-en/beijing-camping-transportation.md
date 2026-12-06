@@ -864,8 +864,7 @@ Image alt text should describe the actual content and location; do not label cam
 
 ---
 
-## Example Walkthrough
-
+## Scenario
 Example: two people hiking with light packs and six people carrying photography equipment are two different transport plans. The former can compare public transport and short transfers; the latter must first confirm equipment volume, parking at the start point, pickup at the end point and driver waiting time. Do not choose a vehicle based on passenger numbers alone.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

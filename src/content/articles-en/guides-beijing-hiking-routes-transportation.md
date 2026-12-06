@@ -231,8 +231,7 @@ Hypothetical cases must not be written as real customer cases. Vehicles must not
 
 *Distance reference: Beijing urban area–entrances approx. 50–120 km, depending on the district and entrance.*
 
-## Example walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local shuttle. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables of people, gear, start and end points, and time usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

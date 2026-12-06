@@ -559,8 +559,7 @@ Focus on verifying:
 
 Special note: Do not interpret "a road exists on the map" as meaning vehicles can legally and safely pass. Do not describe all areas along Grassland Sky Road as open hiking areas.
 
-## Example Scenario
-
+## Scenario
 Example: Four people go to the same mountainous area for the weekend. Two want to hike a loop, and two want to wait at the end point for pickup. For the loop section, one vehicle can be shared for waiting; for a linear route, the end-point location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure is different, so the transport plan is also different.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

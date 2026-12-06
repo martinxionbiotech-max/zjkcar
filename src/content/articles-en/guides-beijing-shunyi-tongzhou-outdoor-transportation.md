@@ -80,8 +80,7 @@ It depends on the campsite's management rules and road conditions. Confirm direc
 
 Confirm in advance the last bus, ride-hailing availability, and driver waiting time. Ride-hailing at remote campsites at night may be unreliable.
 
-## Example walkthrough
-
+## Scenario
 Example: Take the same "two days around Beijing." Two people with light packing can prioritize public transit plus local connections. Five people with camping or photography gear need to confirm vehicle loading, activity entrances, and return waiting first. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*

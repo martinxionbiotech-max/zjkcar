@@ -620,8 +620,7 @@ Do not fabricate LocalBusiness addresses, customer reviews, ratings, partnership
 - Confirm that the contact form can be submitted normally.
 - Confirm that all on-site links are accessible.
 
-## Example walkthrough
-
+## Scenario
 Example: A family of 5 with 3 sets of ski equipment and children's luggage, traveling from Beijing to Chongli for two nights. Self-driving requires confirming winter tires and parking; high-speed rail requires solving station transfers; chartered cars must factor in ski equipment loading, hotel waiting, and the return trip together. With the same number of people, different equipment will change the vehicle type and cost.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

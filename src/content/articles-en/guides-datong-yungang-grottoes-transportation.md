@@ -88,8 +88,7 @@ It can be arranged, but agree in advance on the waiting duration, parking locati
 Yes, but time is tight. You need to start early, limit visit duration, and choose a chartered car or self-driving. If you want to properly see both the grottoes and the Xuankong Temple, split them across two days.
 
 
-## Example walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing," 2 people traveling light can prioritize public transport plus local connections. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure and does not represent an actual route or quote.*

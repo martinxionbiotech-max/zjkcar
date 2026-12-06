@@ -501,7 +501,7 @@ primary_keyword: 大同一日游交通攻略
 - [北京包车费用计算指南](/guides/beijing-charter-pricing-guide/)
 - [北京周边户外旅行交通总指南](/guides/beijing-outdoor-transportation/)
 
-## 例子推演
+## 情景
 
 示例：同样是“北京周边两天”，2 人轻装可以优先公共交通加当地接驳；5 人带露营或摄影装备，则需要先确认车辆装载、活动入口和返程等待。把人员、装备、起终点和时间四个变量列出来，方案通常会更清楚。
 

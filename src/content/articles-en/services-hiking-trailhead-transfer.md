@@ -391,8 +391,7 @@ This page introduces trailhead drop-off, remote endpoint pickup, and outdoor tra
 
 Before publishing, real contact information, service areas, available vehicle types, and the inquiry process should be added. Do not fabricate successful transfer cases, route coverage, vehicle qualifications, or service guarantees.
 
-## Example walkthrough
-
+## Scenario
 Example: A family of 5 with 3 sets of ski equipment and children's luggage, traveling from Beijing to Chongli for two nights. Self-driving requires confirming winter tires and parking; high-speed rail requires solving station transfers; chartering a vehicle means factoring in ski equipment loading, hotel waiting, and the return trip together. With the same number of people but different equipment, the vehicle type and cost will change.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

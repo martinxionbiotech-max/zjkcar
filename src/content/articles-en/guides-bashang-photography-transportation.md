@@ -80,8 +80,7 @@ It depends on the shooting direction. Zhangbei, Guyuan, and Fengning each have d
 Roads, weather, and vehicle conditions need to be confirmed. Winter carries higher risk, and people without ice-and-snow driving experience are not advised to go on their own.
 
 
-## Example Walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," two people traveling light can prioritize public transport plus local transfers. Five people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*

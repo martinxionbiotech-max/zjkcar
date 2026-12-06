@@ -475,8 +475,7 @@ Do not add fictitious Review, AggregateRating, or fabricated scenic-area partner
 - Confirm that the target pages of internal links have been published.
 - Confirm the actual coverage area of the charter service.
 
-## Example Scenario
-
+## Scenario
 Example: Departing from Beijing at 18:00 on Friday with 2 people and light luggage, you can first compare high-speed rail plus a transfer. With 5 people carrying ski equipment, you need to compare a full-vehicle charter. If you must return to Beijing by 16:00 on Sunday, calculate the return time backward from the end time of skiing, rather than looking only at one-way kilometers.
 
 *The example is only used to illustrate the decision structure and does not represent actual schedules, ticket prices or traffic conditions.*

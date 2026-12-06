@@ -400,8 +400,7 @@ Whether it is transfers within Datong city, transport between attractions, or cr
 - [Beijing Area Small Group Charter Service](/en/services/beijing-small-group-charter/)
 - [Beijing Charter Cost Calculation Guide](/en/guides/beijing-charter-pricing-guide/)
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" transfers must be calculated separately; if chartering a vehicle, you need to confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time. Only by separating the number of people, equipment, origin and destination, and waiting duration before quoting can you compare different options.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*

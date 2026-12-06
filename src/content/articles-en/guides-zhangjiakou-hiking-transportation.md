@@ -585,8 +585,7 @@ Consider FAQPage only if it complies with current search engine policies and the
 
 Do not fabricate specific hiking routes, route difficulty, mileage, elevation, opening policies, or vehicle accessibility.
 
-## Example Walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. List the four variables—people, equipment, start/end points, and time—and the plan usually becomes clearer.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*

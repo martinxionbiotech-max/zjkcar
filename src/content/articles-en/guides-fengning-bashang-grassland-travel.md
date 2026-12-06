@@ -660,8 +660,7 @@ Confirm in particular:
 
 This article does not provide unverified route distances, drive times, scenic area opening hours, market prices, or fixed service commitments.
 
-## Example Walkthrough
-
+## Scenario
 Example: Four people go to the same mountain area for a weekend; two want to hike a loop and two want to meet them at the endpoint. For the loop section, one vehicle can be shared while waiting; for a linear route, the endpoint location, meeting time, and return method need to be listed separately. The destination is the same, but the route structure differs, so the transport plan differs too.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*

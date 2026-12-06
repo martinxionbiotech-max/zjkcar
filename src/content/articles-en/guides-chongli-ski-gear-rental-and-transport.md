@@ -76,8 +76,7 @@ It depends on the vehicle type and ski bag dimensions; passenger count alone is 
 
 Policies differ by hotel. Confirm storage areas and drying conditions before booking. Some properties provide a dedicated ski room; others expect gear to stay in the room or a designated area.
 
-## Worked Example
-
+## Scenario
 Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers. By contrast, 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example illustrates the decision structure only and does not represent an actual route or quote.*

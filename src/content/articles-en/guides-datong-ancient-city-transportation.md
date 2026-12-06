@@ -80,8 +80,7 @@ You can take a taxi, public bus, or chartered vehicle, depending on your accommo
 If your focus is the ancient city and the city center, staying in the ancient city is convenient. If you're heading to Yungang early the next morning, staying on the west side may be smoother. Don't decide based on hotel price alone.
 
 
-## Example walkthrough
-
+## Scenario
 Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local shuttles. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure and does not represent an actual route or quote.*

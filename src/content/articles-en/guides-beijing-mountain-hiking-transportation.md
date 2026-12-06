@@ -566,8 +566,7 @@ If you plan to depart from Beijing for hiking in Zhangjiakou, Chongli, Datong or
 7. It is recommended to establish bidirectional internal links with the hiking route guide, return transport guide, and hiking transfer service pages.
 8. If the website uses Article or BreadcrumbList structured data, follow the existing project template; when there are no real reviews and business information, do not generate Review, AggregateRating, or fabricated LocalBusiness data.
 
-## Example Walkthrough
-
+## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*

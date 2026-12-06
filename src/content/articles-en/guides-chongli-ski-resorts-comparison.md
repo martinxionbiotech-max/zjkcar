@@ -88,8 +88,7 @@ You can stay in one area and ski two resorts, but switching hotels every day is 
 
 When choosing transport, don't just compare the one-way price from "Beijing to Chongli." Factor in hotel-to-resort, resort-to-resort transfers, return station drop-off, and waiting time. A cheaper ticket that leaves you stranded at the wrong hour is not cheaper. Ask each provider what happens if the shuttle is full, if the roads are slow, or if your train is delayed.
 
-## Example walkthroughs
-
+## Scenario
 Example: A family of 4, 2 adults and 2 children, staying two nights in Thaiwoo Town, planning to ski two days. If they switch resorts daily, the children's changing, gear rental, and naps get disrupted. The safer plan is Thaiwoo on day one and nearby activities on day two depending on energy, without crossing to Fulong or Wanlong.
 
 Example: A team of 6 with 4 sets of their own gear, staying in Chongli town, wanting to ski Genting and Wanlong. Here the transport focus is gear loading, transfers between the two resorts, and the return. A chartered vehicle is more controllable than high-speed rail plus multiple shuttles.

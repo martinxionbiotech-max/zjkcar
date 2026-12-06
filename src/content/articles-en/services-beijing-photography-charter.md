@@ -500,8 +500,7 @@ If you are preparing to depart from Beijing for photography in Zhangjiakou, the 
 11. Follow the existing website's SEO, breadcrumb, and page structured data standards; do not fabricate reviews, star ratings, or business qualifications.
 12. This page should establish internal links with the Grassland Sky Road destination page and the outdoor charter general services page, creating a connection between destination information and photography transport services.
 
-## Example Walkthrough
-
+## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, origin and destination, and waiting duration before quoting can different options be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*
