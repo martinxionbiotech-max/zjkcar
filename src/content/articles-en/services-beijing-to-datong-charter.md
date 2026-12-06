@@ -210,7 +210,7 @@ You can choose based on your travel plan:
 
 Datong Station and Datong South Station are different transport hubs. You need to provide the exact name when booking.
 
-If you want to start sightseeing directly after arrival, specify the destination and planned停留 time in advance.
+If you want to start sightseeing directly after arrival, specify the destination and planned time on site in advance.
 
 ### 3. Do you need to continue using the vehicle locally in Datong?
 

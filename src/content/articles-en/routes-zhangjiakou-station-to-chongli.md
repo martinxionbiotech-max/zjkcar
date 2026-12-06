@@ -11,9 +11,9 @@
 
 For visitors taking the high-speed train from Beijing or other cities to Chongli for skiing, arriving at Zhangjiakou Station does not mean the transport arrangements are over.
 
-From the station to Chongli hotels and ski resorts, there is still a connecting journey that needs to be planned in advance. Especially for winter ski trips, the number of people travelling together, the number of snowboards, luggage space, hotel location and arrival time will all affect the final transport choice.
+From the station to Chongli hotels and ski resorts, there is still a connecting journey that needs to be planned in advance. Especially for winter ski trips, the number of people traveling together, the number of snowboards, luggage space, hotel location and arrival time will all affect the final transport choice.
 
-If there are only one or two people with not much luggage, public transport or taxis can be considered. If travelling as a group, carrying snowboards, ski boots and other equipment, or hoping to go directly to the hotel or ski resort after arriving at the station, arranging a driver service in advance may be more convenient.
+If there are only one or two people with not much luggage, public transport or taxis can be considered. If traveling as a group, carrying snowboards, ski boots and other equipment, or hoping to go directly to the hotel or ski resort after arriving at the station, arranging a driver service in advance may be more convenient.
 
 This article introduces the main transport options from Zhangjiakou Station to Chongli, as well as high-speed rail station pickups, hotel transfers, ski equipment transport and return arrangements.
 
@@ -45,7 +45,7 @@ From Zhangjiakou Station to Chongli, the following options can mainly be conside
 
 ### 1. Public transport
 
-If there are fewer people travelling, not much luggage, and you can accept arranging your trip according to public transport operating times, you can check local public transport first.
+If there are fewer people traveling, not much luggage, and you can accept arranging your trip according to public transport operating times, you can check local public transport first.
 
 When choosing public transport, you need to confirm:
 
@@ -56,7 +56,7 @@ When choosing public transport, you need to confirm:
 - Whether you need to take a taxi onward from the alighting point
 - Whether it is suitable for carrying a lot of ski equipment
 
-Note that public transport routes, schedules and operating arrangements may change. Before travelling, refer to information published by the local transport authorities or the actual operator.
+Note that public transport routes, schedules and operating arrangements may change. Before traveling, refer to information published by the local transport authorities or the actual operator.
 
 Public transport is more suitable for individual visitors with flexible schedules and little luggage.
 
@@ -68,13 +68,13 @@ The advantage of this option is that it is relatively flexible; you do not need 
 
 However, ski tourists need to consider a practical issue: ordinary vehicle space may not be suitable for multiple people's ski equipment and luggage.
 
-If there are many people travelling together, or you are carrying multiple snowboards, ski boots, helmets and suitcases, it is advisable to confirm vehicle space in advance rather than looking for a vehicle on the spot after arriving at the station.
+If there are many people traveling together, or you are carrying multiple snowboards, ski boots, helmets and suitcases, it is advisable to confirm vehicle space in advance rather than looking for a vehicle on the spot after arriving at the station.
 
 In addition, winter travel also requires consideration of weather, road conditions and actual vehicle supply.
 
 ### 3. Pre-booked chauffeur-driven charter pickup
 
-If the high-speed rail arrival time, hotel address and number of people travelling together have already been confirmed, you can book a chauffeur-driven transfer service from Zhangjiakou Station to Chongli in advance.
+If the high-speed rail arrival time, hotel address and number of people traveling together have already been confirmed, you can book a chauffeur-driven transfer service from Zhangjiakou Station to Chongli in advance.
 
 This option is more suitable for:
 
@@ -104,11 +104,11 @@ It should be noted that vehicle arrangements must be based on the actual booking
 
 No single transport option suits everyone.
 
-If travelling alone with light luggage, public transport may already be sufficient. If two or three people are carrying ordinary luggage, a taxi or ride-hailing service can also be considered.
+If traveling alone with light luggage, public transport may already be sufficient. If two or three people are carrying ordinary luggage, a taxi or ride-hailing service can also be considered.
 
 If it is a group ski team, especially carrying a lot of ski equipment and needing to arrange transport between the station, hotel and ski resort at the same time, pre-booking a chauffeur-driven transfer is usually easier to coordinate.
 
-## 4. What should be noted when travelling from Zhangjiakou Station to Chongli with ski equipment?
+## 4. What should be noted when traveling from Zhangjiakou Station to Chongli with ski equipment?
 
 Ski trips differ noticeably from ordinary tourism in one respect: equipment often takes up more space than expected.
 
@@ -142,7 +142,7 @@ If multiple people are carrying snowboards, it is advisable to inform in advance
 
 The number of people a vehicle can seat does not mean it can definitely accommodate the same number of people's ski equipment and luggage at the same time.
 
-Especially when travelling as a group, passenger seats, luggage space and ski equipment placement need to be considered comprehensively.
+Especially when traveling as a group, passenger seats, luggage space and ski equipment placement need to be considered comprehensively.
 
 ### 3. Determine the final destination as early as possible
 

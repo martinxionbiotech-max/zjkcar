@@ -355,7 +355,7 @@ For example:
 
 For this type of itinerary, full-day vehicle use is recommended.
 
-Providing shooting locations, planned停留 times and backup locations in advance can make vehicle arrangements clearer.
+Providing shooting locations, planned time on sites and backup locations in advance can make vehicle arrangements clearer.
 
 If the reservoir area or protected areas are involved, verify in advance whether the photography activity is permitted.
 
@@ -394,7 +394,7 @@ A reasonable itinerary should consider:
 
 - The actual road connections between locations.
 - The parking and meeting conditions at each location.
-- Activity停留 time.
+- Activitytime on site.
 - Whether the driver needs to wait.
 - Whether the meeting point needs to be changed.
 - Return arrangements after the day's activities end.
@@ -612,7 +612,7 @@ The start point, end point, date, number of people, and estimated finish time ne
 
 This can be assessed based on the specific locations and service time.
 
-Shooting locations,停留 time, and backup arrangements need to be provided in advance. Where protected areas or restricted management areas are involved, it should first be confirmed whether the shooting activity is permitted.
+Shooting locations,time on site, and backup arrangements need to be provided in advance. Where protected areas or restricted management areas are involved, it should first be confirmed whether the shooting activity is permitted.
 
 ### 6. Can camping transfers be arranged in Miyun?
 

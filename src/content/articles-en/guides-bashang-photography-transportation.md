@@ -92,7 +92,7 @@ Example: For the same "two days around Beijing," two people traveling light can 
 
 **Reasoning:**
 
-1. Relocation between the three places takes a long time; stringing them together in one day consumes time in the vehicle and compresses actual停留.
+1. Relocation between the three places takes a long time; stringing them together in one day consumes time in the vehicle and compresses actualtime on site.
 2. Photography and family itineraries have different rhythms: the former revolves around light, the latter around rest and fewer transfers; neither suits changing accommodation every day.
 
 **Simulation:** Simulated case: four people, two days and one night, mainly Zhangbei Grassland Sky Road; I would choose to stay one night in the same area and add only one adjacent point the next day, rather than crossing to Guyuan or Fengning.

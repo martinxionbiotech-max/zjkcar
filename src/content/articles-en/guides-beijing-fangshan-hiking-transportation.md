@@ -69,7 +69,7 @@ If route information is unclear, you can ask the organizer to provide map coordi
 
 Some visitors wish to arrange both scenic area visits and short-distance hiking within one day.
 
-This type of itinerary requires consideration of scenic area停留 time, road transfers, parking conditions, and return time.
+This type of itinerary requires consideration of scenic areatime on site, road transfers, parking conditions, and return time.
 
 It is not recommended to force multiple scattered locations into the same day without verifying the actual routes.
 
@@ -403,7 +403,7 @@ The accurate locations of both points, estimated end time, and backup pickup pla
 
 ### 5. Can Shangfangshan and other locations be arranged for a one-day visit?
 
-This needs to be judged based on the specific activity locations, opening conditions, roads, and停留 time.
+This needs to be judged based on the specific activity locations, opening conditions, roads, andtime on site.
 
 It is not recommended to arrange multiple mountain locations based only on map distances.
 

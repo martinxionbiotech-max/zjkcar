@@ -23,10 +23,10 @@ We provide small-group chauffeured charter transport in Beijing and the surround
 
 **Suitable for the following trip scenarios:**
 
-- Family and friends travelling together in groups of 2–9.
+- Family and friends traveling together in groups of 2–9.
 - Weekend getaways around Beijing.
 - Small-group hiking, mountaineering, and photography.
-- Friends travelling together to Chongli for skiing.
+- Friends traveling together to Chongli for skiing.
 - Small camping groups and equipment transport.
 - Multi-stop sightseeing and flexible-route travel.
 - Two-day, one-night or multi-day trips for small groups.
@@ -44,7 +44,7 @@ With fewer people, complex group organisation is usually unnecessary, but each p
 
 ### 1. No need to follow a large tour group's fixed itinerary
 
-Friends travelling together usually have their own plans.
+Friends traveling together usually have their own plans.
 
 You might go hiking in the morning and add a photography spot in the afternoon; or decide whether to change activity areas based on the weather.
 
@@ -72,7 +72,7 @@ Vehicle arrangements must take into account passengers, luggage, and equipment t
 
 ### 4. Small groups care more about real-world itinerary flexibility
 
-Families and friends travelling together usually don't want to cut activities short to fit fixed transport schedules.
+Families and friends traveling together usually don't want to cut activities short to fit fixed transport schedules.
 
 For example:
 
@@ -98,11 +98,11 @@ Common needs:
 - Day trips or two-day, one-night trips.
 - Multiple stops along the way.
 
-If children are travelling, you need to state their ages, the number of children, and any child seat requirements in advance, and confirm whether the actual vehicle and service can provide arrangements that meet the requirements.
+If children are traveling, you need to state their ages, the number of children, and any child seat requirements in advance, and confirm whether the actual vehicle and service can provide arrangements that meet the requirements.
 
 ### 2. Short trips with friends
 
-A few friends travelling together for the weekend may want to arrange their own destinations and activity times.
+A few friends traveling together for the weekend may want to arrange their own destinations and activity times.
 
 Common routes include:
 

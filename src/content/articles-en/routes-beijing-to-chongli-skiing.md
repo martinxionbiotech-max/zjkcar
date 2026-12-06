@@ -15,7 +15,7 @@ If you are only looking up how to get from Beijing to Chongli, you will usually 
 
 - Starting from Beijing, how do you reach the booked ski resort or accommodation?
 - If you are carrying your own skis, boots and other equipment, which transport option is more convenient?
-- When travelling as a group, how do you coordinate meeting points, pick-ups and luggage space?
+- When traveling as a group, how do you coordinate meeting points, pick-ups and luggage space?
 - After skiing, how do you avoid driving while fatigued?
 - If you ski for two consecutive days, how should transport be arranged between the accommodation and the ski resort?
 
@@ -54,7 +54,7 @@ High-speed rail suits skiers who want to reduce long-distance driving and whose 
 
 This option is especially suitable for:
 
-- Solo travellers or groups of two or three travelling light;
+- Solo travellers or groups of two or three traveling light;
 - Those not carrying large ski equipment;
 - Cases where the accommodation or ski resort has confirmable shuttle services;
 - Groups able to accept the constraints of train schedules and local shuttle times.
@@ -107,7 +107,7 @@ Common equipment includes:
 - Ski clothing;
 - Protective gear and other personal items.
 
-If travelling as a group, equipment can quickly take up luggage space in a vehicle or on public transport.
+If traveling as a group, equipment can quickly take up luggage space in a vehicle or on public transport.
 
 ### Individual travel with a small amount of equipment
 

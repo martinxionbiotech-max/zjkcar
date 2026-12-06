@@ -183,7 +183,7 @@ Assume a team of 6 departs from Beijing, hopes to do sightseeing and short hikes
 
 The planning sequence could be:
 
-**Step 1: Determine the travel focus.** The team first decides whether the main focus is sightseeing and photography or hiking. The two purposes correspond to different停留 times and transportation arrangements.
+**Step 1: Determine the travel focus.** The team first decides whether the main focus is sightseeing and photography or hiking. The two purposes correspond to differenttime on sites and transportation arrangements.
 
 **Step 2: Confirm the route scope.** Based on the travel date, verify the opening conditions of roads, scenic areas, and activity areas, and choose a small number of main locations.
 

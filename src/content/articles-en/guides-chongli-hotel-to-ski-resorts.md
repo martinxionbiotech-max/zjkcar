@@ -417,7 +417,7 @@ If your hotel is near the resort, the hotel shuttle or walking may be enough.
 
 If your accommodation is far from the resort, you can choose a taxi, self-driving, or a pre-booked driver service depending on your situation.
 
-If you are travelling in a group, carrying a lot of ski gear, or need to move between different ski resorts over several consecutive days, it is worth building transport into your overall trip plan in advance.
+If you are traveling in a group, carrying a lot of ski gear, or need to move between different ski resorts over several consecutive days, it is worth building transport into your overall trip plan in advance.
 
 We offer driver-included charter and transfer consultation for Chongli and the surrounding area. We can confirm the specific service conditions based on your hotel address, ski resort, number of travellers, amount of equipment, and daily schedule.
 
@@ -505,7 +505,7 @@ Example: for the same "two days around Beijing", 2 people with light luggage can
 
 ## The Author's Take
 
-**Position:** On the question of "How to get from a Chongli hotel to the ski resort? A guide to resort shuttles, charters, and self-driving transport", my first judgment about skiing in Chongli is not "which resort is best", but "where to stay, how much ski gear to bring, and whether to switch resorts". Transport plans should be organised around accommodation and equipment, not around resort fame.
+**Position:** On the question of "How to get from a Chongli hotel to the ski resort? A guide to resort shuttles, charters, and self-driving transport", my first judgment about skiing in Chongli is not "which resort is best", but "where to stay, how much ski gear to bring, and whether to switch resorts". Transport plans should be organized around accommodation and equipment, not around resort fame.
 
 **Reasoning:**
 

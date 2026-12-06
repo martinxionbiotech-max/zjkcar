@@ -76,7 +76,7 @@ Photography charters need to consider in advance:
 
 - Departure arrangements for early morning or sunset hours
 - Transfers between multiple shooting locations
-- Expected停留 time at each location
+- Expectedtime on site at each location
 - Loading space for photography equipment and luggage
 - Whether the vehicle needs to wait
 - Backup routes in case of weather changes

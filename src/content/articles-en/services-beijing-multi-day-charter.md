@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Multi-Day Outdoor Travel Charter Service Around Beijing |",
+  "title": "Multi-Day Outdoor Charters Around Beijing",
   "description": "Multi-day chauffeured charter service covering Beijing, Zhangjiakou, Chongli, Bashang, Grassland Sky Road, and the Datong area. Suitable for 2-day-1-night and",
   "slug": "/services/beijing-multi-day-charter/",
   "type": "service",

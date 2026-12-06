@@ -376,7 +376,7 @@ Suitable for visitors who wish to arrange multiple activity areas.
 
 - Go to the designated area according to the activity plan.
 - If a linear hike is arranged, confirm drop-off at point A and pickup at point B in advance.
-- If photography is arranged, determine each shooting location and停留 time in advance.
+- If photography is arranged, determine each shooting location andtime on site in advance.
 
 **Day 3: Surrounding sightseeing and return**
 
@@ -663,7 +663,7 @@ Example: Four people go to the same mountain area for a weekend. Two want to hik
 
 **Reasoning:**
 
-1. Transfer times between the three areas are long. Packing them into one day means time is consumed on the road, and actual停留 is compressed.
+1. Transfer times between the three areas are long. Packing them into one day means time is consumed on the road, and actualtime on site is compressed.
 2. Photography and family itineraries have different rhythms: the former revolves around light, the latter around rest and fewer transfers; neither suits changing accommodation every day.
 
 **Simulation:** Simulated case: 4 people, two days and one night, primarily focused on the Zhangbei Grassland Sky Road; I would choose to stay one night in the same area and add only one adjacent point the next day, rather than crossing over to Guyuan or Fengning.

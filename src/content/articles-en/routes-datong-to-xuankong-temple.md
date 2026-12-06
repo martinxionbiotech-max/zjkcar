@@ -74,7 +74,7 @@ Before departure, confirm schedules, boarding locations, ticketing, and last-bus
 
 Self-driving is a flexible way to travel from Datong to the Hanging Temple.
 
-The main advantage of self-driving is that you can arrange departure time, sightseeing order, and停留 time according to your own plan, without having to adjust the entire itinerary around public transport schedules.
+The main advantage of self-driving is that you can arrange departure time, sightseeing order, andtime on site according to your own plan, without having to adjust the entire itinerary around public transport schedules.
 
 For example:
 

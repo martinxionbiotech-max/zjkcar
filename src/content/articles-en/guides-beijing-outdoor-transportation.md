@@ -181,7 +181,7 @@ Vehicle selection should be based on the actual number of passengers, the volume
 
 ### Business MPV
 
-Suitable for families or friends travelling in smaller numbers with relatively limited luggage. Before booking, confirm the actual number of seats and the space available after loading equipment; do not judge suitability by the model name alone.
+Suitable for families or friends traveling in smaller numbers with relatively limited luggage. Before booking, confirm the actual number of seats and the space available after loading equipment; do not judge suitability by the model name alone.
 
 ### Multi-passenger business vehicle
 
@@ -231,7 +231,7 @@ Before confirming the outdoor activity and transport arrangements, check each it
 
 It is advisable to start with one clear activity or destination rather than arranging too many places at once.
 
-For a weekend hike, first confirm the route difficulty, start and finish points, and same-day return conditions; for a ski trip, prioritise confirming the ski resort, dates, equipment and transfer arrangements; for travel around Datong, you can arrange city and surrounding routes according to the distribution of attractions and the people travelling with you.
+For a weekend hike, first confirm the route difficulty, start and finish points, and same-day return conditions; for a ski trip, prioritise confirming the ski resort, dates, equipment and transfer arrangements; for travel around Datong, you can arrange city and surrounding routes according to the distribution of attractions and the people traveling with you.
 
 For group teams, confirming the meeting point, vehicle space and return arrangements in advance is usually better for controlling uncertainty than looking for transport at short notice.
 
@@ -272,7 +272,7 @@ It can be discussed, but it depends on the roads, scenic area management and dri
 
 ## The Author's Take
 
-**Position:** On the question of "Beijing outdoor travel transport guide: how to arrange hiking, mountaineering, skiing and group travel", for Chongli skiing, my first judgment is not "which ski resort is best", but "where to stay, how much ski equipment to bring, and whether to change ski resorts". The transport plan should be organised around accommodation and equipment, not around resort fame.
+**Position:** On the question of "Beijing outdoor travel transport guide: how to arrange hiking, mountaineering, skiing and group travel", for Chongli skiing, my first judgment is not "which ski resort is best", but "where to stay, how much ski equipment to bring, and whether to change ski resorts". The transport plan should be organized around accommodation and equipment, not around resort fame.
 
 **Reasoning:**
 

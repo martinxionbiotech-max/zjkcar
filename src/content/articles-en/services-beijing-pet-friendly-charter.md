@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Pet-Friendly Chartered Car Service Around Beijing |",
+  "title": "Pet-Friendly Charters Around Beijing",
   "description": "Planning a trip from Beijing with your dog or other pets? Learn about pet-friendly chartered car services around Beijing, and confirm in advance pet",
   "slug": "/services/beijing-pet-friendly-charter/",
   "type": "service",

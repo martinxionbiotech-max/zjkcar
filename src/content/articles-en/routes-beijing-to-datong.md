@@ -222,11 +222,11 @@ Especially when multiple people carry luggage or photography equipment, confirm 
 
 ### Photography and cultural travel
 
-Photography trips usually require adjusting停留 time based on light, weather, and on-site conditions.
+Photography trips usually require adjustingtime on site based on light, weather, and on-site conditions.
 
 If you need to go to multiple locations, or want to stay longer in a certain area, a car with driver can provide more flexible transport arrangements.
 
-However, specific停留 time and driver waiting rules should be confirmed before booking.
+However, specifictime on site and driver waiting rules should be confirmed before booking.
 
 ### Multi-destination travel
 

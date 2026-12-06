@@ -107,7 +107,7 @@ The Baili Landscape Gallery and surrounding areas are better suited for planning
 If multiple locations need to be visited in one day, the following should be determined in advance:
 
 - Each activity location.
-- Estimated停留 time at each location.
+- Estimatedtime on site at each location.
 - Locations vehicles can reach.
 - Actual road connections between each location.
 - The last activity location and return meeting point.
@@ -326,7 +326,7 @@ If the group plans to photograph the Great Wall and mountain landscapes at diffe
 Determine in advance:
 
 - Each photography location.
-- Planned停留 time at each.
+- Plannedtime on site at each.
 - Legal parking locations.
 - The actual road connections between locations.
 - Whether the vehicle needs to wait.

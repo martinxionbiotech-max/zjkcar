@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Family Charter Travel Services Around Beijing |",
+  "title": "Family Charter Services Around Beijing",
   "description": "Beijing family charter and driver-included travel services, suitable for parent-child trips, traveling with elderly, family weekend getaways, and multi-day",
   "slug": "/services/beijing-family-charter/",
   "type": "commercial",
@@ -365,7 +365,7 @@ We will further confirm vehicle arrangements, service scope and fees based on th
 **Secondary Keywords:**
 - Beijing family charter with driver
 - Beijing charter for travel with elderly
-- Beijing family周边游
+- Beijing familyregional trips
 - Beijing family outings with driver
 - Beijing family travel transfers
 
