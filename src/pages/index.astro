@@ -15,16 +15,9 @@ const guides = all.filter((entry) => ["guide", "destination-guide", "information
 
 const title = "北京张家口户外包车与交通规划";
 const description = "北京、张家口、崇礼、坝上与大同周边的户外旅行带司机包车：徒步起终点接送、滑雪装备运输、露营与摄影交通。";
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "ZJK Outdoor Transit",
-  url: "https://zjkcar.com",
-  description,
-};
 ---
 
-<BaseLayout title={title} description={description} canonical="/" jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} canonical="/">
   <section class="hero">
     <Topo />
     <MountainRidge />
