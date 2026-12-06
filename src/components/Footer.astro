@@ -2,44 +2,48 @@
 import BrandLogo from "./BrandLogo.astro";
 import { entity } from "../data/entity";
 const year = new Date().getFullYear();
+interface Props { locale?: "zh" | "en" }
+const { locale = "zh" } = Astro.props;
+const isEn = locale === "en";
+const prefix = isEn ? "/en" : "";
 ---
 
 <footer class="site-footer">
   <div class="shell footer-grid">
     <div class="footer-lead">
       <BrandLogo light />
-      <p>北京、张家口、崇礼、坝上、大同及周边户外旅行的带司机交通规划。</p>
-      <p class="footer-operator">由 {entity.legalName} 运营</p>
+      <p>{isEn ? "Driver-assisted transport planning for outdoor trips around Beijing, Zhangjiakou, Chongli, Bashang and Datong." : "北京、张家口、崇礼、坝上、大同及周边户外旅行的带司机交通规划。"}</p>
+      <p class="footer-operator">{isEn ? `Operated by ${entity.legalNameEn}` : `由 ${entity.legalName} 运营`}</p>
       <p class="footer-contact">
-        <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}（兰经理）</a><br />
+        <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}{isEn ? " (Manager Lan)" : "（兰经理）"}</a><br />
         <a href={`mailto:${entity.email}`}>{entity.email}</a>
       </p>
-      <p class="footer-note">{entity.addressDisplay}</p>
+      <p class="footer-note">{isEn ? entity.addressDisplayEn : entity.addressDisplay}</p>
     </div>
     <div>
-      <h2>服务</h2>
-      <a href="/services/beijing-outdoor-charter/">北京户外包车</a>
-      <a href="/services/beijing-ski-charter/">崇礼滑雪接送</a>
-      <a href="/services/hiking-trailhead-pickup/">徒步起终点接送</a>
-      <a href="/services/grassland-sky-road-charter/">草原天路包车</a>
+      <h2>{isEn ? "Services" : "服务"}</h2>
+      <a href={`${prefix}/services/beijing-outdoor-charter/`}>{isEn ? "Beijing outdoor charter" : "北京户外包车"}</a>
+      <a href={`${prefix}/services/beijing-ski-charter/`}>{isEn ? "Chongli ski transfer" : "崇礼滑雪接送"}</a>
+      <a href={`${prefix}/services/hiking-trailhead-pickup/`}>{isEn ? "Trailhead pickup" : "徒步起终点接送"}</a>
+      <a href={`${prefix}/services/grassland-sky-road-charter/`}>{isEn ? "Grassland Sky Road" : "草原天路包车"}</a>
     </div>
     <div>
-      <h2>探索</h2>
-      <a href="/routes/">路线</a>
-      <a href="/destinations/">目的地</a>
-      <a href="/guides/">户外指南</a>
-      <a href="/about/">关于我们</a>
+      <h2>{isEn ? "Explore" : "探索"}</h2>
+      <a href={`${prefix}/routes/`}>{isEn ? "Routes" : "路线"}</a>
+      <a href={`${prefix}/destinations/`}>{isEn ? "Destinations" : "目的地"}</a>
+      <a href={`${prefix}/guides/`}>{isEn ? "Guides" : "户外指南"}</a>
+      <a href={`${prefix}/about/`}>{isEn ? "About" : "关于我们"}</a>
     </div>
     <div>
-      <h2>联系</h2>
-      <a href="/contact/">提交行程需求</a>
-      <a href={`tel:${entity.telephone}`}>电话 / 微信咨询</a>
-      <a href={`mailto:${entity.email}`}>邮件咨询</a>
-      <p class="footer-note">具体车辆、路线、集合点与费用以确认后的方案为准。</p>
+      <h2>{isEn ? "Contact" : "联系"}</h2>
+      <a href={`${prefix}/contact/`}>{isEn ? "Send a trip brief" : "提交行程需求"}</a>
+      <a href={`tel:${entity.telephone}`}>{isEn ? "Phone / WeChat" : "电话 / 微信咨询"}</a>
+      <a href={`mailto:${entity.email}`}>{isEn ? "Email" : "邮件咨询"}</a>
+      <p class="footer-note">{isEn ? "Vehicle, route, meeting point and pricing are confirmed per itinerary." : "具体车辆、路线、集合点与费用以确认后的方案为准。"}</p>
     </div>
   </div>
   <div class="shell footer-bottom">
-    <span>© {year} {entity.legalName}</span>
+    <span>© {year} {isEn ? entity.legalNameEn : entity.legalName}</span>
     <span>ZJK / TRANSIT · Outdoor transport planning</span>
   </div>
 </footer>

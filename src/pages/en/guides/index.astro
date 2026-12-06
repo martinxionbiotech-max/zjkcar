@@ -1,0 +1,16 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ArticleCard from "../../../components/ArticleCard.astro";
+const all = await getCollection("articlesEn");
+const items = all.filter((e) => ["guide", "destination-guide", "informational", "scenario"].includes(e.data.type)).sort((a,b)=>a.data.title.localeCompare(b.data.title));
+const title = "Outdoor transport guides for Beijing and beyond";
+const description = "Practical guides to hiking, skiing, camping, photography and group transport around Beijing, Zhangjiakou and Datong.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/guides/" locale="en">
+  <section class="page-hero"><div class="shell"><span class="kicker">Field notes / 03</span><h1>Read the route.<br />Then choose the transport.</h1><p>Trailheads, finish points, gear, daylight and return windows — the details that decide whether an outdoor day works.</p></div></section>
+  <section class="page-list"><div class="shell"><div class="section-head"><h2>Transport and route guides</h2><p>{items.length} articles · expanded by region and activity</p></div><div class="grid grid-3">
+    {items.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}
+  </div></div></section>
+</BaseLayout>

@@ -9,6 +9,7 @@ interface Props {
   description?: string;
   canonical?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  locale?: "zh" | "en";
 }
 
 const {
@@ -16,12 +17,21 @@ const {
   description = "北京、张家口、崇礼、坝上与大同周边户外旅行的带司机包车与交通规划。",
   canonical,
   jsonLd = [],
+  locale = "zh",
 } = Astro.props;
 
 const site = "https://zjkcar.com";
 const entityId = "https://zjktravel.com#organization";
 const ogImage = `${site}/og-default.png`;
-const fullTitle = title.includes("ZJK") ? title : `${title} | ZJK Outdoor Transit`;
+const isEn = locale === "en";
+const pathname = Astro.url.pathname;
+const zhPath = pathname.replace(/^\/en(?=\/|$)/, "") || "/";
+const enPath = pathname.startsWith("/en") ? pathname : (pathname === "/" ? "/en/" : `/en${pathname}`);
+const is404 = pathname === "/404/" || pathname === "/404.html";
+const fullTitle = isEn
+  ? title.slice(0, 60)
+  : (title.includes("ZJK") ? title : `${title} | ZJK Outdoor Transit`);
+const metaDescription = description.length > 160 ? `${description.slice(0, 157).trim()}...` : description;
 const canonicalUrl = canonical
   ? canonical.startsWith("http") ? canonical : `${site}${canonical}`
   : `${site}${Astro.url.pathname}`;
@@ -34,7 +44,7 @@ const entityLd = {
   legalName: entity.legalName,
   alternateName: entity.alternateName,
   brand: { "@type": "Brand", name: entity.brand },
-  description: entity.description,
+  description: isEn ? entity.descriptionEn : entity.description,
   url: entity.url,
   telephone: entity.telephone,
   email: entity.email,
@@ -60,33 +70,37 @@ const websiteLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${site}/#website`,
-  name: `ZJK Outdoor Transit | ${entity.name}`,
+  name: isEn ? `ZJK Outdoor Transit | ${entity.legalNameEn}` : `ZJK Outdoor Transit | ${entity.name}`,
   url: site,
-  inLanguage: "zh-CN",
+  inLanguage: isEn ? "en" : "zh-CN",
   publisher: { "@id": entityId },
 };
 ---
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang={isEn ? "en" : "zh-CN"}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <meta name="author" content={entity.legalName} />
     <link rel="me" href={entity.url} />
     <link rel="canonical" href={canonicalUrl} />
+    {!is404 && <link rel="alternate" hreflang="zh-CN" href={`${site}${zhPath}`} />}
+    {!is404 && <link rel="alternate" hreflang="en" href={`${site}${enPath}`} />}
+    {!is404 && <link rel="alternate" hreflang="x-default" href={`${site}${zhPath}`} />}
     <meta name="theme-color" content="#f2eee5" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={isEn ? "en_US" : "zh_CN"} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="ZJK Outdoor Transit — 北京与张家口户外旅行交通" />
+    <meta property="og:image:alt" content={isEn ? "ZJK Outdoor Transit — outdoor transport in Beijing and Zhangjiakou" : "ZJK Outdoor Transit — 北京与张家口户外旅行交通"} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
     {ld.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
@@ -95,10 +109,10 @@ const websiteLd = {
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
-    <Header />
+    <Header locale={locale} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    <Footer locale={locale} />
   </body>
 </html>

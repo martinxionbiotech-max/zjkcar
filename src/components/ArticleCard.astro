@@ -5,8 +5,9 @@ interface Props {
   description: string;
   href: string;
   type?: string;
+  locale?: "zh" | "en";
 }
-const { title, description, href, type = "guide" } = Astro.props;
+const { title, description, href, type = "guide", locale = "zh" } = Astro.props;
 const labels: Record<string, string> = {
   service: "包车服务",
   commercial: "服务方案",
@@ -17,15 +18,25 @@ const labels: Record<string, string> = {
   informational: "交通指南",
   scenario: "场景方案",
 };
+const labelsEn: Record<string, string> = {
+  service: "Charter service",
+  commercial: "Service plan",
+  route: "Route",
+  guide: "Outdoor guide",
+  "destination-guide": "Destination guide",
+  destination: "Destination",
+  informational: "Transport guide",
+  scenario: "Trip scenario",
+};
 ---
 
 <a class="card" href={href}>
   {type === "route" && <RouteThumb />}
   <div class="stripe"></div>
   <div class="card-body">
-    <span class="tag">{labels[type] || "户外交通"}</span>
+    <span class="tag">{locale === "en" ? (labelsEn[type] || "Outdoor transport") : (labels[type] || "户外交通")}</span>
     <h3>{title}</h3>
     <p>{description}</p>
-    <span class="arrow">阅读全文 →</span>
+    <span class="arrow">{locale === "en" ? "Read more →" : "阅读全文 →"}</span>
   </div>
 </a>

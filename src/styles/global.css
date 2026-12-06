@@ -422,3 +422,13 @@ p { margin: 0 0 1.15rem; }
 .contact-details .contact-line { margin: .35rem 0; }
 .contact-details .social-icon { width: 24px; height: 24px; }
 .contact-details .social-icon svg { width: 13px; height: 13px; }
+.lang-switch {
+  padding: .35rem .55rem;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: .65rem;
+  letter-spacing: .08em;
+  text-decoration: none;
+}
+.lang-switch:hover { border-color: var(--forest); color: var(--forest); }

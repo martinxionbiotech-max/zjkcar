@@ -1,0 +1,19 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ArticleCard from "../../../components/ArticleCard.astro";
+import RouteMap from "../../../components/RouteMap.astro";
+import ElevationProfile from "../../../components/ElevationProfile.astro";
+const all = await getCollection("articlesEn");
+const items = all.filter((e) => e.data.type === "route").sort((a,b)=>a.data.title.localeCompare(b.data.title));
+const title = "Outdoor routes from Beijing";
+const description = "Transport routes from Beijing to Zhangjiakou, Chongli, Datong and the Bashang grassland.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/routes/" locale="en">
+  <section class="page-hero"><div class="shell"><span class="kicker">Routes / 02</span><h1>A route is a sequence,<br />not a straight line.</h1><p>From city to trailhead, ski resort to hotel, finish point to return vehicle: the route is the shape of the day.</p></div></section>
+  <section class="section"><div class="shell"><div class="section-head"><div><span class="kicker">Route anatomy</span><h2>Break the route into nodes</h2></div><p>Meeting point, pass, activity entrance and finish transfer — not just city to city.</p></div><div class="grid grid-2"><RouteMap /><ElevationProfile label="Schematic route profile" /></div></div></section>
+  <section class="page-list"><div class="shell"><div class="section-head"><h2>Routes and transfers</h2><p>{items.length} routes · adjusted to the real origin</p></div><div class="grid grid-3">
+    {items.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}
+  </div></div></section>
+</BaseLayout>

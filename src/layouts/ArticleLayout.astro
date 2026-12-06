@@ -9,9 +9,13 @@ interface Props {
   type?: string;
   date?: string;
   faq?: { question: string; answer: string }[];
+  locale?: "zh" | "en";
 }
 
-const { title, description, canonical, type = "guide", date, faq = [] } = Astro.props;
+const { title, description, canonical, type = "guide", date, faq = [], locale = "zh" } = Astro.props;
+const isEn = locale === "en";
+const categoryPath = type === "route" ? "/routes/" : type === "destination" ? "/destinations/" : type === "service" || type === "commercial" ? "/services/" : "/guides/";
+const categoryHref = isEn ? `/en${categoryPath}` : categoryPath;
 const typeLabel: Record<string, string> = {
   service: "包车服务",
   commercial: "服务方案",
@@ -22,7 +26,17 @@ const typeLabel: Record<string, string> = {
   informational: "交通指南",
   scenario: "场景方案",
 };
-const label = typeLabel[type] || "户外交通";
+const typeLabelEn: Record<string, string> = {
+  service: "Charter service",
+  commercial: "Service plan",
+  route: "Route",
+  guide: "Outdoor guide",
+  "destination-guide": "Destination guide",
+  destination: "Destination",
+  informational: "Transport guide",
+  scenario: "Trip scenario",
+};
+const label = isEn ? (typeLabelEn[type] || "Outdoor transport") : (typeLabel[type] || "户外交通");
 const articleLd = {
   "@context": "https://schema.org",
   "@type": "Article",
@@ -43,6 +57,7 @@ const articleLd = {
   },
   datePublished: date,
   dateModified: date,
+  inLanguage: isEn ? "en" : "zh-CN",
 };
 
 const faqLd = faq.length
@@ -84,12 +99,12 @@ const breadcrumb = {
 const schemas = [articleLd, breadcrumb, ...(faqLd ? [faqLd] : []), ...(serviceLd ? [serviceLd] : [])];
 ---
 
-<BaseLayout title={title} description={description} canonical={canonical} jsonLd={schemas}>
+<BaseLayout title={title} description={description} canonical={canonical} jsonLd={schemas} locale={locale}>
   <article class="article-page">
     <div class="shell">
       <nav class="crumbs" aria-label="面包屑">
-        <a href="/">首页</a><span>/</span>
-        <a href={type === "route" ? "/routes/" : type === "destination" ? "/destinations/" : type === "service" || type === "commercial" ? "/services/" : "/guides/"}>{label}</a><span>/</span>
+        <a href={isEn ? "/en/" : "/"}>{isEn ? "Home" : "首页"}</a><span>/</span>
+        <a href={categoryHref}>{label}</a><span>/</span>
         <span>{title}</span>
       </nav>
 
@@ -104,14 +119,14 @@ const schemas = [articleLd, breadcrumb, ...(faqLd ? [faqLd] : []), ...(serviceLd
           <slot />
         </div>
         <aside class="aside-card">
-          <span class="kicker">Trip planning</span>
-          <h2>把路线交给熟悉地形的人</h2>
-          <p>说明出发地、人数、装备、徒步起终点和时间，我们会据此确认车辆与接送方案。</p>
-          <a class="btn" href="/contact/">提交行程需求 →</a>
+          <span class="kicker">{isEn ? "Trip planning" : "Trip planning"}</span>
+          <h2>{isEn ? "Plan the route with local transport knowledge" : "把路线交给熟悉地形的人"}</h2>
+          <p>{isEn ? "Tell us the origin, group size, gear, trailhead and finish point, and timing. We will confirm the vehicle and transfer plan around them." : "说明出发地、人数、装备、徒步起终点和时间，我们会据此确认车辆与接送方案。"}</p>
+          <a class="btn" href={isEn ? "/en/contact/" : "/contact/"}>{isEn ? "Send a trip brief →" : "提交行程需求 →"}</a>
           <ul>
-            <li>北京 / 张家口 / 崇礼 / 坝上 / 大同</li>
-            <li>徒步、滑雪、露营、摄影与团队出行</li>
-            <li>按实际路线确认，不做固定模板报价</li>
+            <li>{isEn ? "Beijing / Zhangjiakou / Chongli / Bashang / Datong" : "北京 / 张家口 / 崇礼 / 坝上 / 大同"}</li>
+            <li>{isEn ? "Hiking, skiing, camping, photography and group trips" : "徒步、滑雪、露营、摄影与团队出行"}</li>
+            <li>{isEn ? "Confirmed against the real route, not a fixed template" : "按实际路线确认，不做固定模板报价"}</li>
           </ul>
         </aside>
       </div>

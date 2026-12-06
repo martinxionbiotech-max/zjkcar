@@ -1,0 +1,26 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ArticleCard from "../../../components/ArticleCard.astro";
+import ServiceIcon from "../../../components/ServiceIcon.astro";
+const all = await getCollection("articlesEn");
+const items = all.filter((e) => ["service", "commercial"].includes(e.data.type)).sort((a,b)=>a.data.title.localeCompare(b.data.title));
+const title = "Outdoor charter services in Beijing and Zhangjiakou";
+const description = "Driver-assisted outdoor transport from Beijing to Zhangjiakou, Chongli, Bashang and Datong: hiking, skiing, camping, photography and group travel.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/services/" locale="en">
+  <section class="page-hero"><div class="shell"><span class="kicker">Services / 01</span><h1>Not a car rental.<br />A transport plan for the outdoors.</h1><p>Vehicle choice follows the group, gear, trailhead, finish point and waiting time. Ski, hike, camp or shoot — the transfer structure comes first.</p></div></section>
+  <section class="section tight"><div class="shell"><div class="activity-row">
+    <ServiceIcon name="pickup" label="Trailhead transfers" />
+    <ServiceIcon name="vehicle" label="Driver-assisted charter" />
+    <ServiceIcon name="ski" label="Ski gear transport" />
+    <ServiceIcon name="camp" label="Camping gear" />
+    <ServiceIcon name="photo" label="Photo transfers" />
+    <ServiceIcon name="group" label="Family and groups" />
+    <ServiceIcon name="multi" label="Multi-day trips" />
+  </div></div></section>
+  <section class="page-list"><div class="shell"><div class="section-head"><h2>Service scenarios</h2><p>{items.length} service topics · confirmed per itinerary</p></div><div class="grid grid-3">
+    {items.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}
+  </div></div></section>
+</BaseLayout>

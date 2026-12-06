@@ -1,0 +1,122 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Topo from "../../components/Topo.astro";
+import MountainRidge from "../../components/MountainRidge.astro";
+import RegionMap from "../../components/RegionMap.astro";
+import ActivityIcon from "../../components/ActivityIcon.astro";
+import ArticleCard from "../../components/ArticleCard.astro";
+import { entity } from "../../data/entity";
+
+const all = await getCollection("articlesEn");
+const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
+const routes = all.filter((entry) => entry.data.type === "route").slice(0, 4);
+const guides = all.filter((entry) => ["guide", "destination-guide", "informational"].includes(entry.data.type)).slice(0, 6);
+
+const title = "Outdoor transport in Beijing and Zhangjiakou";
+const description = "Driver-assisted outdoor transport around Beijing, Zhangjiakou, Chongli, Bashang and Datong: trailhead transfers, ski gear transport, camping and photography logistics.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/" locale="en">
+  <section class="hero">
+    <Topo />
+    <MountainRidge />
+    <div class="shell hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Beijing · Zhangjiakou · Datong</span>
+        <h1>Go outside.<br /><em>Don't let transport decide the trip.</em></h1>
+        <p class="hero-lead">Driver-assisted transport for hiking, skiing, camping, photography and outdoor teams. We connect the trailhead, the finish point, the gear, the waiting time and the return.</p>
+        <div class="hero-actions">
+          <a class="btn" href="/en/services/">View services →</a>
+          <a class="btn ghost" href="/en/guides/">Read the guides</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <span class="panel-label">Trip structure / 01</span>
+        <h2>Start with four facts</h2>
+        <ul>
+          <li><b>People</b><span>Seats, luggage and gear</span></li>
+          <li><b>Points</b><span>Loop, traverse or finish elsewhere</span></li>
+          <li><b>Time</b><span>Departure, activity and return</span></li>
+          <li><b>Gear</b><span>Skis, camping kit or cameras</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="shell hero-meta">
+      <span>Beijing / Zhangjiakou / Chongli / Bashang / Datong</span>
+      <span>Outdoor transport planning</span>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="shell trust-inner">
+      <span>Operated by <strong>{entity.legalNameEn}</strong></span>
+      <span>Local since {entity.foundingDate}</span>
+      <span>Hebei-registered travel agency</span>
+      <a href={`tel:${entity.telephone}`}>Call {entity.telephoneDisplay}</a>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Territories</span><h2>Where the road decides the day</h2></div>
+        <p>Mountain passes, ski resorts, grassland roads and finish points matter more than a city name on a map.</p>
+      </div>
+      <div class="region-list">
+        <a class="region" href="/en/routes/beijing-to-zhangjiakou/">Zhangjiakou<small>Mountains · grassland · ski</small></a>
+        <a class="region" href="/en/services/chongli-charter/">Chongli<small>Ski · hotel transfers</small></a>
+        <a class="region" href="/en/services/bashang-grassland-charter/">Bashang<small>Grassland · photo · multi-day</small></a>
+        <a class="region" href="/en/services/datong-charter/">Datong<small>Old city · grottoes · Hengshan</small></a>
+      </div>
+      <div style="margin-top:2.2rem" class="activity-row">
+        <ActivityIcon name="hiking" label="Hiking" />
+        <ActivityIcon name="mountain" label="Mountain hiking" />
+        <ActivityIcon name="ski" label="Skiing" />
+        <ActivityIcon name="camping" label="Camping" />
+        <ActivityIcon name="cycling" label="Cycling" />
+        <ActivityIcon name="photography" label="Photography" />
+        <ActivityIcon name="trail" label="Trail running" />
+        <ActivityIcon name="family" label="Family trips" />
+      </div>
+      <div class="article-grid" style="margin-top:3.5rem">
+        <div class="prose">
+          <h2>Plan the shape of the day,<br />not just the distance.</h2>
+          <p>Is the route a loop, a traverse or a multi-stop trip? Does the driver wait, return, or meet the group at a second point? These decisions affect the vehicle and the schedule far more than kilometres alone.</p>
+          <p>The map is a transport structure, not a navigation map. Check the actual road, access point, parking and weather before departure.</p>
+        </div>
+        <RegionMap compact />
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="shell">
+      <div class="section-head"><div><span class="kicker">Services</span><h2>Transport for the real trip</h2></div><a class="section-link" href="/en/services/">All services →</a></div>
+      <div class="grid grid-3">{services.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head"><div><span class="kicker">Routes</span><h2>Popular connections</h2></div><a class="section-link" href="/en/routes/">All routes →</a></div>
+      <div class="grid grid-4">{routes.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="shell">
+      <div class="section-head"><div><span class="kicker">Field notes</span><h2>Read before you go</h2></div><a class="section-link" href="/en/guides/">All guides →</a></div>
+      <div class="grid grid-3">{guides.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <Topo />
+    <div class="shell">
+      <div><h2>Send us the route, the gear and the time.</h2><p>We will confirm the vehicle and transfer structure against the actual itinerary, not a fixed template.</p></div>
+      <a class="btn" href="/en/contact/">Send a trip brief →</a>
+    </div>
+  </section>
+</BaseLayout>
+EOF

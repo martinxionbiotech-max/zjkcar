@@ -1,0 +1,27 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { entity } from "../../../data/entity";
+const title = "About ZJK Outdoor Transit";
+const description = "ZJK Outdoor Transit is the outdoor transport brand of Zhangjiakou Meijing International Travel Agency Co., Ltd.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/about/" locale="en">
+  <section class="page-hero"><div class="shell"><span class="kicker">About / Field office</span><h1>Transport built around<br />the outdoor day.</h1><p>ZJK Outdoor Transit is the outdoor transport brand of {entity.legalNameEn}. We plan around trailheads, ski resorts, campsites, gear and the return window.</p></div></section>
+  <section class="section"><div class="shell"><div class="article-grid"><div class="prose">
+    <h2>Who operates this site</h2>
+    <p>This site is operated by <strong>{entity.legalNameEn}</strong>, a Zhangjiakou-based travel agency established in {entity.foundingDate}. The company has long experience serving Zhangjiakou, Chongli and the surrounding outdoor travel market.</p>
+    <p>{entity.descriptionEn}</p>
+    <ul>
+      <li>Phone / WeChat: <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay} (Manager Lan)</a></li>
+      <li>Email: <a href={`mailto:${entity.email}`}>{entity.email}</a></li>
+      <li>Address: {entity.addressDisplayEn}</li>
+      <li>Service hours: daily 08:00–21:00</li>
+    </ul>
+    <h2>How we plan a trip</h2>
+    <p>We start with the people, gear, start point, finish point and time window. A vehicle that works for two light travellers is not the same as one for a family with ski bags, or a linear hike with a second pickup point.</p>
+    <p>Articles on this site are written from local operating experience and route structure. Roads, scenic-area access, rail services, ski operations and weather change; check official sources before departure. The official source links at the end of each article are there for that check.</p>
+    <h2>What we do not do</h2>
+    <p>We do not treat a car as a substitute for a mountain guide, rescue service or travel insurance. We do not promise access to closed roads or restricted areas. Vehicle availability, pricing and waiting time are confirmed per itinerary.</p>
+    <p>If you are comparing a train, a private car and self-driving, start with the shape of the trip: where the activity begins, where it ends, how much gear moves and how much time is fixed. Those four answers usually eliminate one option before price becomes the main question.</p>
+  </div><aside class="aside-card"><span class="kicker">Plan with us</span><h2>Start with the itinerary</h2><p>People, gear, start and finish points, activity time and return window.</p><a class="btn" href="/en/contact/">Send a trip brief →</a></aside></div></div></section>
+</BaseLayout>

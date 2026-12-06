@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import SocialIcon from "../../../components/SocialIcon.astro";
+import { entity } from "../../../data/entity";
+const title = "Contact ZJK Outdoor Transit";
+const description = "Contact Zhangjiakou Meijing International Travel Agency for outdoor transport around Beijing, Zhangjiakou, Chongli, Bashang and Datong.";
+---
+
+<BaseLayout title={title} description={description} canonical="/en/contact/" locale="en">
+  <section class="page-hero"><div class="shell"><span class="kicker">Contact / Trip brief</span><h1>Tell us the shape<br />of the trip.</h1><p>ZJK Outdoor Transit is operated by {entity.legalNameEn}. Send the route, group, gear, start and finish points, and return window.</p></div></section>
+  <section class="section"><div class="shell"><div class="article-grid"><div class="prose">
+    <h2>Trip brief checklist</h2>
+    <ul>
+      <li>Origin and meeting point</li>
+      <li>Number of people and luggage</li>
+      <li>Gear: skis, camping kit, cameras, bicycles</li>
+      <li>Trailhead and finish point; loop or linear route</li>
+      <li>Date, departure time and expected finish time</li>
+      <li>Single-day or multi-day; hotel or station transfers</li>
+      <li>Return destination and flexibility</li>
+    </ul>
+    <h2>Contact</h2>
+    <div class="contact-details">
+      <p class="contact-line"><SocialIcon name="phone" /> <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay} (Manager Lan)</a></p>
+      <p class="contact-line"><SocialIcon name="wechat" /> <span>WeChat same number · daily 08:00–21:00</span></p>
+      <p class="contact-line"><SocialIcon name="email" /> <a href={`mailto:${entity.email}`}>{entity.email}</a></p>
+      <p class="contact-line"><SocialIcon name="pin" /> <span>{entity.addressDisplayEn}</span></p>
+    </div>
+    <p>If you have a route file, activity link or hotel address, include it in the email or message.</p>
+    <h2>What happens next</h2>
+    <p>We check the shape of the trip before quoting: whether the vehicle can legally reach the start and finish, how much gear space is needed, and whether the driver should wait or return. If a detail is missing, we will ask for it rather than guess.</p>
+    <p>For multi-day trips, include the hotel nights and the next morning’s start time. For trail runs or hikes, include the latest safe finish time and a backup pickup point. Clear inputs make the transport plan more reliable.</p>
+    <p>We usually reply within the service day. During weekends and peak ski season, allow extra time for vehicle confirmation. A route file, map pin or hotel booking helps us check the last-mile access before discussing price.</p>
+    <div class="callout"><p><strong>Please note:</strong> access, opening status, road control and weather can change the plan. We confirm the vehicle and transfer structure against the real itinerary; it is not a fixed-template quote.</p></div>
+  </div><aside class="aside-card"><span class="kicker">Response</span><h2>What we will confirm</h2><p>Vehicle and seats, gear space, driver waiting time, legal pickup points and whether a second-point transfer is needed.</p><a class="btn" href={`mailto:${entity.email}`}>Email the trip brief →</a></aside></div></div></section>
+</BaseLayout>

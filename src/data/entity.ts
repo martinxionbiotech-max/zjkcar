@@ -1,6 +1,7 @@
 export const entity = {
   name: "张家口美景国际旅行社",
   legalName: "张家口美景国际旅行社有限公司",
+  legalNameEn: "Zhangjiakou Meijing International Travel Agency Co., Ltd.",
   alternateName: "张家口旅游-美景国际旅行社",
   brand: "ZJK Outdoor Transit",
   url: "https://zjktravel.com/",
@@ -9,6 +10,8 @@ export const entity = {
   email: "info@zjktravel.com",
   description:
     "专注张家口短期周边游、研学游、团建拓展24年，自有12辆大巴车队，98.6%客户满意率，价格透明无购物套路，可开正规发票。河北省文旅厅备案旅行社。",
+  descriptionEn:
+    "A Zhangjiakou-based travel agency with 24 years of local operating experience, its own fleet, transparent pricing and invoice support. A travel agency registered with the Hebei Provincial Department of Culture and Tourism.",
   foundingDate: "2002",
   numberOfEmployees: { "@type": "QuantitativeValue", minValue: 30, maxValue: 40 },
   address: {
@@ -20,6 +23,8 @@ export const entity = {
     addressCountry: "CN",
   },
   addressDisplay: "河北省张家口市桥西区新华街30号华新园小区9号楼4单元1层101",
+  addressDisplayEn:
+    "Unit 101, Building 9, Huaxinyuan, No. 30 Xinhua Street, Qiaoxi District, Zhangjiakou, Hebei, China",
   areaServed: ["张家口", "北京", "河北", "华北地区"],
   knowsAbout: ["张家口旅游", "崇礼滑雪", "草原天路", "冬季奥运会遗产旅游", "河北旅游", "户外交通"],
   openingHoursSpecification: [

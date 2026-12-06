@@ -1,14 +1,32 @@
 ---
 import BrandLogo from "./BrandLogo.astro";
 const path = Astro.url.pathname.replace(/\/+$/, "") || "/";
-const nav = [
-  ["服务", "/services/"],
-  ["路线", "/routes/"],
-  ["目的地", "/destinations/"],
-  ["指南", "/guides/"],
-  ["关于", "/about/"],
-];
-const active = (href: string) => path === href.replace(/\/+$/, "") || path.startsWith(href);
+interface Props { locale?: "zh" | "en" }
+const { locale = "zh" } = Astro.props;
+const isEn = locale === "en";
+const basePath = path.replace(/^\/en(?=\/|$)/, "") || "/";
+const nav = isEn
+  ? [
+      ["Services", "/en/services/"],
+      ["Routes", "/en/routes/"],
+      ["Destinations", "/en/destinations/"],
+      ["Guides", "/en/guides/"],
+      ["About", "/en/about/"],
+    ]
+  : [
+      ["服务", "/services/"],
+      ["路线", "/routes/"],
+      ["目的地", "/destinations/"],
+      ["指南", "/guides/"],
+      ["关于", "/about/"],
+    ];
+const switchHref = isEn
+  ? (path.replace(/^\/en(?=\/|$)/, "") || "/")
+  : (path === "/" ? "/en/" : `/en${path}`);
+const active = (href: string) => {
+  const clean = (isEn ? href.replace(/^\/en/, "") : href).replace(/\/+$/, "") || "/";
+  return basePath === clean || (clean !== "/" && basePath.startsWith(clean + "/")) || (clean === "/" && basePath === "/");
+};
 ---
 
 <header class="site-header">
@@ -19,12 +37,14 @@ const active = (href: string) => path === href.replace(/\/+$/, "") || path.start
         <a href={href} class={active(href) ? "active" : undefined}>{label}</a>
       ))}
     </nav>
-    <a class="header-action" href="/contact/">规划行程 <span aria-hidden="true">↗</span></a>
+    <a class="lang-switch" href={switchHref}>{isEn ? "中文" : "EN"}</a>
+    <a class="header-action" href={isEn ? "/en/contact/" : "/contact/"}>{isEn ? "Plan a trip" : "规划行程"} <span aria-hidden="true">↗</span></a>
     <details class="mobile-nav">
       <summary aria-label="打开导航"><span></span><span></span></summary>
       <div class="mobile-panel">
         {nav.map(([label, href]) => <a href={href}>{label}</a>)}
-        <a class="mobile-cta" href="/contact/">规划行程</a>
+        <a href={switchHref}>{isEn ? "中文" : "English"}</a>
+        <a class="mobile-cta" href={isEn ? "/en/contact/" : "/contact/"}>{isEn ? "Plan a trip" : "规划行程"}</a>
       </div>
     </details>
   </div>
