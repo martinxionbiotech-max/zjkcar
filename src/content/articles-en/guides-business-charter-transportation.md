@@ -129,6 +129,11 @@ It is possible, but a full meeting day followed by a same-day return is tight. T
 - [Beijing business charter](/en/services/beijing-business-charter/)
 - [Zhangjiakou / Chongli business charter](/en/services/zhangjiakou-business-charter/)
 - [Datong business charter](/en/services/datong-business-charter/)
+- [Beijing corporate event transport](/en/guides/beijing-corporate-event-transportation/)
+- [Chongli corporate retreat transport](/en/guides/chongli-corporate-retreat-transportation/)
+- [Datong business visit transport](/en/guides/datong-business-visit-transportation/)
+- [Beijing airport business transfer](/en/services/beijing-airport-business-transfer/)
+- [Beijing–Zhangjiakou–Datong business roadshow](/en/guides/beijing-zhangjiakou-datong-business-roadshow/)
 - [Beijing airport and station transfers](/en/services/beijing-station-airport-transfer/)
 - [Beijing multi-day charter](/en/services/beijing-multi-day-charter/)
 

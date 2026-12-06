@@ -143,6 +143,11 @@ date: "2026-12-06"
 - [北京商务包车](/services/beijing-business-charter/)
 - [张家口 / 崇礼商务包车](/services/zhangjiakou-business-charter/)
 - [大同商务包车](/services/datong-business-charter/)
+- [北京会议 / 展会用车](/guides/beijing-corporate-event-transportation/)
+- [崇礼企业团建与奖励旅行](/guides/chongli-corporate-retreat-transportation/)
+- [大同客户访问与文旅](/guides/datong-business-visit-transportation/)
+- [北京机场商务接送](/services/beijing-airport-business-transfer/)
+- [北京—张家口—大同商务路演](/guides/beijing-zhangjiakou-datong-business-roadshow/)
 - [北京机场 / 火车站接送](/services/beijing-station-airport-transfer/)
 - [北京周边多日包车](/services/beijing-multi-day-charter/)
 
