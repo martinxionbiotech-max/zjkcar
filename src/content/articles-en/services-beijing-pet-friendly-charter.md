@@ -588,3 +588,7 @@ The following pages are for verifying official information before departure and 
 - [Beijing Municipal Commission of Transport](https://jtw.beijing.gov.cn/)
 - [Beijing Municipal Bureau of Culture and Tourism](https://whlyj.beijing.gov.cn/)
 - [China Railway 12306](https://www.12306.cn/index/)
+
+<!-- cluster-links -->
+
+- [Pet-friendly outdoor transport guide](/en/guides/beijing-pet-friendly-outdoor-transportation/)

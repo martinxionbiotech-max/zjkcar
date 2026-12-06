@@ -579,6 +579,10 @@ primary_keyword: 北京宠物包车
 
 **说明（Disclosure）：** 这是基于同行者结构的编辑判断；安全座椅、宠物政策和车辆可用性需提前确认。 这是编辑判断，不是官方公告、固定报价或车辆承诺。
 
+<!-- cluster-links -->
+
+- [带宠物户外交通指南](/guides/beijing-pet-friendly-outdoor-transportation/)
+
 ## 外部来源与核对口径
 
 以下页面用于出发前核对官方信息，不替代现场公告：

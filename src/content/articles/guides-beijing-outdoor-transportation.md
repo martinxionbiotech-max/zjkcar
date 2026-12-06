@@ -284,6 +284,14 @@ status: draft
 
 **说明（Disclosure）：** 这是基于滑行时间与换乘结构的编辑判断；雪场开放、接驳班次和道路状态以官方及现场信息为准。 这是编辑判断，不是官方公告、固定报价或车辆承诺。
 
+<!-- cluster-links -->
+
+- [北京无车徒步](/guides/beijing-hiking-without-car/)
+- [北京秋季徒步](/guides/beijing-autumn-hiking-transportation/)
+- [北京长城徒步](/guides/beijing-great-wall-hiking-transportation/)
+- [北京过夜徒步](/guides/beijing-overnight-hiking-transportation/)
+- [带宠物户外交通](/guides/beijing-pet-friendly-outdoor-transportation/)
+
 ## 外部来源与核对口径
 
 以下页面用于出发前核对官方信息，不替代现场公告：

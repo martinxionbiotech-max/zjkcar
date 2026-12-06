@@ -263,6 +263,13 @@ Determine the end-point location, estimated time, and backup point. Confirm whet
 
 **Disclosure:** This is an editorial judgment based on route structure; entrances, parking, and road conditions need to be verified according to same-day information. This is editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 
+<!-- cluster-links -->
+
+- [Hiking without a car](/en/guides/beijing-hiking-without-car/)
+- [Autumn hiking](/en/guides/beijing-autumn-hiking-transportation/)
+- [Great Wall hiking](/en/guides/beijing-great-wall-hiking-transportation/)
+- [Overnight hiking](/en/guides/beijing-overnight-hiking-transportation/)
+
 ## External sources and verification standards
 
 The following pages are used to verify official information before departure and do not replace on-site notices:

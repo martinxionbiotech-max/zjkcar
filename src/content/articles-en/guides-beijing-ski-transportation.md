@@ -156,3 +156,8 @@ The following pages are for verifying official information before departure and 
 - [How to Transfer Between Chongli Ski Resorts](/en/guides/chongli-ski-resort-transfer/)
 - [Beijing Ski Charter Service](/en/services/beijing-ski-charter/)
 - [Chongli Charter Service](/en/services/chongli-charter/)
+
+<!-- cluster-links -->
+
+- [Chongli summer outdoor](/en/guides/chongli-summer-outdoor-transportation/)
+- [Chongli ski season calendar](/en/guides/chongli-ski-season-calendar/)

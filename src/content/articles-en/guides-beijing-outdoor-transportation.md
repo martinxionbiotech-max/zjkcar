@@ -290,3 +290,11 @@ The following pages are for verifying official information before departure and 
 - [Beijing Municipal Commission of Transport](https://jtw.beijing.gov.cn/)
 - [Beijing Municipal Bureau of Culture and Tourism](https://whlyj.beijing.gov.cn/)
 - [China Railway 12306](https://www.12306.cn/index/)
+
+<!-- cluster-links -->
+
+- [Hiking without a car](/en/guides/beijing-hiking-without-car/)
+- [Autumn hiking](/en/guides/beijing-autumn-hiking-transportation/)
+- [Great Wall hiking](/en/guides/beijing-great-wall-hiking-transportation/)
+- [Overnight hiking](/en/guides/beijing-overnight-hiking-transportation/)
+- [Pet-friendly outdoor transport](/en/guides/beijing-pet-friendly-outdoor-transportation/)

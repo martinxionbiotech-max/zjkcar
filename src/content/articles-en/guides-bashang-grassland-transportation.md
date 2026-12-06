@@ -127,6 +127,10 @@ Example: for the same "two days around Beijing," 2 people with light luggage can
 
 **Disclosure:** This is a judgment based on itinerary rhythm and does not mean the roads are necessarily open. Road closures, weather and scenic-area management must be checked before departure. This is an editorial judgment, not an official announcement, fixed quote or vehicle commitment.
 
+<!-- cluster-links -->
+
+- [Beijing to Bashang route](/en/routes/beijing-to-bashang-grassland/)
+
 ## External sources and verification standards
 
 The following pages are for checking official information before departure and do not replace on-site announcements:

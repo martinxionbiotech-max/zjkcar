@@ -879,6 +879,11 @@ content_cluster: beijing-outdoor-transportation
 
 **说明（Disclosure）：** 这是基于装载逻辑的编辑判断；具体车型和合法性以车辆与现场条件为准。 这是编辑判断，不是官方公告、固定报价或车辆承诺。
 
+
+## 相关服务
+
+- [北京越野跑包车支持](/services/beijing-trail-running-support/)
+
 ## 外部来源与核对口径
 
 以下页面用于出发前核对官方信息，不替代现场公告：
