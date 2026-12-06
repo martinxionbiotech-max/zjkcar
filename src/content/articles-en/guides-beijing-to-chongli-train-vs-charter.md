@@ -9,6 +9,10 @@
 }
 ---
 
+![Beijing to Chongli train vs charter decision tree](/diagrams/en/train-vs-charter.svg)
+
+*Schematic: decide by group, gear, lodging and return window; not an absolute rule.*
+
 Beijing to Chongli: high-speed rail and private car aren't simply "fast" versus "slow."
 
 High-speed rail makes intercity travel stable, but you still need transfers from the station to the hotel and from the hotel to the ski resort. A private car offers door-to-door service, but the vehicle, driver, and waiting time come at a cost. Which to choose depends on the number of people, ski equipment, accommodation location, and trip length.

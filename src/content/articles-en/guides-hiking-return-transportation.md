@@ -9,6 +9,10 @@
 }
 ---
 
+![Loop vs linear hiking return structure](/diagrams/en/loop-vs-linear.svg)
+
+*Schematic: a loop uses one point; a linear route needs a drop-off and a separate finish pickup.*
+
 For many hiking enthusiasts leaving from Beijing, planning starts with the route, distance, elevation gain, weather, and gear.
 
 But one question often gets pushed to the very end:

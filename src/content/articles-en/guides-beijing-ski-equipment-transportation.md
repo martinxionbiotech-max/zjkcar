@@ -9,6 +9,10 @@
 }
 ---
 
+![Ski gear loading diagram](/diagrams/en/ski-load.svg)
+
+*Schematic: seats, skis, boots and bags are four different space problems.*
+
 Many people traveling from Beijing to Chongli for skiing first think about travel time and distance to the resorts.
 
 But if you actually need to bring your own ski equipment, there's another very practical question:

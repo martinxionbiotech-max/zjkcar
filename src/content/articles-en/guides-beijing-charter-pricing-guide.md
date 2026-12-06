@@ -9,6 +9,10 @@
 }
 ---
 
+![Charter quote structure diagram](/diagrams/en/charter-cost-structure.svg)
+
+*Schematic: a quote is built from vehicle, distance, waiting and multi-day costs, not one per-km rate.*
+
 When planning a trip from Beijing to Zhangjiakou, Chongli, Bashang, the Grassland Sky Road, or Datong, many people first ask:
 
 **How much does a chartered car cost per day? How much does it cost from Beijing to the destination?**

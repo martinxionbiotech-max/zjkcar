@@ -9,6 +9,10 @@
 }
 ---
 
+![Family outdoor transport decision diagram](/diagrams/en/family-decision.svg)
+
+*Schematic: children, older adults, strollers and child seats change the vehicle and transfer plan.*
+
 Family outdoor transport is not the same as going hiking with a group of adults.
 
 Children need rest, toilet breaks and changes of clothes. Older adults may need to walk less and make fewer transfers. Strollers, child seats, meals and spare clothes add to the load. If you treat "number of people" as the only variable, you often end up with "the car has enough seats but not enough space for the gear" or "we still have a long walk after reaching the entrance."
