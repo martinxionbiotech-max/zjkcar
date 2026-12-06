@@ -11,24 +11,24 @@
 
 Planning a ski trip to Chongli—do you need to arrange vehicle transfers?
 
-Chongli is an important winter tourism and ski destination area in Zhangjiakou. For ski enthusiasts departing from Beijing, as well as out-of-town visitors arriving in Zhangjiakou by high-speed rail, transportation arrangements are often not just about getting from one city to another.
+Chongli is a major winter tourism and ski destination in Zhangjiakou. For skiers leaving from Beijing, and for out-of-town visitors who reach Zhangjiakou by high-speed rail, transportation is rarely just about getting from one city to another.
 
-What really needs to be considered may include:
+What you actually need to think through may include:
 
 - Going directly from Beijing to a Chongli hotel or ski resort.
-- Being picked up at Zhangjiakou Station and then heading to Chongli.
+- Getting picked up at Zhangjiakou Station and then heading to Chongli.
 - Round-trip transfers between the hotel and the ski resort.
-- Transporting ski equipment and luggage when traveling in a group.
-- The return trip after a day of skiing.
+- Hauling ski equipment and luggage when traveling in a group.
+- The return trip after a day on the slopes.
 - Moving between different locations in Chongli over several consecutive days.
 
-If it is just from Beijing to Chongli, public transportation plus local shuttle connections may also be suitable.
+If the trip is just Beijing to Chongli, public transportation plus local shuttle connections may also work.
 
-But if there are many people traveling together, a large amount of ski equipment, the need for pickups and drop-offs at multiple locations, or if you want the transportation for the entire trip arranged in a unified way, you can consider a chartered car with a driver.
+But if you're traveling with a big group, carrying a lot of ski gear, need pickups and drop-offs at multiple locations, or want transportation for the whole trip arranged in one place, consider a chartered car with a driver.
 
-We provide consultation and transfer arrangements for chartered cars with drivers for ski trips in Chongli and the surrounding areas. Based on the actual departure point, number of people, amount of ski equipment, hotel location, and activity schedule, we confirm a suitable service plan.
+We provide consultation and transfer arrangements for chauffeured charter cars for ski trips in Chongli and the surrounding areas. We confirm a suitable service plan based on your actual departure point, group size, amount of ski equipment, hotel location, and activity schedule.
 
-**From the departure point to the hotel, from the hotel to the ski resort, and then the return trip after skiing, let the transportation for the entire ski trip be arranged clearly in advance.**
+**From the departure point to the hotel, from the hotel to the ski resort, and then the return trip after skiing—let the transportation for the entire ski trip be arranged clearly in advance.**
 
 [Inquire about Chongli chartered car services](/en/contact/)
 
@@ -36,7 +36,7 @@ We provide consultation and transfer arrangements for chartered cars with driver
 
 ### 1. Traveling from Beijing to Chongli for skiing
 
-This is a relatively common ski transportation need.
+This is a fairly common ski transportation need.
 
 For example:
 
@@ -46,15 +46,15 @@ For example:
 - Completing one day or multiple days of skiing.
 - Returning to Beijing after the activity ends.
 
-If the group does not want to drive themselves, or is carrying a lot of ski equipment, you can inquire in advance about a chartered car with a driver.
+If the group doesn't want to drive themselves, or is carrying a lot of ski equipment, you can ask in advance about a chartered car with a driver.
 
-You need to provide the specific pickup location, number of people, amount of equipment, and destination.
+You'll need to provide the specific pickup location, number of people, amount of equipment, and destination.
 
 Related page: [Beijing to Chongli Ski Transportation Guide](/en/routes/beijing-to-chongli-skiing/).
 
 ### 2. Tourists arriving in Zhangjiakou by high-speed rail
 
-Some tourists first take the high-speed rail to Zhangjiakou and then go to Chongli.
+Some tourists take the high-speed rail to Zhangjiakou first and then go on to Chongli.
 
 In this case, you may need:
 
@@ -64,13 +64,13 @@ In this case, you may need:
 - Carrying snowboards and luggage.
 - Returning to the station after skiing.
 
-For this type of service, it is especially necessary to confirm the actual arrival station and pickup time.
+For this type of service, it's especially important to confirm the actual arrival station and pickup time.
 
-Different stations in Zhangjiakou are in different locations. Before booking, the station name on the ticket should be used as the standard.
+Stations in Zhangjiakou are in different locations. Before booking, use the station name printed on your ticket as the reference point.
 
 ### 3. Ski tourists staying in Chongli
 
-If you have already checked into a Chongli hotel, you may still need to arrange transportation between the hotel and the ski resort.
+If you've already checked into a Chongli hotel, you may still need to arrange transportation between the hotel and the ski resort.
 
 For example:
 
@@ -79,7 +79,7 @@ For example:
 - Going to different ski resorts on different dates.
 - Going out for meals or other confirmed destinations in the evening.
 
-Whether full-day vehicle use is needed, or only fixed-time transfers are needed, can be determined according to the actual arrangements for each day.
+Whether you need a vehicle for the full day or only fixed-time transfers can be decided according to each day's actual arrangements.
 
 ### 4. Multi-person ski groups
 
@@ -94,7 +94,7 @@ In addition to the number of passengers, you also need to consider:
 - Whether multiple pickup locations are needed.
 - Whether multiple vehicles are needed.
 
-When traveling in a group, it is recommended to first count all equipment and then determine the vehicle plan.
+When traveling in a group, count all equipment first, then determine the vehicle plan.
 
 ### 5. Family ski trips
 
@@ -109,19 +109,19 @@ Transportation arrangements need to consider:
 - Convenience of getting on and off.
 - Rest needs along the way.
 
-If child seats or special configurations are needed, you should confirm in advance whether they can be provided and should not assume that the vehicle is already equipped with them.
+If you need child seats or special configurations, confirm in advance whether they can be provided. Don't assume the vehicle already has them.
 
 ### 6. Ski clubs and small activity groups
 
-For group skiing with many people, it may be necessary to gather from different locations in Beijing and then travel to Chongli together.
+For group skiing with many people, you may need to gather from different locations in Beijing and then travel to Chongli together.
 
-It may also be necessary to send members to different locations after the activity ends.
+You may also need to send members to different locations after the activity ends.
 
-For this type of itinerary, the gathering location, number of people, equipment distribution, and return arrangements should be determined in advance.
+For this type of itinerary, determine the gathering location, number of people, equipment distribution, and return arrangements in advance.
 
 ## II. What transfer services can Chongli chartered cars arrange?
 
-According to the actual route and vehicle resources, the following service forms can be confirmed.
+Depending on the actual route and vehicle resources, we can confirm the following service forms.
 
 ### 1. One-way transfer from Beijing to Chongli
 
@@ -145,13 +145,13 @@ Suitable for:
 - Traveling with friends.
 - Family ski trips.
 
-It is necessary to confirm in advance the skiing end time, driver waiting arrangements, and return time.
+You'll need to confirm the skiing end time, driver waiting arrangements, and return time in advance.
 
 ### 3. Transfer from Zhangjiakou Station to Chongli
 
-If the customer has already purchased a high-speed rail ticket, pickup after arrival can be arranged.
+If you've already purchased a high-speed rail ticket, we can arrange pickup after arrival.
 
-Need to provide:
+Please provide:
 
 - The actual arrival station.
 - Arrival date.
@@ -160,7 +160,7 @@ Need to provide:
 - Amount of ski equipment and luggage.
 - Final destination.
 
-If multiple people arrive at the same time, it is recommended to unify the arrival times as much as possible.
+If multiple people arrive at the same time, try to unify the arrival times as much as possible.
 
 ### 4. Shuttle between Chongli hotels and ski resorts
 
@@ -173,13 +173,13 @@ For example:
 - Moving between different ski resorts.
 - Hotel to dining or other destinations.
 
-If only fixed-time transfers are needed each day, the specific pickup time periods can be confirmed in advance.
+If you only need fixed-time transfers each day, you can confirm the specific pickup time windows in advance.
 
 If long waiting times are needed, the cost should be confirmed according to the actual service time.
 
 ### 5. Multi-day chartered car in Chongli
 
-Suitable for groups skiing for several consecutive days and having different transfer needs each day.
+Suitable for groups skiing for several consecutive days with different transfer needs each day.
 
 For example:
 
@@ -191,11 +191,11 @@ Day 3: Go to other confirmed activity locations.
 
 Day 4: Return from Chongli to Beijing or Zhangjiakou Station.
 
-For multi-day services, the daily route, driver working hours, accommodation, and vehicle waiting arrangements need to be confirmed in advance.
+For multi-day services, confirm the daily route, driver working hours, accommodation, and vehicle waiting arrangements in advance.
 
 ### 6. Combined trips between Chongli and Beijing, Zhangjiakou, and surrounding areas
 
-If the ski trip does not stay only in Chongli and also needs to go to Zhangjiakou city or other surrounding destinations, the complete route can be planned in advance.
+If the ski trip doesn't stay only in Chongli and also needs to go to Zhangjiakou city or other surrounding destinations, we can plan the complete route in advance.
 
 For example:
 
@@ -204,13 +204,13 @@ For example:
 - Beijing → Zhangjiakou → Chongli.
 - Beijing → Chongli → other surrounding destinations → Beijing.
 
-Whether it can be arranged specifically needs to be confirmed based on the route, roads, and vehicle scheduling conditions.
+Whether a specific arrangement is possible depends on the route, roads, and vehicle scheduling conditions.
 
 ## III. How should transportation to major ski destinations in Chongli be arranged?
 
 Chongli has multiple ski destinations, and the specific locations, opening arrangements, and transportation conditions of different ski resorts may differ.
 
-Before arranging a chartered car, you should first determine the actual ski resort you are going to, rather than only providing "going to Chongli for skiing."
+Before arranging a chartered car, determine the actual ski resort you're going to first. Don't just say "going to Chongli for skiing."
 
 ### 1. Thaiwoo Ski Town and surrounding areas
 
@@ -223,11 +223,11 @@ Common transportation needs:
 - Transfers between the hotel and the skiing area.
 - Transportation arrangements during multi-day skiing.
 
-When booking, you need to provide the hotel or actual pickup location, not just a general scenic area name.
+When booking, provide the hotel or actual pickup location, not just a general scenic area name.
 
 ### 2. Wanlong Ski Resort and surrounding areas
 
-If you plan to go to Wanlong for skiing, you should confirm in advance the accommodation location and the actual transportation needs between it and the ski resort.
+If you plan to go to Wanlong for skiing, confirm the accommodation location and the actual transportation needs between it and the ski resort in advance.
 
 Common situations include:
 
@@ -239,9 +239,9 @@ Common situations include:
 
 ### 3. Genting Snow Park and surrounding areas
 
-When going to the Genting skiing area, you need to confirm the actual destination, accommodation location, and departure time.
+When going to the Genting skiing area, confirm the actual destination, accommodation location, and departure time.
 
-If combining the trip with other ski destinations, the road routes and transfer conditions between different locations should be verified in advance.
+If you're combining the trip with other ski destinations, verify the road routes and transfer conditions between different locations in advance.
 
 ### 4. Other ski areas
 
@@ -249,13 +249,13 @@ If you plan to visit other ski resorts or ski destinations around Chongli, you c
 
 Pick-up and drop-off routes, parking locations, and vehicle access conditions may differ between ski resorts and need to be confirmed individually.
 
-**Important reminder:** The ski resort name is only part of the destination information. The final vehicle pick-up and drop-off location should be based on the actual hotel, parking area, and locations where vehicles are permitted to pass.
+**Important reminder:** The ski resort name is only part of the destination information. The final vehicle pick-up and drop-off location should be based on the actual hotel, parking area, and locations where vehicles are permitted to go.
 
 ## IV. Ski Equipment Transport: The Most Easily Overlooked Issue for Group Travel
 
-There is a clear difference between ski charters and ordinary tourist charters: equipment may take up a large amount of space inside the vehicle.
+There's a clear difference between ski charters and ordinary tourist charters: equipment may take up a large amount of space inside the vehicle.
 
-If you choose a vehicle based only on the number of passengers, you may find on departure day that the ski equipment cannot be loaded properly.
+If you choose a vehicle based only on the number of passengers, you may find on departure day that the ski equipment won't fit.
 
 ### Common Ski Equipment
 
@@ -270,7 +270,7 @@ If you choose a vehicle based only on the number of passengers, you may find on 
 
 ### What Should Be Provided When Asking for a Quote?
 
-It is recommended to provide the following information:
+Provide the following information:
 
 | Equipment | Information to Provide |
 |---|---|
@@ -287,7 +287,7 @@ Even if a vehicle has enough passenger seats, it may not have enough space for s
 
 Ski length, suitcase size, and interior space all affect how equipment can be loaded.
 
-Therefore, you should first count the number of people and equipment, then confirm the vehicle.
+So count the number of people and equipment first, then confirm the vehicle.
 
 ### Equipment Loading Also Requires Attention to Safety
 
@@ -295,7 +295,7 @@ Ski equipment should not be piled up casually in positions that affect passenger
 
 The specific loading method should comply with vehicle use and driving safety requirements.
 
-If the vehicle cannot accommodate both passengers and equipment at the same time, consider adjusting the vehicle type or using other transport arrangements.
+If the vehicle can't accommodate both passengers and equipment at the same time, consider adjusting the vehicle type or using other transport arrangements.
 
 Related guide: [Beijing Area Ski Equipment Transport and Ski Resort Transfer Guide](/en/guides/beijing-ski-equipment-transportation/).
 
@@ -309,7 +309,7 @@ Suitable for couples, small families, or friends skiing together.
 
 If carrying a small amount of equipment, a small vehicle option can be considered.
 
-If everyone has skis and luggage, loading space needs to be confirmed in advance.
+If everyone has skis and luggage, confirm loading space in advance.
 
 ### 4–5 People
 
@@ -323,11 +323,11 @@ Suitable for larger ski groups.
 
 These itineraries usually require more attention to vehicle space and loading capacity.
 
-If there is a lot of equipment, a larger vehicle or multiple vehicles may need to be arranged.
+If there's a lot of equipment, you may need to arrange a larger vehicle or multiple vehicles.
 
 ### Larger Groups
 
-If it is a ski club or organized event, multiple vehicles may need to work together.
+If it's a ski club or organized event, multiple vehicles may need to work together.
 
 The following need to be determined in advance:
 
@@ -364,15 +364,15 @@ If someone in the group is familiar with winter road driving, the vehicle and eq
 
 ### When Is a Charter with Driver More Suitable?
 
-If multiple people are traveling together, there is a lot of equipment, multiple locations need transfers, or you do not want to take on winter long-distance driving yourself, a driver service can be considered.
+If multiple people are traveling together, there's a lot of equipment, multiple locations need transfers, or you don't want to take on winter long-distance driving yourself, a driver service can be considered.
 
 ### When Is a Local Shuttle More Suitable?
 
-If you have already arrived in Chongli and the hotel or ski resort provides suitable shuttle services, you can first look into these services; a full-day charter may not be necessary.
+If you've already arrived in Chongli and the hotel or ski resort provides suitable shuttle services, look into these services first; a full-day charter may not be necessary.
 
 ## VII. What Factors Determine the Cost of a Chongli Charter?
 
-There is no fixed standard for Chongli charter costs that applies to all customers.
+There's no fixed standard for Chongli charter costs that applies to all customers.
 
 Even for the same Beijing-to-Chongli trip, the cost structure for one-way transfer, same-day round trip, and multi-day continuous use may be completely different.
 
@@ -384,7 +384,7 @@ Departing from Beijing, picking up at Zhangjiakou Station, and local transfers i
 
 Passengers and ski equipment need to be considered at the same time.
 
-If there is a large amount of equipment, a larger vehicle or a different loading plan may be needed.
+If there's a large amount of equipment, you may need a larger vehicle or a different loading plan.
 
 ### 3. Service Time
 
@@ -396,15 +396,15 @@ If the vehicle needs to travel from another location to the pick-up point, or ne
 
 ### 5. Waiting Time
 
-If the driver needs to wait until the skiing activity ends, the waiting time and overtime rules should be clarified in advance.
+If the driver needs to wait until the skiing activity ends, clarify the waiting time and overtime rules in advance.
 
 ### 6. Highways, Parking, and Other Fees
 
-It is necessary to confirm in advance whether highway tolls, parking fees, driver accommodation, and other fees are included.
+Confirm in advance whether highway tolls, parking fees, driver accommodation, and other fees are included.
 
 ### How to Get an Accurate Quote?
 
-It is recommended to submit:
+Submit:
 
 - Departure date.
 - Departure location.
@@ -424,11 +424,11 @@ More pricing information: [Beijing Area Outdoor Travel Charter Pricing Guide](/e
 
 Different ski resorts and accommodation locations have different actual positions.
 
-It is best to provide the hotel name and specific address.
+It's best to provide the hotel name and specific address.
 
 ### 2. Count Ski Equipment in Advance
 
-Do not wait until departure day to confirm the amount of equipment.
+Don't wait until departure day to confirm the amount of equipment.
 
 Especially for group teams, skis, ski boots, and luggage need to be checked in advance.
 
@@ -444,13 +444,13 @@ Whether the vehicle is suitable for the current road conditions needs to be conf
 
 Skiing activities may change due to weather, physical condition, or ski resort arrangements.
 
-The expected end time and driver waiting rules should be clarified in advance.
+Clarify the expected end time and driver waiting rules in advance.
 
 ### 5. For Multi-Day Trips, Confirm the Transfer Arrangements for Each Day
 
-If skiing for several consecutive days, do not confirm only the first day's transfer.
+If skiing for several consecutive days, don't confirm only the first day's transfer.
 
-The hotel, ski resort, departure time, and end time for each day should be clarified.
+Clarify the hotel, ski resort, departure time, and end time for each day.
 
 ### 6. Confirm the Scope of Included Fees in Advance
 
@@ -460,19 +460,19 @@ Highway tolls, parking, waiting, driver accommodation, and temporary adjustment 
 
 ### 1. Can a Chongli charter depart from Beijing?
 
-It can be confirmed based on the departure location, date, destination, and vehicle resources.
+We can confirm this based on the departure location, date, destination, and vehicle resources.
 
-If you need a round trip from Beijing to Chongli, it is recommended to also provide the skiing dates and expected end time.
+If you need a round trip from Beijing to Chongli, please also provide the skiing dates and expected end time.
 
 ### 2. Can you pick up people from Zhangjiakou Station to Chongli?
 
-It can be confirmed based on the actual arrival station, arrival time, number of people, and luggage/equipment.
+We can confirm this based on the actual arrival station, arrival time, number of people, and luggage/equipment.
 
 ### 3. Can transfers from Chongli hotels to ski resorts be arranged?
 
-It can be confirmed based on the hotel location, ski resort location, time, and vehicle resources.
+We can confirm this based on the hotel location, ski resort location, time, and vehicle resources.
 
-If you only need transfers at fixed times each day, a fixed transfer arrangement can be discussed in advance.
+If you only need transfers at fixed times each day, we can discuss a fixed transfer arrangement in advance.
 
 ### 4. Can transfers between different Chongli ski resorts be arranged?
 
@@ -482,47 +482,47 @@ Routes between different locations and vehicle stopping conditions need to be ve
 
 ### 5. Can ski equipment be carried for group ski trips?
 
-This needs to be confirmed based on the number of passengers, the amount of ski equipment and vehicle space.
+This needs to be confirmed based on the number of passengers, the amount of ski equipment, and vehicle space.
 
-If there is a lot of equipment, the vehicle plan may need to be adjusted.
+If there's a lot of equipment, the vehicle plan may need to be adjusted.
 
 ### 6. Can a one-day ski round trip be arranged?
 
-This can be confirmed based on departure time, ski resort location, activity time and driver working arrangements.
+We can confirm this based on departure time, ski resort location, activity time, and driver working arrangements.
 
 ### 7. Can two- or three-day ski charter trips be arranged?
 
-This can be confirmed based on the daily itinerary, vehicle arrangements and driver accommodation.
+We can confirm this based on the daily itinerary, vehicle arrangements, and driver accommodation.
 
 ### 8. Can local ski resort transfers only be arranged?
 
-This can be confirmed based on the actual pickup/drop-off locations and service resources; it does not necessarily have to start from Beijing.
+We can confirm this based on the actual pickup/drop-off locations and service resources; it doesn't necessarily have to start from Beijing.
 
 ### 9. Can the ski resort be changed at short notice?
 
-This needs to be confirmed based on vehicle location, route, time and service agreement.
+This needs to be confirmed based on vehicle location, route, time, and service agreement.
 
-It is recommended to determine the main destination in advance as much as possible.
+Determine the main destination in advance as much as possible.
 
 ### 10. Does the charter fee include ski equipment transport?
 
 Whether ski equipment can be transported needs to be confirmed first based on the vehicle model and amount of equipment.
 
-The relevant transport capacity and fees are subject to the final quote; it cannot be assumed that all vehicle models are suitable for carrying ski equipment.
+The relevant transport capacity and fees are subject to the final quote; don't assume that all vehicle models are suitable for carrying ski equipment.
 
 ## X. Making Transport for Chongli Ski Trips Simpler
 
-A complete ski trip usually includes departure, arrival, hotel check-in, ski resort activities, equipment transport and the return journey.
+A complete ski trip usually includes departure, arrival, hotel check-in, ski resort activities, equipment transport, and the return journey.
 
-If only simple intercity transport is needed, high-speed rail and local transfers can be considered.
+If you only need simple intercity transport, high-speed rail and local transfers can be considered.
 
 If multiple people are traveling together, carrying a large amount of ski equipment, needing pickup/drop-off at multiple locations, or using a vehicle for several consecutive days, a chauffeured charter can be arranged in advance.
 
-We confirm suitable vehicles and transfer plans based on the actual number of people, equipment, departure locations and itinerary arrangements.
+We confirm suitable vehicles and transfer plans based on the actual number of people, equipment, departure locations, and itinerary arrangements.
 
-Whether it is Beijing to Chongli, Zhangjiakou Station to the hotel, or transfers between local hotels and ski resorts in Chongli, you can submit your specific requirements first.
+Whether it's Beijing to Chongli, Zhangjiakou Station to the hotel, or transfers between local hotels and ski resorts in Chongli, you can submit your specific requirements first.
 
-**You don't have to spend your ski time repeatedly looking for transport. Confirming the route, vehicle and equipment space in advance is what makes the whole trip smoother.**
+**You don't have to spend your ski time repeatedly looking for transport. Confirming the route, vehicle, and equipment space in advance is what makes the whole trip smoother.**
 
 [Inquire about Chongli charter services now](/en/contact/)
 
@@ -531,7 +531,7 @@ Whether it is Beijing to Chongli, Zhangjiakou Station to the hotel, or transfers
 
 ## Example Scenario
 
-Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time and return time need to be confirmed. Only by separating the number of people, equipment, start/end points and waiting time before quoting can different plans be compared.
+Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time need to be confirmed. Only by separating the number of people, equipment, start/end points, and waiting time before quoting can different plans be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*
 
@@ -541,12 +541,12 @@ Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and t
 
 **Reasoning:**
 
-1. High-speed rail is suitable for light packing and fixed itineraries, but station-to-hotel and hotel-to-ski resort transfers are still needed; when there is a lot of ski equipment, the cost of transfers is amplified.
-2. Visiting two ski resorts in one day looks efficient, but in reality ski time is eaten up by ski equipment pickup and return, changing gear, parking and moving between locations.
+1. High-speed rail is suitable for light packing and fixed itineraries, but station-to-hotel and hotel-to-ski resort transfers are still needed; when there's a lot of ski equipment, the cost of transfers is amplified.
+2. Visiting two ski resorts in one day looks efficient, but in reality ski time is eaten up by ski equipment pickup and return, changing gear, parking, and moving between locations.
 
 **Simulation:** Simulated case: 6 people, 4 sets of ski equipment, two days, staying in Chongli town and planning to visit two ski resorts; I would prioritize comparing a full-vehicle charter rather than high-speed rail plus multiple transfers.
 
-**Disclosure:** This is an editorial judgment based on skiing time and transfer structure; ski resort opening, transfer schedules and road conditions are subject to official and on-site information. This is an editorial judgment, not an official announcement, fixed quote or vehicle commitment.
+**Disclosure:** This is an editorial judgment based on skiing time and transfer structure; ski resort opening, transfer schedules, and road conditions are subject to official and on-site information. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 
 ## External Sources and Verification Standards
 
@@ -600,7 +600,7 @@ Primary CTA: Inquire about charter quotes.
 
 Secondary CTA: Submit a ski itinerary.
 
-For the above-the-fold image, it is recommended to use real Chongli winter skiing and transport scenes, and avoid unrelated city car images.
+For the above-the-fold image, use real Chongli winter skiing and transport scenes, and avoid unrelated city car images.
 
 ### Recommended Page Modules
 

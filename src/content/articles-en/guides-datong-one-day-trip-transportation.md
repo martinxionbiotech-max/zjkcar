@@ -15,7 +15,7 @@ Common destinations include Datong Ancient City, the Yungang Grottoes, the Hangi
 
 Although these places often appear in the same travel guide, they are not clustered in one area.
 
-Datong Ancient City is in the urban area of Datong, the Yungang Grottoes lie to the west of the urban area, while the Hanging Monastery and Mount Hengshan are in the direction of Hunyuan County. There is a fair amount of travel distance between the different destinations, and without advance planning it is easy to end up with too many sights scheduled and too little time for transport.
+Datong Ancient City is in the urban area of Datong, the Yungang Grottoes lie to the west of the urban area, while the Hanging Monastery and Mount Hengshan are in the direction of Hunyuan County. There is a fair amount of travel distance between the different destinations. Without advance planning, it is easy to end up with too many sights scheduled and too little time for transport.
 
 So for a one-day trip to Datong, the first thing to settle is not which mode of transport to use, but:
 
@@ -49,7 +49,7 @@ It is well suited to:
 - Visitors who enjoy urban photography
 - Travelers who prefer a slower pace
 
-The interior of the ancient city is best explored on foot; vehicle transfers should not be taken to mean that vehicles can enter every street.
+The interior of the ancient city is best explored on foot. Vehicle transfers should not be taken to mean that vehicles can enter every street.
 
 If you stay near the ancient city, you can plan the ancient city as a separate half-day or evening activity.
 
@@ -61,7 +61,7 @@ The Yungang Grottoes lie to the west of the Datong urban area and are a highly r
 
 They are not in the same location as Datong Ancient City, so round-trip transport needs to be arranged separately.
 
-If you only have one day, the Yungang Grottoes usually deserve a fairly full visit; do not compress your stay too much just to add more attractions.
+If you only have one day, the Yungang Grottoes usually deserve a fairly full visit. Do not compress your stay too much just to add more attractions.
 
 Before you go, verify:
 
@@ -99,7 +99,7 @@ If you plan to hike, you need to consider not only the transport time from Daton
 - Weather and mountain road conditions
 - Your fitness and return time
 
-The Hanging Monastery and Mount Hengshan can be planned as a combination, but you cannot simply assume that because both are in the Hunyuan direction, they can be completed in a short time.
+The Hanging Monastery and Mount Hengshan can be planned as a combination. But you cannot simply assume that because both are in the Hunyuan direction, they can be completed in a short time.
 
 ## 2. Which route should you choose for a one-day trip to Datong?
 

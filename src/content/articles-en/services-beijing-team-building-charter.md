@@ -9,13 +9,13 @@
 }
 ---
 
-Planning a company team-building event, department activity, or outdoor group trip?
+Planning a company team-building event, a department outing, or an outdoor group trip?
 
 For organizers, transport for team-building activities is often more complicated than for individual travel.
 
 Participants may come from different departments or office locations and need to gather and depart together. Venues may be in the mountains around Beijing, on grasslands, at campsites, or at outdoor training grounds, and public transport may not reach them directly.
 
-If the activity lasts more than a day, transport between hotels, venues, and different locations also needs to be arranged.
+If the activity lasts more than a day, you also need to arrange transport between hotels, venues, and other locations.
 
 We provide chauffeured charter transport in Beijing and the surrounding areas. Based on your team size, pickup points, venue, and schedule, we can assess a suitable group transport plan.
 
@@ -30,7 +30,7 @@ We provide chauffeured charter transport in Beijing and the surrounding areas. B
 - Team-building transport in Zhangjiakou, Chongli, and surrounding areas.
 - Multi-day team-building and cross-region group charters.
 
-The specific vehicles, passenger capacity, service area, routes, waiting time, and costs must be confirmed based on the actual itinerary.
+We confirm the specific vehicles, passenger capacity, service area, routes, waiting time, and costs based on your actual itinerary.
 
 **[Inquire about Beijing team-building charter services](/en/contact/)**
 
@@ -48,7 +48,7 @@ Participants may come from different office locations, or may need to gather fro
 
 If everyone travels to the venue independently, the organizer must confirm each person's arrival time separately.
 
-By arranging vehicles centrally, gathering, check-in, luggage loading, and departure time can all be included in a single transport plan.
+By arranging vehicles centrally, you can fold gathering, check-in, luggage loading, and departure time into a single transport plan.
 
 Common gathering methods include:
 
@@ -58,7 +58,7 @@ Common gathering methods include:
 - Gathering at a hotel before departing together.
 - Pickup at a train station or airport before heading to the venue.
 
-Multiple gathering points increase the complexity of route and time coordination. It is advisable to confirm the distribution of participants and the pickup order in advance.
+Multiple gathering points increase the complexity of route and time coordination. Confirm the distribution of participants and the pickup order in advance.
 
 ### 2. Team size determines vehicle arrangements
 
@@ -74,7 +74,7 @@ In addition to verifying the vehicle's rated seating capacity, consider:
 - Whether activity equipment will be carried.
 - Whether space needs to be reserved for luggage and supplies.
 
-If the group is large, multiple vehicles or a group transport plan can be assessed based on the actual situation.
+If the group is large, we can assess multiple vehicles or a group transport plan based on the actual situation.
 
 ### 3. Venues may not be in areas with convenient transport
 
@@ -95,11 +95,11 @@ If public transport only reaches a nearby town, the final leg still needs to be 
 
 Team-building activities usually have a fixed schedule, but the actual end time may change due to team activities, meals, award ceremonies, or other segments.
 
-If the return vehicle needs to wait, the expected end time, waiting arrangements, and overtime handling should be agreed in advance.
+If the return vehicle needs to wait, agree on the expected end time, waiting arrangements, and overtime handling in advance.
 
 ## II. What types of team-building charter services are available around Beijing?
 
-Different companies have different activity formats. A suitable transport plan can be chosen based on team size and itinerary.
+Different companies have different activity formats. You can choose a suitable transport plan based on team size and itinerary.
 
 ### 1. One-day round-trip company team-building
 
@@ -113,13 +113,13 @@ Typical itinerary:
 - Gather at the agreed time.
 - Return to the departure point in Beijing.
 
-This method is suitable for teams whose venue is relatively fixed and who complete the activity and return the same day.
+This method suits teams whose venue is relatively fixed and who complete the activity and return the same day.
 
 When requesting a quote, provide the number of participants, the venue location, and the expected end time.
 
 ### 2. Pickups at multiple gathering points
 
-If participants are distributed across different areas, pickup arrangements at multiple gathering points can be assessed based on the actual situation.
+If participants are spread across different areas, we can assess pickup arrangements at multiple gathering points based on the actual situation.
 
 For example:
 
@@ -129,13 +129,13 @@ For example:
 | Location B | Second group gathers |
 | Location C | Travel together to the venue |
 
-Multiple locations increase the driving route and pickup time, so the exact location, number of participants, and gathering time for each point must be confirmed in advance.
+Multiple locations increase the driving route and pickup time, so confirm the exact location, number of participants, and gathering time for each point in advance.
 
 If the multiple gathering points are far apart, an alternative is to gather separately and then travel together to the destination.
 
 ### 3. Team-building activities and hotel transfers
 
-For teams requiring accommodation, transport between the hotel and the venue can be included in the overall arrangement.
+For teams requiring accommodation, you can include transport between the hotel and the venue in the overall arrangement.
 
 For example:
 
@@ -145,11 +145,11 @@ For example:
 - Return to the hotel after the activity.
 - Return to Beijing together on the final day.
 
-This method is suitable for company activities lasting two days and one night or longer.
+This method suits company activities lasting two days and one night or longer.
 
 ### 4. Multi-day team-building charters
 
-If the company arranges a two-day, three-day, or longer group trip, vehicles can be planned according to each day's activity locations.
+If the company arranges a two-day, three-day, or longer group trip, we can plan vehicles according to each day's activity locations.
 
 Confirm in advance:
 
@@ -160,7 +160,7 @@ Confirm in advance:
 - Whether there are additional transport needs.
 - The final return location.
 
-For multi-day services, vehicle usage time and service scope should be determined based on the actual itinerary.
+For multi-day services, we determine vehicle usage time and service scope based on the actual itinerary.
 
 ### 5. Outdoor training and special activity transfers
 
@@ -176,7 +176,7 @@ For example:
 - Sports equipment.
 - Team supplies and provisions.
 
-If there are many large items, provide an equipment list when requesting a quote so that loading space can be assessed.
+If there are many large items, provide an equipment list when requesting a quote so we can assess loading space.
 
 ## III. Surrounding transport areas suitable for Beijing company team-building
 
@@ -213,7 +213,7 @@ If activities are arranged in more remote areas, pay particular attention to roa
 
 Chongli can host team-building combined with mountain outdoor activities, seasonal sports, and team leisure.
 
-If the activity involves skiing, mountain sports, or outdoor training, transport must be planned according to the specific season, venue, and activity arrangements.
+If the activity involves skiing, mountain sports, or outdoor training, plan transport according to the specific season, venue, and activity arrangements.
 
 For larger groups, also confirm equipment space and transport needs between the hotel and the venue in advance.
 
@@ -221,7 +221,7 @@ For larger groups, also confirm equipment space and transport needs between the 
 
 Grassland Sky Road and its surroundings can host group trips combining sightseeing, photography, and outdoor activities.
 
-If the company plans a two-day, one-night team-building event, route sightseeing, accommodation, activities, and return transport can be planned together.
+If the company plans a two-day, one-night team-building event, you can plan route sightseeing, accommodation, activities, and return transport together.
 
 Please note that not all areas along the route allow vehicles to stop at will or hold group activities. Specific locations should comply with local management requirements.
 
@@ -231,11 +231,11 @@ Related guide:
 
 ### 5. Team Travel to Datong and Surrounding Areas
 
-If the company plans to combine team activities with historical and cultural sights and city sightseeing, Datong and its surrounding areas can be considered.
+If the company plans to combine team activities with historical and cultural sights and city sightseeing, consider Datong and its surrounding areas.
 
 Team transport from Beijing to Datong needs to be arranged based on the departure point, number of activity days, accommodation location, and distribution of attractions.
 
-If you also plan to visit attractions in the Hunyuan direction, pay attention to the actual distance between them and downtown Datong; do not treat all locations as belonging to the same downtown pickup area.
+If you also plan to visit attractions in the Hunyuan direction, pay attention to the actual distance between them and downtown Datong. Do not treat all locations as belonging to the same downtown pickup area.
 
 ## IV. How Should Vehicles Be Arranged for Different Team Sizes?
 
@@ -251,9 +251,9 @@ Vehicle arrangements need to consider the number of people, luggage, activity eq
 
 The above is for transport planning reference only and does not represent a commitment to a fixed vehicle type or vehicle availability.
 
-If the team needs to carry tents, activity props, audio equipment, photography equipment, or other supplies, these items must be included in the vehicle space assessment.
+If the team needs to carry tents, activity props, audio equipment, photography equipment, or other supplies, include these items in the vehicle space assessment.
 
-For activities with a larger number of people, you should also consider whether different vehicles can arrive at the same location within a reasonable time, and how everyone will regroup for the return trip.
+For activities with a larger number of people, also consider whether different vehicles can arrive at the same location within a reasonable time, and how everyone will regroup for the return trip.
 
 ## V. What Is the Difference Between Company Team Building Chartered Vehicles and Ordinary Tourist Chartered Vehicles?
 
@@ -273,7 +273,7 @@ For company organizers, clarifying the number of people, locations, and times in
 
 ## VI. Equipment and Supply Transport During Team Building Activities
 
-Some team building activities require carrying extra supplies, so vehicles cannot be selected based only on the number of passengers.
+Some team building activities require carrying extra supplies, so you cannot select vehicles based only on the number of passengers.
 
 Common items include:
 
@@ -285,11 +285,11 @@ Common items include:
 - Sports equipment.
 - Team luggage and supplies.
 
-It is recommended to prepare an item list before requesting a quote and to state whether there are longer, heavier, or hard-to-stack items.
+Prepare an item list before requesting a quote, and state whether there are longer, heavier, or hard-to-stack items.
 
 All items should be properly secured within the vehicle's permitted loading range and must not occupy necessary passenger seats or affect driving safety.
 
-If both the number of team members and the amount of equipment are large, multiple vehicles may be needed.
+If both the number of team members and the amount of equipment are large, you may need multiple vehicles.
 
 ## VII. How Can Company Team Building Transport Avoid Last-Minute Chaos?
 
@@ -297,7 +297,7 @@ Team building activities are usually organized centrally by administration, HR, 
 
 If transport arrangements lack advance confirmation, delays in gathering, missed personnel, or inconsistent return times can easily occur.
 
-It is recommended to focus on the following tasks.
+Focus on the following tasks.
 
 ### 1. Lock Down the Number of Participants in Advance
 
@@ -314,25 +314,25 @@ Before departure, reconfirm the participant list and distinguish between:
 
 Each pickup point should have an accurate location, not just a vague business district or building name.
 
-If there are many pickup points, the pickup order and estimated times should be clarified.
+If there are many pickup points, clarify the pickup order and estimated times.
 
 ### 3. Provide a Unified Location for the Activity Venue
 
-Do not provide the driver with only the activity name.
+Do not give the driver only the activity name.
 
 It is best to provide an accurate map location, venue entrance, and parking location, and confirm in advance whether vehicles can legally enter.
 
 ### 4. Agree on the Activity End Time in Advance
 
-If team building programs may run longer, this should be stated in advance.
+If team building programs may run longer, state this in advance.
 
-If the driver needs to wait or additional locations are needed, the corresponding time and fees need to be confirmed in the service arrangement.
+If the driver needs to wait or additional locations are needed, confirm the corresponding time and fees in the service arrangement.
 
 ### 5. Confirm Return Personnel and Locations
 
-If team members need to get off at different locations, this should be stated in advance.
+If team members need to get off at different locations, state this in advance.
 
-If the return trip will still be uniformly back to the company, the final gathering point and departure time should be determined.
+If the return trip will still be uniformly back to the company, determine the final gathering point and departure time.
 
 ## VIII. A Practical Scenario: A 20-Person Beijing Company Weekend Team Building
 
@@ -340,7 +340,7 @@ Suppose a Beijing company plans to organize 20 employees to go to an outdoor act
 
 The team needs to carry some activity supplies and stay overnight locally.
 
-Transport can be planned according to the following structure:
+You can plan transport according to the following structure:
 
 | Time | Activity | Transport arrangement |
 |---|---|---|
@@ -363,11 +363,11 @@ Before requesting a quote, further confirm:
 7. Whether the return trip requires drop-offs at different locations.
 8. Whether any staff need to arrive early.
 
-The specific number of vehicles and arrangements should be determined based on actual approved seating, equipment space, and vehicle availability.
+We determine the specific number of vehicles and arrangements based on actual approved seating, equipment space, and vehicle availability.
 
 ## IX. How to Request a Quote for Beijing Company Team Building Chartered Vehicles?
 
-To assess suitable vehicles and routes, it is recommended to provide the following information:
+To assess suitable vehicles and routes, provide the following information:
 
 | Quote item | Information to provide |
 |---|---|
@@ -383,7 +383,7 @@ To assess suitable vehicles and routes, it is recommended to provide the followi
 | Return location | Return to the company or another location |
 | Special needs | Grouping, waiting, or temporary location adjustments |
 
-If the activity venue has not yet been determined, you can first provide the number of people, planned date, and general area, and then further assess the transport arrangement.
+If the activity venue has not yet been determined, you can first provide the number of people, planned date, and general area, and then we will further assess the transport arrangement.
 
 **[Inquire Now About Beijing Team Building Chartered Vehicle Services](/en/contact/)**
 
@@ -391,63 +391,63 @@ If the activity venue has not yet been determined, you can first provide the num
 
 ### Can chauffeured chartered vehicles be arranged for Beijing company team building?
 
-A transport plan can be assessed based on team size, activity location, date, and pickup method.
+We can assess a transport plan based on team size, activity location, date, and pickup method.
 
 If the team is large or the activity location is inconvenient to reach by public transport, arranging unified transport in advance is usually easier to coordinate.
 
 ### Can multiple pickup locations be arranged for company team building?
 
-Assessment can be made based on the locations of different pickup points, the number of people, and the route.
+We can assess this based on the locations of different pickup points, the number of people, and the route.
 
-Multiple pickup points will increase pickup time and route complexity. It is recommended to provide accurate locations and the number of passengers at each location in advance.
+Multiple pickup points will increase pickup time and route complexity. Provide accurate locations and the number of passengers at each location in advance.
 
 ### How many vehicles are needed for a 20-person team-building trip?
 
 This needs to be determined based on the actual available vehicles, registered seating capacity, team supplies, and amount of luggage.
 
-You cannot simply estimate the number of vehicles based on headcount alone; you also need to confirm whether group splitting is required and how much space is needed for equipment.
+You cannot simply estimate the number of vehicles based on headcount alone. You also need to confirm whether group splitting is required and how much space is needed for equipment.
 
 ### Can you arrange a team-building charter from Beijing to Zhangjiakou?
 
-This can be assessed based on the specific departure location, activity venue, number of people, and trip duration.
+We can assess this based on the specific departure location, activity venue, number of people, and trip duration.
 
-If two-day or multi-day service is needed, accommodation locations and daily activity schedules should also be provided.
+If two-day or multi-day service is needed, also provide accommodation locations and daily activity schedules.
 
 ### Can you arrange transfers between the team-building venue and the hotel?
 
-Transportation service can be assessed based on the specific locations of the hotel and activity venue.
+We can assess transportation service based on the specific locations of the hotel and activity venue.
 
-If fixed-time transfers or vehicle waiting are needed, this should be stated in advance.
+If fixed-time transfers or vehicle waiting are needed, state this in advance.
 
 ### Can you arrange a one-day team-building round trip?
 
-Same-day round-trip service can be assessed based on the activity location and time schedule.
+We can assess same-day round-trip service based on the activity location and time schedule.
 
-The actual road distance, activity start time, and return arrangements after the event need to be considered.
+We need to consider the actual road distance, activity start time, and return arrangements after the event.
 
 ### Can team-building activity equipment be carried?
 
-A list of equipment, quantities, and dimensions can be provided in advance.
+Provide a list of equipment, quantities, and dimensions in advance.
 
-Loading capacity needs to be confirmed based on the actual vehicle space, and items must be properly secured.
+We need to confirm loading capacity based on the actual vehicle space, and items must be properly secured.
 
 ### What if the team-building activity ends later than planned?
 
-It is recommended to agree in advance on the expected end time, vehicle waiting rules, and how delays will be handled.
+Agree in advance on the expected end time, vehicle waiting rules, and how delays will be handled.
 
 If additional activities may be added at short notice, communicate as early as possible to avoid affecting subsequent transportation arrangements.
 
 ### Can airport or train station pickups be arranged?
 
-This can be assessed based on the specific airport or station, arrival time, number of passengers, and destination.
+We can assess this based on the specific airport or station, arrival time, number of passengers, and destination.
 
-If team members are arriving from different cities, arrival times and personnel distribution should be provided in advance.
+If team members are arriving from different cities, provide arrival times and personnel distribution in advance.
 
 ### How are team-building charter costs calculated?
 
-Costs need to be confirmed based on departure location, destination, number of people, vehicle configuration, trip duration, waiting time, and pickup/drop-off locations.
+We confirm costs based on departure location, destination, number of people, vehicle configuration, trip duration, waiting time, and pickup/drop-off locations.
 
-It is recommended to provide a complete itinerary before requesting a quote.
+Provide a complete itinerary before requesting a quote.
 
 ## XI. Pre-departure Transportation Checklist for Company Team Building
 
@@ -464,7 +464,7 @@ It is recommended to provide a complete itinerary before requesting a quote.
 - [ ] Return location and personnel arrangements confirmed.
 - [ ] Weather and road conditions checked.
 
-For large team activities, it is recommended to designate a transportation coordinator to uniformly confirm the number of people, meeting points, and return arrangements before departure.
+For large team activities, designate a transportation coordinator to uniformly confirm the number of people, meeting points, and return arrangements before departure.
 
 ## Conclusion: Make Team Transportation Part of the Activity Plan
 
@@ -508,7 +508,7 @@ If you are preparing to organize a company team-building event around Beijing, o
 
 ## Example Scenario
 
-Example: 6 people departing from Beijing with 4 sets of ski equipment and two days' luggage. If traveling by high-speed rail, the "station to hotel" and "hotel to ski resort" transfer segments need to be calculated separately; if using a charter vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Before quoting, separate the number of people, equipment, origin/destination, and waiting time so different options can be compared.
+Example: 6 people departing from Beijing with 4 sets of ski equipment and two days' luggage. If traveling by high-speed rail, the "station to hotel" and "hotel to ski resort" transfer segments need to be calculated separately. If using a charter vehicle, confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time. Before quoting, separate the number of people, equipment, origin/destination, and waiting time so different options can be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*
 

@@ -11,25 +11,25 @@
 
 Transport in Datong Ancient City is not the same kind of problem as the Yungang Grottoes or the Xuankong Temple.
 
-The ancient city is suited to walking, with a relatively concentrated core area; the Yungang Grottoes are west of the city center, while the Xuankong Temple and Mount Hengshan are in the Hunyuan direction. Which day you place the ancient city on in your itinerary directly affects accommodation, parking, and departure time the next day.
+The ancient city is suited to walking, with a relatively concentrated core area. The Yungang Grottoes are west of the city center, while the Xuankong Temple and Mount Hengshan are in the Hunyuan direction. Which day you place the ancient city on in your itinerary directly affects accommodation, parking, and departure time the next day.
 
 ## How best to explore the ancient city
 
-The core area of the ancient city is suited to walking and short taxi rides. Staying near the ancient city lets you walk in; staying outside the city means you need to confirm parking and how to enter the city.
+The core area of the ancient city is suited to walking and short taxi rides. Staying near the ancient city lets you walk in. Staying outside the city means you need to confirm parking and how to enter the city.
 
-If you only have half a day, it's best to plan around the ancient city wall, the main streets, and one key attraction—don't try to cover every point in the ancient city. The ancient city is not "one street," and walking distances add up.
+If you only have half a day, plan around the ancient city wall, the main streets, and one key attraction. Don't try to cover every point in the ancient city. The ancient city is not "one street," and walking distances add up.
 
 ## The ancient city and the Yungang Grottoes
 
-The Yungang Grottoes are west of the city center and suit a half-day round trip. A common arrangement is Yungang in the morning and back to the ancient city in the afternoon; or the ancient city in the morning, Yungang in the afternoon, and back to the city center in the evening.
+The Yungang Grottoes are west of the city center and suit a half-day round trip. A common arrangement is Yungang in the morning and back to the ancient city in the afternoon. Alternatively, do the ancient city in the morning, Yungang in the afternoon, and return to the city center in the evening.
 
-Getting from the ancient city to Yungang requires a vehicle or public bus—you can't judge it by walking distance. For self-driving, confirm scenic-area parking; for taxis, confirm calling a car for the return trip.
+Getting from the ancient city to Yungang requires a vehicle or public bus—you can't judge it by walking distance. If you're self-driving, confirm scenic-area parking. If you're taking a taxi, confirm calling a car for the return trip.
 
 ## The ancient city and the Xuankong Temple/Mount Hengshan
 
 The Xuankong Temple and Mount Hengshan are in the Hunyuan direction, not the same direction as the ancient city. Departing from the ancient city for the Xuankong Temple and then returning to the ancient city the same day makes for a fairly tight schedule.
 
-If your focus is the Xuankong Temple and Mount Hengshan, it's best to move your accommodation to Hunyuan or set aside a full day—don't cram Yungang and the ancient city into the same day as well.
+If your focus is the Xuankong Temple and Mount Hengshan, it's best to move your accommodation to Hunyuan or set aside a full day. Don't cram Yungang and the ancient city into the same day as well.
 
 ## Accommodation and parking
 
@@ -77,12 +77,12 @@ You can take a taxi, public bus, or chartered vehicle, depending on your accommo
 
 ### Should I stay in the ancient city or near Yungang?
 
-If your focus is the ancient city and the city center, staying in the ancient city is convenient; if you're heading to Yungang early the next morning, staying on the west side may be smoother. Don't decide based on hotel price alone.
+If your focus is the ancient city and the city center, staying in the ancient city is convenient. If you're heading to Yungang early the next morning, staying on the west side may be smoother. Don't decide based on hotel price alone.
 
 
 ## Example walkthrough
 
-Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local shuttles; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
+Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local shuttles. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure and does not represent an actual route or quote.*
 
@@ -92,12 +92,12 @@ Example: for the same "two days around Beijing," 2 people with light luggage can
 
 **Reasoning:**
 
-1. Yungang is on the west side of the city center, the Xuankong Temple and Mount Hengshan are in the Hunyuan direction, and the ancient city is in the city center; the transfer logic differs for each of the three directions.
+1. Yungang is on the west side of the city center, the Xuankong Temple and Mount Hengshan are in the Hunyuan direction, and the ancient city is in the city center. The transfer logic differs for each of the three directions.
 2. The result of stringing them together in one day is usually not "seeing more" but only being able to stay a very short time at each point, with the return trip also compressed.
 
-**Simulation:** Simulated case: 4 people, two days, Day 1 Yungang + ancient city, Day 2 Xuankong Temple + Mount Hengshan; if only one day is available, I'd suggest choosing one and placing accommodation in the corresponding direction.
+**Simulation:** Simulated case: 4 people, two days, Day 1 Yungang + ancient city, Day 2 Xuankong Temple + Mount Hengshan. If only one day is available, I'd suggest choosing one and placing accommodation in the corresponding direction.
 
-**Disclosure:** This judgment comes from route structure, not official scenic-area conclusions; opening hours, traffic controls, and reservation rules are still subject to that day's announcements. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
+**Disclosure:** This judgment comes from route structure, not official scenic-area conclusions. Opening hours, traffic controls, and reservation rules are still subject to that day's announcements. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 
 ## External sources and verification standards
 

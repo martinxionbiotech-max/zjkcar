@@ -11,15 +11,15 @@
 
 ## How should transport be arranged for a hiking trip from Beijing to Miyun?
 
-Miyun is an important mountainous and outdoor activity area northeast of Beijing. It has mountains, villages and towns, as well as a reservoir and surrounding natural landscapes. For hikers departing from Beijing, the transport question in Miyun is usually not simply how to get from the city to a scenic spot, but how to reach the specific activity area and how to return after the activity ends.
+Miyun is a major mountainous and outdoor recreation area northeast of Beijing. It has mountains, villages and towns, plus a reservoir and the surrounding natural landscape. For hikers leaving from Beijing, the transport question in Miyun usually isn't simply how to get from the city to a scenic spot. It's how to reach the specific activity area, and how to get back once the activity ends.
 
-Miyun covers a large area, and transport conditions differ noticeably between destinations.
+Miyun covers a large area, and transport conditions differ noticeably from one destination to the next.
 
-Some itineraries are mainly scenic-area visits, where a vehicle only needs to handle round-trip transfers; some require continuing from a village or town to a mountain trailhead; and some hiking activities enter at one point and finish at another, requiring a pre-arranged vehicle pickup.
+Some itineraries are mainly scenic-area visits, where a vehicle only needs to handle round-trip transfers. Some require continuing from a village or town to a mountain trailhead. And some hiking activities enter at one point and finish at another, which requires a pre-arranged vehicle pickup.
 
-This is especially true for activities around the reservoir, where you cannot judge whether entry is possible based only on a location on the map. Water source protection, ecological management, scenic-area management and road traffic management may all affect the actual activity area.
+This is especially true for activities around the reservoir. You can't judge whether entry is possible based only on a location on the map. Water source protection, ecological management, scenic-area management and road traffic management may all affect the actual activity area.
 
-If you plan to travel from Beijing to Miyun for hiking, it is advisable to first determine the specific activity location, then decide whether to use public transport, self-driving or a chauffeured charter vehicle.
+If you plan to travel from Beijing to Miyun for hiking, first pin down the specific activity location. Then decide whether to use public transport, drive yourself, or hire a chauffeured charter vehicle.
 
 This article mainly addresses the following questions:
 
@@ -32,9 +32,9 @@ This article mainly addresses the following questions:
 
 ## I. What destination directions in Miyun are suitable for planning outdoor transport?
 
-Miyun is not a single hiking destination. The mountains, villages and scenic areas in different directions are not organized in the same way for transport.
+Miyun is not a single hiking destination. The mountains, villages and scenic areas in different directions are not organized the same way for transport.
 
-When planning transport, it is advisable to divide by actual activity area rather than simply entering "Miyun hiking" as the destination.
+When planning transport, divide by actual activity area rather than simply entering "Miyun hiking" as the destination.
 
 ### 1. Miyun Reservoir and surrounding areas
 
@@ -57,7 +57,7 @@ For charter travel, use a confirmed legal meeting point or activity entrance as 
 
 ### 2. Gubeikou and the Great Wall direction
 
-Gubeikou and its surrounding area have historical, cultural and mountain landscape resources, and are also a destination direction for some visitors arranging Great Wall visits and nearby outdoor activities.
+Gubeikou and its surrounding area have historical, cultural and mountain landscape resources. They are also a destination direction for some visitors arranging Great Wall visits and nearby outdoor activities.
 
 Such itineraries need to distinguish between visits to officially open scenic areas, activities in surrounding villages, and independent hiking.
 
@@ -76,17 +76,17 @@ Some townships and mountain areas in northern Miyun are suitable for natural lan
 
 For teams heading to these areas, transport planning should be specific to villages, road entrances and activity meeting points.
 
-Particular attention should be paid to:
+Pay particular attention to this:
 
 A village name does not necessarily equal the actual hiking start point.
 
-After arriving at a village from Beijing, you may still need to continue to another location. Whether the vehicle can continue driving, whether there is a legal parking location, and whether pickup is possible nearby after the activity ends all need to be confirmed in advance.
+After arriving at a village from Beijing, you may still need to continue to another location. Whether the vehicle can keep driving, whether there is a legal parking location, and whether pickup is possible nearby after the activity ends all need to be confirmed in advance.
 
 ### 4. Other mountain and rural activity areas
 
 Transport conditions differ between Miyun's various mountains and villages.
 
-If you plan to hike, photograph or do short outdoor activities at multiple locations, it is advisable to list each location separately.
+If you plan to hike, photograph or do short outdoor activities at multiple locations, list each location separately.
 
 Do not provide only a broad destination area and then ask the vehicle to find the route on its own.
 
@@ -119,7 +119,7 @@ It suits:
 
 However, some mountain and rural activity areas in Miyun may still be some distance from major transport stops.
 
-Therefore, you cannot only confirm whether you can reach Miyun; you must further confirm the last leg of transport.
+So you can't only confirm whether you can reach Miyun; you must further confirm the last leg of transport.
 
 Before departure, verify:
 
@@ -204,7 +204,7 @@ Whether arrangements can actually be made depends on the date, vehicle schedulin
 
 The area around Miyun Reservoir is a zone that requires particular caution in Miyun outdoor transport planning.
 
-It cannot simply be planned in the same way as transport to ordinary mountain scenic spots.
+It cannot simply be planned the same way as transport to ordinary mountain scenic spots.
 
 ### 1. First confirm whether the activity area is open to entry
 
@@ -212,7 +212,7 @@ The area around the reservoir may involve water source protection, ecological ma
 
 Entry requirements may differ from location to location.
 
-Therefore, before departure, confirm:
+So before departure, confirm:
 
 - The specific boundaries of the activity area.
 - Whether public entry is permitted.
@@ -282,7 +282,7 @@ Loop hikes can usually return to near the departure point, but the actual exit s
 
 Although some routes form a loop on the map, the end point may be some distance from the parking location.
 
-Therefore, confirm in advance:
+So confirm in advance:
 
 - The hiking entrance to be used.
 - The actual end location.
@@ -306,9 +306,9 @@ This arrangement suits groups that do not wish to return along the same route.
 
 However, mountain roads, vehicle scheduling and the actual end time must be considered in advance.
 
-When requesting a quote, it is recommended to provide map locations for both Point A and Point B.
+When requesting a quote, provide map locations for both Point A and Point B.
 
-If the route involves the reservoir area, the Great Wall protection zone or other restricted management areas, it must also first be confirmed whether the route itself is open to entry.
+If the route involves the reservoir area, the Great Wall protection zone or other restricted management areas, you must also first confirm whether the route itself is open to entry.
 
 ### 4. Multi-day hikes
 
@@ -355,7 +355,7 @@ For example:
 
 For this type of itinerary, full-day vehicle use is recommended.
 
-Providing shooting locations, planned time on sites and backup locations in advance can make vehicle arrangements clearer.
+Providing shooting locations, planned time on site and backup locations in advance can make vehicle arrangements clearer.
 
 If the reservoir area or protected areas are involved, verify in advance whether the photography activity is permitted.
 
@@ -382,7 +382,7 @@ If the trip is mainly with family or friends, transport arrangements should mini
 
 The actual circumstances of elderly people, children and other companions should be considered.
 
-If the group is carrying children's supplies, a lot of luggage or outdoor equipment, this should be stated in advance so that suitable vehicle space can be confirmed.
+If the group is carrying children's supplies, a lot of luggage or outdoor equipment, state this in advance so that suitable vehicle space can be confirmed.
 
 ### 4. Multi-location combined activities
 
@@ -394,7 +394,7 @@ A reasonable itinerary should consider:
 
 - The actual road connections between locations.
 - The parking and meeting conditions at each location.
-- Activitytime on site.
+- Activity time on site.
 - Whether the driver needs to wait.
 - Whether the meeting point needs to be changed.
 - Return arrangements after the day's activities end.
@@ -448,7 +448,7 @@ This approach requires particular attention to vehicle scheduling and the cost o
 
 Miyun is a popular weekend destination area around Beijing.
 
-For weekend and holiday travel, more transport planning buffer should be allowed than on ordinary weekdays.
+For weekend and holiday travel, allow more transport planning buffer than on ordinary weekdays.
 
 ### 1. Confirm the meeting point in advance
 
@@ -456,7 +456,7 @@ If team members are scattered across different areas of Beijing, it is not advis
 
 One or a small number of meeting points can be selected in advance.
 
-If pickup is needed at multiple locations, full addresses should be provided when requesting a quote.
+If pickup is needed at multiple locations, provide full addresses when requesting a quote.
 
 ### 2. Confirm the actual activity entrance in advance
 
@@ -468,7 +468,7 @@ The specific entrance, meeting point, and whether vehicles are allowed to stop s
 
 Hiking time can be affected by weather, team pace, and route adjustments.
 
-If the return trip requires catching a high-speed train or flight, sufficient time should be allowed.
+If the return trip requires catching a high-speed train or flight, allow sufficient time.
 
 The estimated hiking finish time should not be treated as directly equivalent to the time the vehicle can depart.
 
@@ -612,7 +612,7 @@ The start point, end point, date, number of people, and estimated finish time ne
 
 This can be assessed based on the specific locations and service time.
 
-Shooting locations,time on site, and backup arrangements need to be provided in advance. Where protected areas or restricted management areas are involved, it should first be confirmed whether the shooting activity is permitted.
+Shooting locations, time on site, and backup arrangements need to be provided in advance. Where protected areas or restricted management areas are involved, it should first be confirmed whether the shooting activity is permitted.
 
 ### 6. Can camping transfers be arranged in Miyun?
 

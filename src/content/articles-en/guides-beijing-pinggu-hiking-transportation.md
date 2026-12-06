@@ -9,17 +9,17 @@
 }
 ---
 
-Pinggu lies northeast of Beijing, with mountains, reservoirs, villages and scenic areas spread across different zones.
+Pinggu sits northeast of Beijing. Mountains, reservoirs, villages and scenic areas are spread across different zones.
 
-From urban Beijing to Pinggu, public transport can solve the problem of "getting near Pinggu," but it may not deliver people to the actual trailhead. This is especially true when a route enters the mountains at point A and ends at point B, or when a team carries a lot of gear—transport planning can't rely on a bus route map alone.
+From urban Beijing, public transport can solve the problem of "getting near Pinggu," but it may not deliver people to the actual trailhead. That's especially true when a route enters the mountains at point A and ends at point B, or when a team carries a lot of gear. Transport planning can't rely on a bus route map alone.
 
-This guide starts from the actual transport structure of Pinggu hiking and explains what situations public transport, self-driving and chauffeured car hire are each suited to.
+This guide starts from the actual transport structure of Pinggu hiking. It explains what situations public transport, self-driving and chauffeured car hire are each suited to.
 
 ## Three transport structures for Pinggu hiking
 
 ### Loop routes
 
-A loop route starts and ends at the same place. Parking and the return trip are relatively simple, making it suitable for self-driving or a hired car waiting on standby.
+A loop route starts and ends at the same place. Parking and the return trip are relatively simple, which makes it suitable for self-driving or a hired car waiting on standby.
 
 ### Out-and-back routes
 
@@ -27,11 +27,11 @@ An out-and-back route has the same start and end point, but the turnaround point
 
 ### Point-to-point traverses
 
-A linear route enters at one trailhead and ends at another village or road exit. A vehicle can't be parked in two places at once, so you need to arrange pickup at the endpoint in advance, or split the return trip into two legs.
+A linear route enters at one trailhead and ends at another village or road exit. A vehicle can't be parked in two places at once. You need to arrange pickup at the endpoint in advance, or split the return trip into two legs.
 
 ## What public transport can solve
 
-Public transport is suitable for reaching Pinggu town or major townships, but the last stretch to the trailhead may still require walking, a taxi or local shuttle. You need to confirm:
+Public transport is suitable for reaching Pinggu town or major townships, but the last stretch to the trailhead may still require walking, a taxi or a local shuttle. You need to confirm:
 
 - The distance from the bus stop to the trailhead;
 - The time of the last bus;
@@ -69,7 +69,7 @@ Hiring a car doesn't mean you can drive onto any mountain road at will. Where ve
 
 The return trip is the most underestimated part of Pinggu hiking. After the team has used up energy on the mountain, having to figure out buses, taxis or walking back to the parking spot noticeably degrades the experience.
 
-If the route is a point-to-point traverse, it's advisable to confirm the endpoint meeting location and the driver's contact details before departure, and to prepare a backup point. When mountain signal is unreliable, agreeing on a time window in advance is more reliable than making a call at the last minute.
+If the route is a point-to-point traverse, confirm the endpoint meeting location and the driver's contact details before departure, and prepare a backup point. When mountain signal is unreliable, agreeing on a time window in advance is more reliable than making a call at the last minute.
 
 ## FAQ
 
@@ -92,7 +92,7 @@ You need to confirm in advance whether parking is allowed at the endpoint, how l
 
 ## Worked example
 
-Example: four people go to the same mountain area for the weekend; two want to hike a loop and two want to wait at the endpoint for pickup. The loop portion can share one waiting car; the linear route requires listing the endpoint location, pickup time and return method separately. Same destination, different route structures, different transport plans.
+Example: four people go to the same mountain area for the weekend; two want to hike a loop and two want to wait at the endpoint for pickup. The loop portion can share one waiting car. The linear route requires listing the endpoint location, pickup time and return method separately. Same destination, different route structures, different transport plans.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*
 

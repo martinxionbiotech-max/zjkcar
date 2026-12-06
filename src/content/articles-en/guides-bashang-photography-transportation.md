@@ -9,9 +9,9 @@
 }
 ---
 
-Photography itineraries on the Bashang Grassland are usually determined by light, not by scenic area opening hours.
+Photography itineraries on the Bashang Grassland are usually set by light, not by scenic area opening hours.
 
-You need to be at your shooting position before sunrise and leave only after sunset; during the day you may return to the hotel to rest, then head out in another direction in the afternoon. Ordinary tourist transport only handles "hotel to attraction," while photography transport must also deal with equipment, waiting, multiple shooting positions, and changing weather.
+You need to be at your shooting position before sunrise and leave only after sunset. During the day you may return to the hotel to rest, then head out in another direction in the afternoon. Ordinary tourist transport only handles "hotel to attraction." Photography transport must also deal with equipment, waiting, multiple shooting positions, and changing weather.
 
 ## Differences Between Photography Transport and Ordinary Tourism
 
@@ -22,7 +22,7 @@ Ordinary tourism can follow the order of attractions. Photography itineraries ar
 - Return to the hotel at noon to rest or relocate;
 - Set out again in the evening and return after sunset.
 
-This means the vehicle needs to wait, make short-distance moves, and change plans on the fly—not simply "drop you at the door."
+This means the vehicle needs to wait, make short-distance moves, and change plans on the fly. It is not simply a matter of "drop you at the door."
 
 ## Equipment Transport
 
@@ -82,7 +82,7 @@ Roads, weather, and vehicle conditions need to be confirmed. Winter carries high
 
 ## Example Walkthrough
 
-Example: For the same "two days around Beijing," two people traveling light can prioritize public transport plus local transfers; five people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
+Example: For the same "two days around Beijing," two people traveling light can prioritize public transport plus local transfers. Five people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*
 
@@ -92,7 +92,7 @@ Example: For the same "two days around Beijing," two people traveling light can 
 
 **Reasoning:**
 
-1. Relocation between the three places takes a long time; stringing them together in one day consumes time in the vehicle and compresses actualtime on site.
+1. Relocation between the three places takes a long time; stringing them together in one day consumes time in the vehicle and compresses actual time on site.
 2. Photography and family itineraries have different rhythms: the former revolves around light, the latter around rest and fewer transfers; neither suits changing accommodation every day.
 
 **Simulation:** Simulated case: four people, two days and one night, mainly Zhangbei Grassland Sky Road; I would choose to stay one night in the same area and add only one adjacent point the next day, rather than crossing to Guyuan or Fengning.

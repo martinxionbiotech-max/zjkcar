@@ -101,7 +101,7 @@ Common needs:
 - Camping and outdoor activity transfers.
 - Multi-day cross-region travel.
 
-Whether service can be provided needs to be confirmed based on the departure point, road conditions, and vehicle arrangements.
+Whether we can serve a given Bashang trip depends on the departure point, road conditions, and vehicle arrangements, so confirm these when you inquire.
 
 ### 5. Hiking and mountaineering transfers
 
@@ -307,7 +307,7 @@ These routes require more attention to the specific destination and road conditi
 
 Bashang is not a single unified pick-up point, and distances between different areas can be considerable.
 
-It is recommended to provide:
+We recommend providing:
 
 - The specific county, district, or township.
 - The hotel or campsite location.
@@ -439,7 +439,7 @@ If you need multi-location transfers, long waiting times, or continuous cross-re
 
 This can be confirmed based on the actual departure location, destination, date, and vehicle availability.
 
-If traveling directly from Beijing to Zhangjiakou or surrounding areas, it is recommended to provide the full route and number of people.
+If traveling directly from Beijing to Zhangjiakou or surrounding areas, we recommend providing the full route and number of people.
 
 ### 2. Can you provide Zhangjiakou station transfers?
 
@@ -457,7 +457,7 @@ If carrying snowboards, ski boots, and other equipment, provide the quantity and
 
 This can be confirmed based on the planned route, vehicle availability, and service duration.
 
-Caoyuan Tianlu covers different areas, so it is recommended to provide specific viewing spots and the planned route.
+Caoyuan Tianlu covers different areas, so we recommend providing specific viewing spots and the planned route.
 
 ### 5. Can I go from Zhangjiakou to Bashang?
 
@@ -469,7 +469,7 @@ Routes and road conditions may differ between counties, townships, and campsites
 
 This can be confirmed based on the specific hiking route, start point, finish point, and vehicle accessibility.
 
-It is recommended to provide the map location, expected activity end time, and backup exit points.
+We recommend providing the map location, expected activity end time, and backup exit points.
 
 ### 7. Can multi-day chartered car service be arranged?
 
@@ -477,7 +477,7 @@ It can be confirmed based on the number of consecutive days of vehicle use, dail
 
 ### 8. Can pets be brought in a Zhangjiakou chartered car?
 
-It is necessary to confirm in advance whether the vehicle accepts pets, as well as the pet transportation method, cleaning requirements, and related arrangements.
+You need to confirm in advance whether the vehicle accepts pets, as well as the pet transportation method, cleaning requirements, and related arrangements.
 
 At the same time, the pet acceptance policies of the destination and accommodation should also be confirmed separately.
 
@@ -485,7 +485,7 @@ At the same time, the pet acceptance policies of the destination and accommodati
 
 It needs to be confirmed based on the actual service agreement, vehicle location, road conditions, and driver working hours.
 
-It is recommended to determine the main route before departure as much as possible to avoid temporary adjustments that may cause connection issues.
+We recommend determining the main route before departure as much as possible to avoid temporary adjustments that may cause connection issues.
 
 ### 10. Do charter fees include highway tolls and parking fees?
 
@@ -497,7 +497,7 @@ When inquiring about prices, you should explicitly request a list of what the qu
 
 If you have already determined the travel dates and destination, you can submit the itinerary information directly.
 
-It is recommended to fill in the following as much as possible:
+We recommend filling in the following as much as possible:
 
 **Travel Information**
 
@@ -616,7 +616,7 @@ If independent commercial pages for Chongli, Grassland Sky Road, Bashang, etc. a
 
 ### Page Design Suggestions
 
-It is recommended that the first screen of the page include:
+We recommend that the first screen of the page include:
 
 1. Title: Zhangjiakou Chartered Car Service.
 2. Subtitle: Chongli, Grassland Sky Road, Bashang and surrounding outdoor travel transfers.

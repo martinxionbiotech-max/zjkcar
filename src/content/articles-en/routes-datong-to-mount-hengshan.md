@@ -9,9 +9,9 @@
 }
 ---
 
-Hengshan is a representative mountain travel destination in northern Shanxi, and a stop many visitors hope to include when departing from Datong.
+Hengshan is a representative mountain destination in northern Shanxi, and a stop many visitors hope to include when departing from Datong.
 
-Unlike the ancient city and temple attractions in downtown Datong, a trip to Hengshan involves cross-regional transport and mountaineering activities. Visitors need to consider not only how to get from Datong to Hunyuan, but also understand in advance the hiking entrances, scenic-area transport, arrangements for going up and down the mountain, and how to return the same day.
+Unlike the ancient city and temple attractions in downtown Datong, a trip to Hengshan involves cross-regional transport and mountaineering. Visitors need to consider not only how to get from Datong to Hunyuan, but also the hiking entrances, scenic-area transport, arrangements for going up and down the mountain, and how to return the same day.
 
 If you focus only on one-way transport from Datong to Hengshan, you may overlook several issues that truly affect the itinerary:
 
@@ -33,7 +33,7 @@ Departing from Datong to Hengshan usually requires going in the direction of Hun
 - **Downtown Datong:** The area for accommodation, dining, and departure meeting points.
 - **Hunyuan County:** An important area for reaching Hengshan and the Hanging Temple.
 - **Hengshan Scenic Area:** The actual hiking and sightseeing area.
-- **Scenic-area hiking entrances and shuttle areas:** To be confirmed based on same-day opening and transport arrangements.
+- **Scenic-area hiking entrances and shuttle areas:** These depend on same-day opening and transport arrangements.
 
 Hengshan and the Hanging Temple are both located in the Hunyuan direction, so many visitors combine the two in a single trip.
 
@@ -60,7 +60,7 @@ Before departure, confirm:
 
 The main issue with public transport is not whether you can reach Hunyuan, but the connections between the county town, the scenic area, and the hiking area.
 
-If you plan to hike the same day, it is advisable to first confirm whether round-trip transport can meet the itinerary's needs, rather than looking for a return vehicle only after finishing the hike.
+If you plan to hike the same day, confirm first whether round-trip transport can meet the itinerary's needs. Do not wait until you finish the hike to start looking for a return vehicle.
 
 This option is more suitable for:
 
@@ -76,7 +76,7 @@ Specific schedules and transfer methods should be based on the actual operating 
 
 The advantage of self-driving is greater flexibility in itinerary planning.
 
-Departing from Datong, you can drive to Hunyuan and the Hengshan Scenic Area according to actual road conditions, and arrange the hike based on the day's weather, opening conditions, and personal fitness.
+Departing from Datong, you can drive to Hunyuan and the Hengshan Scenic Area according to actual road conditions. You can then arrange the hike based on the day's weather, opening conditions, and personal fitness.
 
 However, a Hengshan trip differs noticeably from ordinary self-driving tours:
 
@@ -107,7 +107,7 @@ For example:
 - The driver waits at a location and time agreed by both parties.
 - Pickup after the hike and return to Datong.
 
-If you plan to also visit the Hanging Temple, you can include both destinations in the itinerary in advance, and the service provider will confirm based on actual roads, scenic-area transport, and sightseeing time whether it is suitable to arrange within one day.
+If you plan to also visit the Hanging Temple, you can include both destinations in the itinerary in advance. The service provider will then confirm, based on actual roads, scenic-area transport, and sightseeing time, whether it is suitable to arrange within one day.
 
 A private car with driver is especially suitable for:
 
@@ -119,13 +119,13 @@ A private car with driver is especially suitable for:
 - Wanting to return directly to Datong after the hike.
 - Needing pickup from Datong Station or Datong South Station before heading to Hengshan.
 
-It should be noted that private car services are mainly responsible for transport between scenic areas and designated locations; this does not mean the driver can enter the scenic area or accompany you on the hike. The actual drop-off and pickup locations, waiting arrangements, and scenic-area internal transport should be confirmed in advance.
+It should be noted that private car services are mainly responsible for transport between scenic areas and designated locations. This does not mean the driver can enter the scenic area or accompany you on the hike. The actual drop-off and pickup locations, waiting arrangements, and scenic-area internal transport should be confirmed in advance.
 
 ## III. What is most easily overlooked about Hengshan hiking transport?
 
 The most common problem in a Hengshan trip is planning only the route from Datong to Hengshan but not the transport after finishing the hike.
 
-Before confirming a travel plan, it is advisable to understand the following questions.
+Before confirming a travel plan, understand the following questions.
 
 ### 1. From which entrance do you enter the scenic area?
 
@@ -135,7 +135,7 @@ Do not use entrance names or navigation pins from old guides as your sole basis.
 
 Especially during holidays, in special weather, or during scenic-area management adjustments, the actually open areas and vehicle access arrangements may change.
 
-It is advisable to confirm before departure:
+Confirm before departure:
 
 - The hiking entrance open that day.
 - The locations vehicles can reach.
@@ -161,7 +161,7 @@ This is especially important when booking a private car in advance.
 
 If you enter and exit from the same location for both ascent and descent, the vehicle can pick you up at the agreed location.
 
-If the hiking route has different starting and ending points, you need to confirm in advance:
+If the hiking route has different starting and ending points, confirm in advance:
 
 - The hiking starting point.
 - The expected ending area.
@@ -169,7 +169,7 @@ If the hiking route has different starting and ending points, you need to confir
 - Whether additional shuttle transport is needed.
 - How to contact the driver if the hike is delayed.
 
-If the final descent location changes, communicate with the driver promptly; do not assume the vehicle will automatically know the new meeting location.
+If the final descent location changes, communicate with the driver promptly. Do not assume the vehicle will automatically know the new meeting location.
 
 ### 4. Do you need to arrange buffer time?
 
@@ -177,7 +177,7 @@ Hiking activities are affected by factors such as fitness, weather, road conditi
 
 The actual finishing time may differ from the original plan.
 
-It is advisable to leave margin for the following situations:
+Leave margin for the following situations:
 
 - Companions walking at different speeds.
 - More rest breaks.
@@ -192,7 +192,7 @@ If you also need to catch a train or arrange other destinations the same day, pl
 
 A combination can be considered, but first determine the focus of the trip.
 
-The Hanging Temple and Hengshan are both located in the Hunyuan direction and are geographically suitable for combined planning. However, hiking Hengshan requires a certain amount of time and physical effort, and the two attractions cannot simply be treated as ordinary brief stops.
+The Hanging Temple and Hengshan are both located in the Hunyuan direction and are geographically suitable for combined planning. However, hiking Hengshan requires a certain amount of time and physical effort. The two attractions cannot simply be treated as ordinary brief stops.
 
 ### Option A: Visit Hengshan only
 
@@ -207,7 +207,7 @@ Suggested itinerary:
 5. Meet at the agreed location.
 6. Return to Datong.
 
-The advantage of this approach is that the itinerary has a clear goal, and hiking can be arranged according to actual fitness levels, without having to compress activity time in order to add more attractions.
+The advantage of this approach is that the itinerary has a clear goal. Hiking can be arranged according to actual fitness levels, without having to compress activity time in order to add more attractions.
 
 ### Option B: Hengshan + Hanging Temple
 
@@ -215,7 +215,7 @@ Suitable for visitors who want to experience both mountain scenery and the Hangi
 
 The order of the two attractions needs to be determined in advance.
 
-If hiking Hengshan is the main activity, priority can be given to ensuring hiking time, and then whether to visit the Hanging Temple can be decided based on the remaining time.
+If hiking Hengshan is the main activity, give priority to ensuring hiking time. Then decide whether to visit the Hanging Temple based on the remaining time.
 
 If the main purpose is to visit the Hanging Temple while only arranging lighter activities at Hengshan, the order can be adjusted according to reservations and opening conditions.
 
@@ -227,7 +227,7 @@ Whichever approach is adopted, confirm first:
 - Transportation arrangements between the two attractions.
 - The final return time to Datong.
 
-If a relatively full hike is planned, it is not recommended to force multiple extra attractions into one day.
+If a relatively full hike is planned, do not force multiple extra attractions into one day.
 
 ### Option C: Two-day trip in the Hunyuan direction
 
@@ -245,23 +245,23 @@ If companions want to tour at a leisurely pace, consider arranging Hengshan and 
 - Arrange Hengshan hiking based on weather and scenic area opening conditions.
 - After finishing, return to Datong or head to the next destination.
 
-This option is suitable for hiking enthusiasts, photography visitors, and family groups, and it is also easier to adjust activities according to the weather.
+This option is suitable for hiking enthusiasts, photography visitors, and family groups. It is also easier to adjust activities according to the weather.
 
 ## V. How should different groups arrange a Hengshan trip?
 
 ### 1. Hiking enthusiasts
 
-If the main purpose is hiking, it is recommended to make Hengshan the core activity of the day.
+If the main purpose is hiking, make Hengshan the core activity of the day.
 
-Before departure, confirm the hiking route, opening conditions, and transportation arrangements, to avoid needing to rush to multiple attractions after finishing the hike.
+Before departure, confirm the hiking route, opening conditions, and transportation arrangements. This avoids needing to rush to multiple attractions after finishing the hike.
 
-If a longer period of mountain activity is planned, you should inform the transfer service provider in advance of the expected activity time and confirm vehicle waiting and extension arrangements.
+If a longer period of mountain activity is planned, inform the transfer service provider in advance of the expected activity time. Also confirm vehicle waiting and extension arrangements.
 
 ### 2. Family visitors
 
 When traveling as a family, the differences in fitness among members need to be considered.
 
-Especially when elderly people and children are traveling together, it should not be assumed that everyone is suited to the same hiking route.
+Especially when elderly people and children are traveling together, do not assume that everyone is suited to the same hiking route.
 
 Arrangements can be made according to actual conditions:
 
@@ -270,7 +270,7 @@ Arrangements can be made according to actual conditions:
 - Agree on a meeting point in advance.
 - Allow time for going up and down the mountain and for rest.
 
-If some members do not participate in hiking, it is recommended to design separate activity arrangements in advance rather than deciding on the spot after arriving at the scenic area.
+If some members do not participate in hiking, design separate activity arrangements in advance. Do not decide on the spot after arriving at the scenic area.
 
 ### 3. Photography visitors
 
@@ -283,7 +283,7 @@ For example:
 - Photography combining architecture and natural scenery.
 - Photography transfers between different locations.
 
-If early morning departure, long waiting periods, or multiple shooting locations are needed, this should be clearly stated when inquiring about chartered car prices.
+If early morning departure, long waiting periods, or multiple shooting locations are needed, state this clearly when inquiring about chartered car prices.
 
 Attention should also be paid to weather, visibility, scenic area management, and drone use regulations. Do not assume that drone flights or commercial photography are allowed in all shooting areas.
 
@@ -302,7 +302,7 @@ Do not judge suitability only by the number of vehicle seats. The actual number 
 
 ## VI. How should you inquire about prices for a chartered car from Datong to Hengshan?
 
-If you want to go directly from Datong to Hengshan, it is recommended to provide complete route information when inquiring about prices.
+If you want to go directly from Datong to Hengshan, provide complete route information when inquiring about prices.
 
 Simply asking "How much is it from Datong to Hengshan" does not allow an accurate judgment of the actual service needs.
 
@@ -344,7 +344,7 @@ Specific quotes may be affected by the following factors:
 - Highway tolls and parking fees.
 - Whether multi-day service is needed.
 
-When confirming the service, it should be clear what items the quote includes, especially waiting time, overtime fees, and return arrangements.
+When confirming the service, be clear about what items the quote includes, especially waiting time, overtime fees, and return arrangements.
 
 ## VII. From Datong to Hengshan, which transportation method suits you better?
 
@@ -359,11 +359,11 @@ When confirming the service, it should be clear what items the quote includes, e
 | Plan to go up and down the mountain at different locations | Chartered car option with pre-arranged pickup | Requires coordinating the hiking endpoint and vehicle location |
 | Photography or long stays | Full-day or timed chartered car | Waiting arrangements need to be confirmed in advance |
 
-The most important thing is to determine the hiking plan first, then choose the transportation method, rather than booking a car first and deciding the route on the spot.
+The most important thing is to determine the hiking plan first, then choose the transportation method. Do not book a car first and decide the route on the spot.
 
 ## VIII. Matters to verify before traveling to Hengshan
 
-Mountain travel is affected by weather and scenic area management. Before departure, it is recommended to confirm item by item:
+Mountain travel is affected by weather and scenic area management. Before departure, confirm item by item:
 
 - The current opening conditions of the Hengshan Scenic Area.
 - The hiking areas and entrances actually open that day.
@@ -376,29 +376,29 @@ Mountain travel is affected by weather and scenic area management. Before depart
 - Return transportation and meeting points.
 - The physical condition and hiking ability of companions.
 
-In winter or severe weather, especially do not directly arrange hiking according to guides for ordinary seasons.
+In winter or severe weather, do not directly arrange hiking according to guides for ordinary seasons.
 
-If the scenic area closes some areas, road access is restricted, or the weather is unsuitable for hiking, the itinerary should be adjusted promptly.
+If the scenic area closes some areas, road access is restricted, or the weather is unsuitable for hiking, adjust the itinerary promptly.
 
 ## IX. FAQ
 
 ### 1. Is Hengshan in downtown Datong?
 
-No. Hengshan is located within Hunyuan County, Shanxi Province, and traveling from downtown Datong requires arranging cross-regional transportation.
+No. Hengshan is located within Hunyuan County, Shanxi Province. Traveling from downtown Datong requires arranging cross-regional transportation.
 
 ### 2. Can you make a same-day round trip from Datong to Hengshan?
 
-A same-day round trip can be used as a planning option, but it needs to be confirmed based on transportation method, hiking time, scenic area opening conditions, and personal fitness.
+A same-day round trip can be used as a planning option. However, it needs to be confirmed based on transportation method, hiking time, scenic area opening conditions, and personal fitness.
 
 If you also plan to visit the Hanging Temple, you should further assess whether there is enough time.
 
 ### 3. Can you take public transportation from Datong to Hengshan?
 
-You can first check the actual public transportation from Datong to Hunyuan, and then confirm the onward transportation from Hunyuan County town to the Hengshan Scenic Area. Particular attention should be paid to return schedules and scenic area shuttles.
+You can first check the actual public transportation from Datong to Hunyuan. Then confirm the onward transportation from Hunyuan County town to the Hengshan Scenic Area. Particular attention should be paid to return schedules and scenic area shuttles.
 
 ### 4. Can Hengshan and the Hanging Temple be arranged in one day?
 
-Combinations can be considered, but whether they suit you depends on your hiking plan and the actual conditions at the scenic area. If you plan a fairly full hiking activity, it is advisable to prioritize guaranteeing enough time for Mount Hengshan.
+Combinations can be considered, but whether they suit you depends on your hiking plan and the actual conditions at the scenic area. If you plan a fairly full hiking activity, prioritize guaranteeing enough time for Mount Hengshan.
 
 ### 5. Do you need to hire a car with a driver to go to Mount Hengshan?
 
@@ -406,19 +406,19 @@ Not necessarily. Travelers who are alone or in a group of two, have plenty of ti
 
 ### 6. Can a chartered car take visitors to the hiking route on Mount Hengshan?
 
-This needs to be confirmed based on the scenic area's vehicle management, road conditions, and the actual permitted driving range. External chartered cars cannot be assumed to enter the scenic area or the hiking route.
+This needs to be confirmed based on the scenic area's vehicle management, road conditions, and the actual permitted driving range. Do not assume that external chartered cars can enter the scenic area or the hiking route.
 
 ### 7. After finishing the hike, can we be picked up at a different location?
 
-You can request in advance to be picked up at a different starting point and endpoint, but the specific location, road conditions, vehicle accessibility, and waiting arrangements need to be confirmed.
+You can request in advance to be picked up at a different starting point and endpoint. However, the specific location, road conditions, vehicle accessibility, and waiting arrangements need to be confirmed.
 
 ### 8. Can both Datong Station and Datong South Station be used as departure points for chartered cars?
 
-You can inquire about pricing with the two stations as different pickup and drop-off locations, but when booking you should provide the exact station name, arrival time, and number of passengers.
+You can inquire about pricing with the two stations as different pickup and drop-off locations. When booking, provide the exact station name, arrival time, and number of passengers.
 
 ### 9. Is winter suitable for visiting Mount Hengshan?
 
-Whether it is suitable to travel needs to be judged based on the day's weather, road access, and scenic area opening conditions. In winter, mountainous areas may experience snowfall, icing, and changes in visibility. Safety should be the priority, and you should not decide whether to hike based solely on seasonal guides.
+Whether it is suitable to travel needs to be judged based on the day's weather, road access, and scenic area opening conditions. In winter, mountainous areas may experience snowfall, icing, and changes in visibility. Safety should be the priority. Do not decide whether to hike based solely on seasonal guides.
 
 ## X. Datong to Mount Hengshan Chauffeur-Driven Charter Service
 

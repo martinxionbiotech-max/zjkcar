@@ -11,15 +11,15 @@
 
 For pet owners, travel planning often involves not only themselves but also their pets.
 
-For short-distance trips, pet owners may choose ride-hailing services or taxis, but not all vehicles accept pets. Even if a vehicle willing to take the booking is found, problems may still arise, such as insufficient space for pet transport, no convenient rest stops along the way, and nowhere to place pet supplies.
+For short-distance trips, pet owners may choose ride-hailing services or taxis, but not all vehicles accept pets. Even if a vehicle willing to take the booking is found, problems may still arise. There may be insufficient space for pet transport, no convenient rest stops along the way, and nowhere to place pet supplies.
 
 If the plan is to travel from Beijing to Zhangjiakou, Chongli, Bashang, Caoyuan Tianlu, or other surrounding areas, the transportation problem becomes even more obvious.
 
-Self-driving requires someone to handle long-distance driving, public transportation may have pet transport restrictions, and finding a vehicle willing to accept pets at short notice is uncertain.
+Self-driving requires someone to handle long-distance driving. Public transportation may have pet transport restrictions. Finding a vehicle willing to accept pets at short notice is uncertain.
 
-Pet-friendly chartered car services around Beijing mainly target individuals, families, and small groups who wish to travel with pets, arranging suitable chauffeured transportation services by communicating in advance about pet conditions, vehicle conditions, and travel routes.
+Pet-friendly chartered car services around Beijing mainly target individuals, families, and small groups who wish to travel with pets. They arrange suitable chauffeured transportation services by communicating in advance about pet conditions, vehicle conditions, and travel routes.
 
-It should be noted that pet-friendly does not mean all vehicles accept pets by default. Whether pets can ride in the vehicle, whether they can enter the vehicle interior, whether a pet carrier or other restraint device is required, and cleaning and additional fees should all be confirmed before travel.
+Note that pet-friendly does not mean all vehicles accept pets by default. Before travel, confirm whether pets can ride in the vehicle, whether they can enter the vehicle interior, whether a pet carrier or other restraint device is required, and what cleaning and additional fees apply.
 
 ## I. Which pet travel scenarios are suitable for chartered cars?
 
@@ -38,9 +38,9 @@ For example:
 - Traveling to pet-friendly accommodation.
 - Making cross-regional trips departing from Beijing.
 
-For such itineraries, it is necessary to confirm in advance whether the destination allows pets, as well as parking, rest, and water conditions along the way.
+For such itineraries, confirm in advance whether the destination allows pets, as well as parking, rest, and water conditions along the way.
 
-Particular attention should be paid to the fact that some nature reserves, scenic areas, and public activity areas may prohibit pets. The fact that a vehicle can reach a location does not mean pets can enter the scenic area by default.
+Pay particular attention to the fact that some nature reserves, scenic areas, and public activity areas may prohibit pets. The fact that a vehicle can reach a location does not mean pets can enter the scenic area by default.
 
 ### 2. Traveling with cats
 
@@ -69,7 +69,7 @@ For example:
 - Multiple cats.
 - Family members traveling with multiple pets.
 
-When asking for a quote, do not provide only the number of passengers; also state the number, type, size, and transport method of the pets.
+When asking for a quote, do not provide only the number of passengers. Also state the number, type, size, and transport method of the pets.
 
 Multiple pets may need to be transported separately and may also require more luggage space. Whether the vehicle can meet the requirements needs to be confirmed based on the actual situation.
 
@@ -86,13 +86,13 @@ For example, a family of three traveling with a dog may carry, in addition to or
 - Cleaning supplies.
 - Spare clothing.
 
-For such itineraries, it is especially necessary to confirm the vehicle's interior space in advance and not arrange the vehicle type based only on the number of passengers.
+For such itineraries, it is especially necessary to confirm the vehicle's interior space in advance. Do not arrange the vehicle type based only on the number of passengers.
 
 ### 5. Multi-day pet travel
 
 If planning a two- or three-day pet trip around Beijing, transportation arrangements also need to consider accommodation, pet activity space, and daily routes.
 
-For multi-day itineraries, it is recommended to confirm in advance:
+For multi-day itineraries, confirm in advance:
 
 - Daily departure and ending points.
 - Whether pets can enter the accommodation.
@@ -122,7 +122,7 @@ Different vehicles and service providers may have different requirements for pet
 
 Do not assume that ordinary chartered car services definitely accept pets.
 
-It is recommended to explain the pet situation clearly before confirming the order and obtain explicit confirmation from the service provider.
+Explain the pet situation clearly before confirming the order, and obtain explicit confirmation from the service provider.
 
 ### 2. Pet size and transport space
 
@@ -138,7 +138,7 @@ For example:
 | Cat | Placement and fixing of carrier |
 | Multiple pets | Whether separate transport is needed and additional space |
 
-If the pet is large, it is not enough to consider only whether the trunk can hold transport supplies; the pet's actual seating position and safety fixation method also need to be confirmed.
+If the pet is large, it is not enough to consider only whether the trunk can hold transport supplies. The pet's actual seating position and safety fixation method also need to be confirmed.
 
 ### 3. Pet riding safety
 
@@ -179,7 +179,7 @@ The specific choice of rest locations needs to be confirmed based on the route, 
 
 Pets may shed hair, track in dirt, or create other cleaning needs during long trips.
 
-It is recommended to prepare in advance:
+Prepare in advance:
 
 - Pet-specific mats.
 - Waterproof mats or cabin protective supplies.
@@ -188,9 +188,9 @@ It is recommended to prepare in advance:
 - Pet hair removal supplies.
 - Spare towels.
 
-If the pet has a special odor, sheds heavily, or is prone to motion sickness, this should be explained in advance.
+If the pet has a special odor, sheds heavily, or is prone to motion sickness, explain this in advance.
 
-Whether the vehicle needs additional cleaning and whether a cleaning fee is charged should be clarified before confirming the service.
+Clarify before confirming the service whether the vehicle needs additional cleaning and whether a cleaning fee is charged.
 
 ### 6. Whether the destination allows pets to enter
 
@@ -314,7 +314,7 @@ Suitable for same-day round-trip pet outings around the city.
 
 Return time, waiting arrangements along the way, and pet rest needs must be determined in advance.
 
-If you plan to stay at the destination for a long time, the driver's waiting rules and additional fees should be clarified.
+If you plan to stay at the destination for a long time, clarify the driver's waiting rules and additional fees.
 
 ### 3. Full-day pet charter
 
@@ -474,9 +474,9 @@ Whether pet service fees, cleaning fees, or other charges apply should be confir
 
 ### 8. What if a pet soils the vehicle?
 
-It is recommended to prepare pet mats, cleaning supplies, and protective items in advance, and to follow the cleaning requirements confirmed by the service provider.
+Prepare pet mats, cleaning supplies, and protective items in advance, and follow the cleaning requirements confirmed by the service provider.
 
-If additional cleaning fees apply, this should be clarified before the trip.
+If additional cleaning fees apply, clarify this before the trip.
 
 ## 9. Plan Ahead So Both Pets and Owners Can Travel with Ease
 
@@ -529,7 +529,7 @@ Do not write this page as a general pet travel guide, and do not duplicate large
 
 ### Image Suggestions
 
-It is recommended to use real, natural pet travel scenes:
+Use real, natural pet travel scenes:
 
 1. Dogs and owners traveling outdoors.
 2. Pet carriers securely placed inside the vehicle.
@@ -560,7 +560,7 @@ Images should not imply that vehicles already have unconfirmed pet-specific conf
 
 ## Example Walkthrough
 
-Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if chartering a vehicle, the loading of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different options be compared.
+Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different options be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*
 

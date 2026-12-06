@@ -9,11 +9,11 @@
 }
 ---
 
-Transport arrangements for a Datong trip often involve more than just getting between attractions within the city.
+Transport for a Datong trip often involves more than just getting between attractions within the city.
 
-Many visitors plan to visit Datong Ancient City, the Yungang Grottoes, and the Hanging Temple and Mount Heng in the Hunyuan direction all in one trip. If station transfers, hotel pickups, or other nearby destinations are also needed, the transport routes become even more complex.
+Many visitors plan to see Datong Ancient City, the Yungang Grottoes, and the Hanging Temple and Mount Heng in the Hunyuan direction all in one trip. If you also need station transfers, hotel pickups, or stops at other nearby destinations, the transport routes get even more complex.
 
-For families, small groups of friends, and photography travelers, arranging a chauffeured private car in advance can reduce transfers between different modes of transport and make it easier to plan attraction stops and return trips according to the actual itinerary.
+For families, small groups of friends, and photography travelers, booking a chauffeured private car in advance can cut down on transfers between different modes of transport. It also makes it easier to plan attraction stops and return trips around your actual itinerary.
 
 We provide consultation for chauffeured private car needs in Datong and the surrounding areas. Based on departure location, attraction arrangements, number of passengers, dates, and trip duration, we can discuss vehicle and transport options.
 
@@ -28,7 +28,7 @@ Travel needs available for consultation include:
 - Private car hire for families, friends, and small groups
 - Transport for photography and multi-day trips
 
-**Whether for sightseeing within Datong city or for transport connections between Datong and surrounding areas, it is advisable to finalize the complete itinerary first, then arrange the vehicle.**
+**Whether you are sightseeing within Datong city or connecting Datong with surrounding areas, finalize the complete itinerary first, then arrange the vehicle.**
 
 ## I. What travel needs is private car hire in Datong suitable for?
 
@@ -94,7 +94,7 @@ Suitable for:
 - Unified transfers for family members or multi-person groups
 - Grouped transfers for members arriving at different times
 
-When inquiring, it is recommended to provide the station name, train information, expected arrival time, and amount of luggage.
+When inquiring, provide the station name, train information, expected arrival time, and amount of luggage.
 
 Note that Datong Station and Datong South Station are different stations. The exact station must be confirmed when booking to avoid pickup at the wrong location.
 
@@ -197,7 +197,7 @@ This type of route requires consideration of:
 
 Although the Hanging Temple and Mount Heng are both in the Hunyuan direction, actual sightseeing times and scenic area management requirements may differ.
 
-It is not advisable to directly promise that all sightseeing content can be completed in one day before verifying opening conditions, reservation arrangements, and actual travel times.
+Do not promise that all sightseeing content can be completed in one day before verifying opening conditions, reservation arrangements, and actual travel times.
 
 ### 4. Multi-day trips in Datong
 
@@ -293,7 +293,7 @@ If you need to compare different quotes, you can refer to the [Beijing charter c
 
 ## VI. How to book a Datong charter?
 
-It is recommended to prepare the following information before inquiring.
+Prepare the following information before inquiring.
 
 | Information | Details |
 |---|---|

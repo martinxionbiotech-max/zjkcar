@@ -9,35 +9,35 @@
 }
 ---
 
-Shunyi and Tongzhou are not typical mountainous hiking destinations, but their demand for outdoor activities is far from small.
+Shunyi and Tongzhou aren't typical mountain hiking destinations, but demand for outdoor activities there is far from small.
 
-The Wenyu River, Chaobai River, forest parks, campsites, farms, and surrounding greenways are suitable for cycling, camping, family activities, and corporate team building. The problem is usually not "heading into the mountains," but rather multi-person meetups, equipment transport, the return trip after the activity ends, and the fact that activity locations are still a stretch away from the end of public transit lines.
+The Wenyu River, Chaobai River, forest parks, campsites, farms, and surrounding greenways suit cycling, camping, family outings, and corporate team building. The real challenge usually isn't "heading into the mountains." It's multi-person meetups, gear transport, the return trip after the activity ends, and the fact that activity locations sit a stretch beyond the end of public transit lines.
 
-## The transport structure of these activities
+## How transport works for these activities
 
 ### Half-day outdoor activities on the urban edge
 
-From urban Beijing to Shunyi or Tongzhou, drive times are relatively manageable. Suitable for half-day cycling, park activities, family camping, or team development. The transport focus is the meeting point and equipment, not long mountain roads.
+From urban Beijing, drive times to Shunyi or Tongzhou are manageable. These areas suit half-day cycling, park activities, family camping, or team development. The transport focus is the meeting point and the gear, not long mountain roads.
 
 ### Campsite or farm activities
 
-Campsites may be located near village roads, and public transit can only reach the nearby area. You need to confirm whether the last stretch is suitable for walking, whether vehicles are allowed to enter, and where to park.
+Campsites may sit along village roads, and public transit can only get you to the nearby area. Confirm three things before you go: whether the last stretch is walkable, whether vehicles are allowed to enter, and where you can park.
 
 ### Multi-location team activities
 
-Corporate team building may involve one campsite in the morning and another venue in the afternoon. Such itineraries require a vehicle to wait or segmented pickups and drop-offs; they cannot be calculated as one-way trips only.
+Corporate team building may involve one campsite in the morning and a different venue in the afternoon. Itineraries like this need a vehicle to wait on site or segmented pickups and drop-offs. You can't plan them as one-way trips.
 
-## What public transit is suitable for
+## When public transit makes sense
 
-Public transit is suitable for light packing, small groups, and activity locations close to subway or bus stops. Cycling, camping, and team activities usually require carrying equipment, and transfers and last-mile connections on public transit become a burden.
+Public transit works for light packing, small groups, and activity locations close to subway or bus stops. Cycling, camping, and team activities usually mean carrying gear, and transfers plus last-mile connections on public transit become a burden.
 
-If the activity location is at a greenway or park entrance, first confirm the distance from the nearest stop to the entrance, and whether bicycles or large equipment are allowed.
+If the activity is at a greenway or park entrance, first check the distance from the nearest stop to the entrance. Also confirm whether bicycles or large equipment are allowed.
 
 ## Self-driving and chartered vehicles
 
-Self-driving is suitable for families or small teams who know the route, have few people, and have manageable equipment. You need to confirm the parking location, whether the campsite allows vehicles to enter, and whether you will return the same way after the activity ends.
+Self-driving suits families or small teams who know the route, have few people, and have manageable gear. Confirm the parking location, whether the campsite allows vehicles to enter, and whether you'll return the same way after the activity ends.
 
-Chartering a vehicle with a driver is suitable for:
+Chartering a vehicle with a driver suits:
 
 - Multi-person meetups that require picking people up from different locations;
 - Carrying camping, cycling, or team-building supplies;
@@ -70,7 +70,7 @@ Not necessarily. For light-packed, small-group activities close to public transi
 
 ### Can bicycles be taken on public transit?
 
-Rules vary by line and time period; you cannot assume all buses or subways allow it. For cycling activities, prioritize confirming the bicycle transport plan.
+Rules vary by line and time period, so you can't assume all buses or subways allow it. For cycling activities, confirm the bicycle transport plan first.
 
 ### Can you drive into campsites?
 
@@ -80,10 +80,9 @@ It depends on the campsite's management rules and road conditions. Confirm direc
 
 Confirm in advance the last bus, ride-hailing availability, and driver waiting time. Ride-hailing at remote campsites at night may be unreliable.
 
-
 ## Example walkthrough
 
-Example: For the same "two days around Beijing," 2 people with light packing can prioritize public transit plus local connections; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
+Example: Take the same "two days around Beijing." Two people with light packing can prioritize public transit plus local connections. Five people with camping or photography gear need to confirm vehicle loading, activity entrances, and return waiting first. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.
 
 *The example is only for illustrating the decision structure and does not represent an actual route or quote.*
 

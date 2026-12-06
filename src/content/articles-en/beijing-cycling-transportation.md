@@ -11,7 +11,7 @@
 
 ## I. Why Does Transportation for Cycling Around Beijing Need Separate Planning?
 
-Cycling differs noticeably from ordinary outdoor travel: participants not only need transportation to reach the activity location, but also need to transport their bicycles there as well.
+Cycling differs noticeably from ordinary outdoor travel. Participants not only need transportation to reach the activity location, but also need to transport their bicycles there as well.
 
 For ordinary short-distance rides, cyclists may set off directly from home.
 
@@ -28,9 +28,9 @@ Common issues include:
 - Whether vehicles can reach the end point needs to be verified in advance.
 - If a vehicle breaks down or a cyclist withdraws early, a backup pickup plan is also needed.
 
-Therefore, transportation arrangements for cycling activities cannot simply be understood as round-trip transfers from Beijing to a cycling destination.
+So transportation for a cycling trip is not simply a round-trip transfer from Beijing to a cycling destination.
 
-A more reasonable approach is to combine personnel transport, bicycle loading, cycling routes, end-point pickup, and return-trip organization.
+A more reasonable approach combines personnel transport, bicycle loading, cycling routes, end-point pickup, and return-trip organization.
 
 ## II. Determine the Type of Cycling First, Then Decide on Transportation
 
@@ -99,7 +99,7 @@ Transportation arrangements may involve:
 - Pickup after each day's ride.
 - Transfer of people and bicycles in emergencies.
 
-If vehicles need to be involved continuously throughout the trip, the daily service arrangements, driver accommodation, vehicle parking, and cost structure should be determined in advance.
+If vehicles need to be involved continuously throughout the trip, settle the daily service arrangements, driver accommodation, vehicle parking, and cost structure in advance.
 
 ### 5. Combined Cycling, Hiking, and Camping Activities
 
@@ -139,7 +139,7 @@ This method is more suitable for cyclists with moderate distances, sufficient st
 
 ### 2. Transporting Bicycles via Public Transportation
 
-Whether public transportation allows bicycles must be confirmed based on the specific operator, route, vehicle type, and travel date.
+Whether public transportation allows bicycles depends on the specific operator, route, vehicle type, and travel date.
 
 Do not assume that all subways, buses, or railways allow full bicycles.
 
@@ -154,7 +154,7 @@ Before traveling, verify:
 
 If multiple transfers are needed, carrying bicycles may significantly increase travel difficulty.
 
-Especially for group rides, it is not advisable to assume that public transportation can solve all bicycle transport problems before verifying the regulations.
+Especially for group rides, do not assume that public transportation can solve all bicycle transport problems before verifying the regulations.
 
 ### 3. Transporting Bicycles by Driving Yourself
 
@@ -246,7 +246,7 @@ Pay particular attention to:
 - The dimensions of each component after disassembly.
 - Whether special protective packaging is required.
 
-If vehicle space is limited, disassembling and packing the bicycles in advance may help with loading, but this should be done by someone familiar with bicycle construction.
+If vehicle space is limited, disassembling and packing the bicycles in advance may help with loading. Have this done by someone familiar with bicycle construction.
 
 ### 3. Accommodating both passengers and bicycles
 
@@ -271,7 +271,7 @@ During transport, take care to:
 - Do not let loaded items affect passenger safety.
 - Ensure all items are securely fastened.
 
-If the bicycles are of high value, it is advisable to confirm in advance the transport method, the boundaries of liability and the arrangements for handling damage.
+If the bicycles are of high value, confirm in advance the transport method, the boundaries of liability and the arrangements for handling damage.
 
 ## V. How should arrangements be made when the cycling start and end points differ?
 
@@ -292,7 +292,7 @@ Transport arrangements are relatively simple:
 5. Load the bicycles.
 6. Return to Beijing.
 
-If the group wants the vehicle to wait on site, the waiting time and fees need to be confirmed in advance.
+If the group wants the vehicle to wait on site, confirm the waiting time and fees in advance.
 
 If the vehicle is not needed to wait, it can also be agreed that it leaves after drop-off and picks up at the agreed time.
 
@@ -310,7 +310,7 @@ But note:
 - Whether the group may exit early.
 - Whether the vehicle parking location allows long-term stays.
 
-If the loop has multiple exits, it is advisable to determine a main meeting point and a backup meeting point in advance.
+If the loop has multiple exits, determine a main meeting point and a backup meeting point in advance.
 
 ### 3. Linear rides: start at point A, end at point B
 
@@ -340,7 +340,7 @@ During a group ride, differences in speed among members may occur.
 
 Some members may finish the ride early, while others continue to complete the original plan.
 
-Therefore, it is advisable to determine in advance:
+Therefore, determine in advance:
 
 - The main end point.
 - The backup end point.

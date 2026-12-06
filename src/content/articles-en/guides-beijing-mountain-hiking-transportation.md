@@ -9,21 +9,21 @@
 }
 ---
 
-One of the biggest differences between mountaineering and ordinary city travel is that transportation arrangements often directly determine whether the entire activity can be completed smoothly.
+One of the biggest differences between mountaineering and ordinary city travel is that transportation often decides whether the whole trip goes smoothly.
 
-When planning trips, many hikers first focus on the mountain, route difficulty, elevation change, and scenery, but tend to underestimate the transportation problem between the departure point and the trailhead.
+When planning, many hikers focus first on the mountain, route difficulty, elevation gain, and scenery. They tend to underestimate the transportation problem between the departure point and the trailhead.
 
-Some hiking routes are not far from the city, but the trailhead may be located at the end of a mountain road; some routes go up from one location but descend from another; and some hiking activities require a pre-dawn departure, while the finish time is affected by weather, team speed, and route conditions.
+Some hiking routes are not far from the city, but the trailhead may sit at the end of a mountain road. Some routes go up from one location but descend from another. Some hikes require a pre-dawn departure, and the finish time depends on weather, team speed, and route conditions.
 
-If transportation arrangements are unreasonable, problems may arise such as vehicles being unable to reach the trailhead, inappropriate parking locations, no pickup vehicle after descending, or the team having to wait a long time for public transportation after finishing the activity.
+If transportation is poorly arranged, problems pile up. Vehicles may be unable to reach the trailhead. Parking may be in the wrong place. No one may be there to pick up the team after the descent. Or the team may have to wait a long time for public transportation after finishing.
 
-This article focuses on hiking travel in Beijing and surrounding areas, introducing hiking transportation planning, trailhead transfers, vehicle selection, and return arrangements to help individuals, families, and small teams organize a hiking activity more reasonably.
+This article focuses on hiking travel in Beijing and surrounding areas. It covers hiking transportation planning, trailhead transfers, vehicle selection, and return arrangements. The goal is to help individuals, families, and small teams organize a hiking activity more reasonably.
 
 ## I. Why does hiking around Beijing require advance transportation planning?
 
-Transportation for hiking activities is clearly different from ordinary scenic-area sightseeing.
+Transportation for hiking is clearly different from ordinary scenic-area sightseeing.
 
-Ordinary travel usually involves parking the vehicle at a scenic-area parking lot and then touring along open routes. Hiking activities, however, may involve non-scenic entrances, mountain villages and towns, different ascent and descent routes, and roads affected by season and weather.
+Ordinary travel usually means parking at a scenic-area lot and touring along open routes. Hiking, however, may involve non-scenic entrances, mountain villages and towns, different ascent and descent routes, and roads affected by season and weather.
 
 In practical planning, the following issues are especially worth confirming in advance.
 
@@ -31,11 +31,11 @@ In practical planning, the following issues are especially worth confirming in a
 
 The same mountain may have multiple hiking entrances.
 
-Different entrances may correspond to completely different route lengths, climbing difficulty, parking conditions, and road access conditions.
+Different entrances may mean completely different route lengths, climbing difficulty, parking conditions, and road access.
 
-If the navigation destination only contains the mountain name without confirming the specific trailhead, the vehicle may deliver the team to the scenic-area visitor center, an entrance on the other side, or even near an impassable road.
+If the navigation destination only contains the mountain name, and you have not confirmed the specific trailhead, the vehicle may drop the team at the scenic-area visitor center, an entrance on the other side, or even near an impassable road.
 
-Therefore, before departure, you should clarify:
+So before departure, clarify:
 
 - The name and location of the actual hiking entrance.
 - Whether advance reservation or entry procedures are required.
@@ -46,9 +46,9 @@ Therefore, before departure, you should clarify:
 
 For teams unfamiliar with local routes, it is best to provide a specific map location rather than just telling the driver the name of the mountain.
 
-### 2. The finish time of a hike is not easy to predict accurately
+### 2. The finish time of a hike is hard to predict accurately
 
-Unlike ordinary scenic-area tours, hiking activities do not allow easy estimation of the finish time.
+Unlike ordinary scenic-area tours, hiking does not allow easy estimation of the finish time.
 
 The team's actual descent time will be affected by multiple factors:
 
@@ -59,9 +59,9 @@ The team's actual descent time will be affected by multiple factors:
 - Rest and photography time.
 - Whether the route is adjusted temporarily.
 
-If the return vehicle is arranged at a very tight time in advance, the team may not have descended yet while the vehicle has already been waiting for a long time.
+If the return vehicle is booked for a very tight time in advance, the team may not have descended yet while the vehicle has already been waiting for a long time.
 
-A more reasonable approach is to agree in advance on the estimated descent time, contact methods, and delay handling, and to leave buffer time for the itinerary.
+A more reasonable approach is to agree in advance on the estimated descent time, contact methods, and delay handling, and to leave buffer time in the itinerary.
 
 ### 3. The ascent and descent locations may be different
 
@@ -142,7 +142,7 @@ Suitable for through routes, ridge routes, and activities with different ascent 
 
 **Option C: Full-day itinerary charter**
 
-The vehicle provides transportation services within the agreed time and scope, completing pre- and post-hike transfers according to the itinerary, as well as necessary intermediate transportation.
+The vehicle provides transportation services within the agreed time and scope. It completes pre- and post-hike transfers according to the itinerary, as well as necessary intermediate transportation.
 
 The specific service scope, waiting time, driving route, and cost need to be confirmed according to the actual itinerary.
 

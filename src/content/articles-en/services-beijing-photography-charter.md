@@ -13,13 +13,13 @@ For landscape photography, transportation is not simply about getting from one p
 
 A photography outing may require arriving at the shooting location before dawn, moving between different vantage points, waiting for the right light, and then adjusting the shooting plan according to weather changes.
 
-Sometimes a shooting location requires waiting for several hours; sometimes the originally planned spot needs to be temporarily replaced with another location due to changes in cloud cover, wind direction, or visibility.
+Sometimes a shooting location requires waiting for several hours. Sometimes the originally planned spot needs to be temporarily replaced with another location due to changes in cloud cover, wind direction, or visibility.
 
-If carrying tripods, telephoto lenses, drones, camera bags, and other equipment, transportation also needs to consider the loading, protection, and ease of access for the gear.
+If you are carrying tripods, telephoto lenses, drones, camera bags, and other equipment, transportation also needs to account for loading, protection, and easy access to the gear.
 
 Ordinary scenic area sightseeing is usually arranged according to fixed times and locations, whereas photography activities require more flexible route planning.
 
-We provide chauffeured charter transportation services in Beijing and the surrounding areas, and can assess suitable transportation solutions based on the photography theme, shooting locations, team size, amount of equipment, and shooting times.
+We provide chauffeured charter transportation services in Beijing and the surrounding areas. We can assess suitable transportation solutions based on the photography theme, shooting locations, team size, amount of equipment, and shooting times.
 
 **Transportation services available for inquiry include:**
 
@@ -32,7 +32,7 @@ We provide chauffeured charter transportation services in Beijing and the surrou
 - Multi-day photography trips to Bashang and other regions.
 - Return transportation after photography activities end.
 
-The specific vehicles, service scope, road access conditions, costs, and itinerary arrangements need to be confirmed based on the actual shooting plan.
+The specific vehicles, service scope, road access conditions, costs, and itinerary arrangements are confirmed based on the actual shooting plan.
 
 **[Inquire about Beijing photography charter services](/en/contact/)**
 
@@ -40,11 +40,11 @@ The specific vehicles, service scope, road access conditions, costs, and itinera
 
 There are clear differences in scheduling between photography activities and ordinary tourism.
 
-Ordinary tourism can usually depart during the day and tour along a set route. But landscape photography is often affected by sunrise, sunset, season, weather, and light direction.
+Ordinary tourism can usually depart during the day and tour along a set route. Landscape photography, by contrast, is often shaped by sunrise, sunset, season, weather, and light direction.
 
 ### 1. Sunrise photography requires arriving at the shooting location in advance
 
-If you plan to shoot the sunrise, the arrival time usually cannot be arranged according to the sunrise moment.
+If you plan to shoot the sunrise, the arrival time usually cannot be arranged according to the sunrise moment itself.
 
 Photographers also need to consider:
 
@@ -62,11 +62,11 @@ If public transportation cannot meet the departure time, arranging a chauffeured
 
 A photography outing may include multiple locations.
 
-For example, shoot a mountain sunrise in the morning, head to grasslands or lakes during the day, and then find a suitable vantage point for sunset in the evening.
+For example, you might shoot a mountain sunrise in the morning, head to grasslands or lakes during the day, and then find a suitable vantage point for sunset in the evening.
 
 There may be long road distances between different shooting points, and it may be necessary to pass through mountainous or rural roads.
 
-Without advance route planning, it is easy to encounter problems such as time being taken up by transportation and missing shooting windows.
+Without advance route planning, it is easy to lose time to transportation and miss shooting windows.
 
 ### 3. Photography equipment requires sufficient loading space
 
@@ -89,7 +89,7 @@ If traveling with multiple people, passenger seating and equipment space need to
 
 Photography activities are highly sensitive to weather.
 
-The originally planned sunrise shooting point may be affected by cloud cover, and the originally planned sunset location may also be unsuitable for shooting due to visibility, wind, or precipitation.
+The originally planned sunrise shooting point may be affected by cloud cover. The originally planned sunset location may also be unsuitable for shooting due to visibility, wind, or precipitation.
 
 If the itinerary itself has some flexibility, alternative shooting points and transfer routes can be planned in advance.
 
@@ -97,7 +97,7 @@ Whether the vehicle can temporarily adjust the route, add locations, or extend w
 
 ## II. What arrangements are available for photography charter services around Beijing?
 
-Photography transportation can be arranged according to the structure of the photography activity, rather than simply planning it as a one-day scenic area tour.
+Photography transportation can be arranged according to the structure of the photography activity, rather than simply planned as a one-day scenic area tour.
 
 ### 1. Sunrise photography charter
 
@@ -122,7 +122,7 @@ Sunset photography usually requires considering the return time after shooting e
 
 If the shooting location is in a mountainous area or an area far from the city, nighttime road conditions and driving safety also need to be considered in advance.
 
-It is recommended to confirm in advance:
+Confirm the following in advance:
 
 - The sunset shooting location.
 - The meeting location after shooting ends.
@@ -168,7 +168,7 @@ Photography destinations around Beijing are widely distributed, and different se
 
 ### 1. Grassland Sky Road and surrounding areas
 
-Grassland Sky Road and the surrounding areas feature mountains, grasslands, and road landscapes, and landscape photography can be combined with seasonal changes.
+Grassland Sky Road and the surrounding areas feature mountains, grasslands, and road landscapes. Landscape photography here can be combined with seasonal changes.
 
 Photography transportation arrangements need to pay attention to:
 
@@ -206,7 +206,7 @@ Bashang photography usually has obvious seasonality.
 
 Vegetation, landforms, light, and weather conditions in different seasons will all affect the shooting plan.
 
-If departing from Beijing for multi-day photography in Bashang, special attention should be paid to:
+If departing from Beijing for multi-day photography in Bashang, pay special attention to:
 
 - The specific location of the shooting area.
 - Daily sunrise and sunset times.
@@ -223,7 +223,7 @@ Photography activities in Chongli and the surrounding mountain areas can be comb
 
 If early morning departures, transfers between multiple locations, or multi-day shoots are required, transportation should be planned in advance.
 
-Mountain roads, weather, and seasonal access conditions may affect the actual itinerary. It cannot be assumed that all shooting locations can be reached via the same road year-round.
+Mountain roads, weather, and seasonal access conditions may affect the actual itinerary. You cannot assume that all shooting locations can be reached via the same road year-round.
 
 ### 5. Datong and Surrounding Natural and Cultural Landscapes
 
@@ -250,7 +250,7 @@ Try to avoid:
 - Stacking without secure measures inside the vehicle.
 - Placing equipment in positions that affect passenger safety.
 
-If carrying a large amount of equipment, it is recommended to state the quantity and approximate volume of the equipment in advance.
+If carrying a large amount of equipment, state the quantity and approximate volume of the equipment in advance.
 
 ### 2. Tripods and Telephoto Lenses Require Length Considerations
 
@@ -282,7 +282,7 @@ If an individual photography plan requires an early morning departure or travel 
 
 When several photography enthusiasts travel together, the meeting point, equipment loading, and shooting route can be planned collectively.
 
-If everyone carries tripods, camera bags, and personal luggage, it is recommended to count the equipment in advance.
+If everyone carries tripods, camera bags, and personal luggage, count the equipment in advance.
 
 ### 3. Photography Clubs and Small Photography Teams
 
@@ -322,7 +322,7 @@ Temporarily adding locations or changing routes also requires considering additi
 
 Photographers may extend activity time because of waiting for light, shooting starry skies, or special weather.
 
-Therefore, it is recommended to agree in advance on the expected end time and how vehicle waiting and overtime services will be handled.
+Therefore, agree in advance on the expected end time and how vehicle waiting and overtime services will be handled.
 
 ### 4. Night Return Trips Require Consideration of Driving Safety
 
@@ -345,7 +345,7 @@ The team carries:
 - 1 drone.
 - Personal luggage.
 
-On the first day, they plan to photograph scenery along the route and evening landscapes; on the second day, they plan to shoot the sunrise in the early morning and then return to Beijing after finishing.
+On the first day, they plan to photograph scenery along the route and evening landscapes. On the second day, they plan to shoot the sunrise in the early morning and then return to Beijing after finishing.
 
 The plan can be arranged as follows:
 
@@ -399,19 +399,19 @@ If not all shooting locations have been determined yet, you can first provide th
 
 This can be evaluated based on the specific shooting location, departure time, travel distance, and vehicle arrangements.
 
-It is recommended to provide the shooting date and expected arrival time in advance so that the departure time can be planned.
+Provide the shooting date and expected arrival time in advance so that the departure time can be planned.
 
 ### Can transfers for sunrise and sunset photography be arranged?
 
 Transport services can be assessed based on the shooting locations and activity times.
 
-If a vehicle needs to wait until the shoot is finished, the estimated waiting time and return location should be stated in advance.
+If a vehicle needs to wait until the shoot is finished, state the estimated waiting time and return location in advance.
 
 ### Can multiple photography locations be arranged in one day?
 
 Routes can be planned based on the actual road distances between locations, parking conditions, and shooting times.
 
-It is not advisable to estimate the itinerary based only on straight-line distances on a map; actual roads and transfer times should be taken into account.
+Do not estimate the itinerary based only on straight-line distances on a map; actual roads and transfer times should be taken into account.
 
 ### Can tripods and drones be carried in a photography charter?
 
@@ -429,7 +429,7 @@ The location of each shooting point, the areas the vehicle can reach, and the da
 
 This needs to be assessed based on actual roads, vehicle arrangements, service hours, and newly added routes.
 
-It is advisable to prepare several backup shooting positions in advance to avoid having no feasible transport plan when adjustments are made at short notice.
+Prepare several backup shooting positions in advance to avoid having no feasible transport plan when adjustments are made at short notice.
 
 ### Can vehicles drive directly to shooting positions?
 
@@ -443,7 +443,7 @@ Non-public roads, closed areas, or protected areas must not be treated as defaul
 
 Fees need to be confirmed based on the departure location, number of shooting locations, dates, vehicle configuration, waiting time, and trip duration.
 
-If early-morning departure, long waiting periods, or multi-location transfers are required, this should be clearly stated when requesting a quote.
+If early-morning departure, long waiting periods, or multi-location transfers are required, state this clearly when requesting a quote.
 
 ## 10. Pre-Departure Transport Checklist for Photography
 
@@ -502,7 +502,7 @@ If you are preparing to depart from Beijing for photography in Zhangjiakou, the 
 
 ## Example Walkthrough
 
-Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments need to be calculated separately; if chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, origin and destination, and waiting duration before quoting can different options be compared.
+Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, origin and destination, and waiting duration before quoting can different options be compared.
 
 *The example is only used to illustrate the decision structure and does not represent an actual quote or vehicle availability.*
 
@@ -515,7 +515,7 @@ Example: 6 people departing from Beijing with 4 sets of ski equipment and two da
 1. Equipment determines the loading method, securing method, and whether waiting is needed; the number of people only determines seating.
 2. Activity end times are usually uncertain, so return transport and driver waiting should be designed in advance rather than finding a vehicle at the endpoint.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, and 1 supply box; I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, and 1 supply box. I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
 
 **Disclosure:** This is an editorial judgment based on loading logic; specific vehicle models and legality are subject to the vehicle and on-site conditions. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 

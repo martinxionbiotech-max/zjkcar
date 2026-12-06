@@ -11,11 +11,11 @@
 
 Planning a hike, climb, ski trip, or camping getaway from Beijing to the surrounding mountains, only to find that the real hassle isn't the destination—it's the transportation?
 
-Some hiking routes don't start and end at the same place; some mountain scenic areas are far from public transit stops; ski trips require carrying skis and gear; camping, photography, and outdoor activities may involve multiple people, luggage, and long waits.
+Some hiking routes don't start and end at the same place. Some mountain scenic areas sit far from public transit stops. Ski trips mean hauling skis and gear. Camping, photography, and other outdoor activities may involve multiple people, lots of luggage, and long waits.
 
 Ordinary city car rentals or simple point-to-point transport don't always meet these needs.
 
-We provide driver-included charter transport services built around outdoor travel scenarios, covering Beijing, Zhangjiakou, Chongli, Caoyuan Tianlu (Grassland Sky Road), Datong, and surrounding destinations, with vehicles arranged according to actual group size, route, activity timing, and pickup/drop-off locations.
+We provide driver-included charter transport services built around outdoor travel scenarios. Our coverage includes Beijing, Zhangjiakou, Chongli, Caoyuan Tianlu (Grassland Sky Road), Datong, and surrounding destinations. We arrange vehicles according to your actual group size, route, activity timing, and pickup/drop-off locations.
 
 Whether it's a weekend hike from Beijing, a ski transfer, or a multi-day outdoor trip, you can inquire about a transport plan based on your specific itinerary.
 
@@ -39,7 +39,7 @@ Depending on the route, we can arrange:
 
 For point-to-point routes, the start and end are usually not the same place. Arranging end-point pickup in advance avoids having to find transport after the hike.
 
-If the route involves remote mountain areas, road access conditions, legal parking, and safe pickup locations should be confirmed in advance. Vehicles provide service only on roads that can be safely and normally traveled and at agreed locations, and do not enter trails or non-open areas that are not passable.
+If the route involves remote mountain areas, confirm road access conditions, legal parking, and safe pickup locations in advance. Vehicles provide service only on roads that can be safely and normally traveled and at agreed locations. They do not enter trails or non-open areas that are not passable.
 
 ### 2. Mountaineering and outdoor activity charters
 
@@ -53,7 +53,7 @@ Common needs include:
 - Group pickup after the activity;
 - Transport arrangements for multi-day climbing or outdoor itineraries.
 
-If the activity lasts a long time, the driver's waiting arrangement, vehicle usage time, and pickup time need to be clarified in advance.
+If the activity lasts a long time, clarify the driver's waiting arrangement, vehicle usage time, and pickup time in advance.
 
 For activities with uncertain end times, we recommend allowing reasonable time flexibility and noting possible delays when requesting a quote.
 
@@ -85,7 +85,7 @@ We can arrange according to actual needs:
 - Group return after the activity;
 - Segmented transport for multi-day outdoor activities.
 
-Camping gear, photography equipment, and luggage should be listed in advance so vehicle space can be confirmed.
+List camping gear, photography equipment, and luggage in advance so vehicle space can be confirmed.
 
 If the campsite is on a non-open road or in an area vehicles cannot normally reach, a legal and safe pickup/drop-off location must be agreed in advance.
 
@@ -133,7 +133,7 @@ Available for inquiry:
 - Transfers for outdoor activities around Zhangjiakou;
 - Vehicles for multi-day ski and outdoor trips.
 
-If multiple ski resorts or hotels are involved, all stops should be listed in advance.
+If multiple ski resorts or hotels are involved, list all stops in advance.
 
 ### Caoyuan Tianlu and surrounding areas
 
@@ -147,7 +147,7 @@ We can arrange according to your plan:
 - Trailhead and end-point transfers for hiking;
 - Multi-day trips in the grassland area.
 
-Opening conditions, road conditions, and seasonal management may differ along different sections of Caoyuan Tianlu. The actual route needs to be verified before travel, and it should not be assumed that all sections are open year-round.
+Opening conditions, road conditions, and seasonal management may differ along different sections of Caoyuan Tianlu. Verify the actual route before travel, and don't assume that all sections are open year-round.
 
 ### Datong and surrounding areas
 
@@ -203,7 +203,7 @@ When skiing in a group, in addition to passenger space, the loading space for sk
 
 If the vehicle can only accommodate passenger seats but cannot hold equipment, practical travel problems will still arise.
 
-Therefore, when requesting a quote for ski charter service, passenger count and equipment quantity should be provided at the same time.
+Therefore, when requesting a quote for ski charter service, provide passenger count and equipment quantity at the same time.
 
 ### Scenario 3: Family outdoor travel
 
@@ -211,7 +211,7 @@ Family trips may include elderly people, children, and members of different age 
 
 Compared with frequent transfers, a fixed vehicle can reduce the number of times getting on and off and searching for transportation.
 
-If child seats, special seating needs, or more luggage are required, this should be raised before confirming the order.
+If child seats, special seating needs, or more luggage are required, raise this before confirming the order.
 
 ### Scenario 4: Visiting multiple destinations in one day
 

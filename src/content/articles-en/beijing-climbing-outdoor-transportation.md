@@ -11,9 +11,9 @@
 
 ## 1. Why do climbing and outdoor adventures need separate transportation planning?
 
-Climbing, mountaineering and outdoor adventures differ noticeably from ordinary nearby trips: participants often carry more equipment, and activity locations are not necessarily near the entrances of regular tourist attractions.
+Climbing, mountaineering, and outdoor adventures differ noticeably from ordinary nearby trips. Participants often carry more equipment, and activity locations are not necessarily near the entrances of regular tourist attractions.
 
-For an ordinary family outing, the main considerations are people, luggage and the destination.
+For an ordinary family outing, the main considerations are people, luggage, and the destination.
 
 Climbing or mountaineering teams, however, may need to transport:
 
@@ -24,12 +24,12 @@ Climbing or mountaineering teams, however, may need to transport:
 - Quickdraws and other gear.
 - Trekking poles.
 - Backpacks and personal protective equipment.
-- Food, drinking water and spare clothing.
+- Food, drinking water, and spare clothing.
 - Team communal equipment.
 
 For multi-person activities, the equipment may take up more space than ordinary travel luggage.
 
-Another issue is that activity locations may be in mountainous areas, on the outskirts of scenic areas, at outdoor sports venues or in other managed areas.
+Another issue is that activity locations may be in mountainous areas, on the outskirts of scenic areas, at outdoor sports venues, or in other managed areas.
 
 Even if a road can be found on a map, that does not mean vehicles can legally enter, let alone park near the activity entrance.
 
@@ -41,7 +41,7 @@ Therefore, transportation planning should address three issues at once:
 
 ## 2. First distinguish three types of outdoor activity scenarios
 
-Transportation requirements vary greatly between activities, and all climbing and mountaineering activities cannot be treated as the same kind of service.
+Transportation requirements vary greatly between activities. You cannot treat all climbing and mountaineering activities as the same kind of service.
 
 ### 1. Formally operated indoor or outdoor climbing venues
 
@@ -58,7 +58,7 @@ Common transportation needs:
 
 Transportation arrangements for such activities are relatively easy, because the destination can usually be clearly located.
 
-But it is still necessary to confirm:
+But you still need to confirm:
 
 - The venue's specific address.
 - The vehicle pick-up and drop-off location.
@@ -69,7 +69,7 @@ But it is still necessary to confirm:
 
 ### 2. Confirmed outdoor climbing activity areas
 
-Outdoor climbing may take place on legally open natural rock walls, approved outdoor sports areas or activity sites with a managing party.
+Outdoor climbing may take place on legally open natural rock walls, approved outdoor sports areas, or activity sites with a managing party.
 
 In addition to transportation issues, such activities also require confirming the opening conditions of the activity area.
 
@@ -84,7 +84,7 @@ Before departure, you should find out:
 
 Natural rock walls do not mean free climbing is allowed.
 
-You cannot assume that an area is currently open for entry just because there are climbing photos, guides or route records online.
+You cannot assume that an area is currently open for entry just because there are climbing photos, guides, or route records online.
 
 ### 3. Mountaineering and other outdoor adventure activities
 
@@ -97,17 +97,17 @@ This category covers a broader range, possibly including:
 - Team adventure activities.
 - Multi-day outdoor activities.
 
-Transportation arrangements usually focus on mountain entrances, activity start points, backup exit points, endpoint pickup and equipment transport.
+Transportation arrangements usually focus on mountain entrances, activity start points, backup exit points, endpoint pickup, and equipment transport.
 
-If the activity involves protected areas, closed areas or other managed areas, it must first be confirmed whether entry is permitted.
+If the activity involves protected areas, closed areas, or other managed areas, you must first confirm whether entry is permitted.
 
-Transportation services cannot replace activity permits, professional guides, safety management and rescue arrangements.
+Transportation services cannot replace activity permits, professional guides, safety management, and rescue arrangements.
 
 ## 3. How to choose transportation for climbing and mountaineering activities around Beijing?
 
 ### 1. Public transportation
 
-If the activity venue is close to subway, bus or railway stations, public transportation may be a more economical choice.
+If the activity venue is close to subway, bus, or railway stations, public transportation may be a more economical choice.
 
 Suitable for:
 
@@ -120,13 +120,13 @@ The main problem is the last leg of the connection.
 
 If the activity location is in a mountainous area, the public transportation stop may still be some distance from the actual activity entrance.
 
-In addition, equipment such as climbing ropes, helmets, harnesses and backpacks increases the burden of carrying.
+In addition, equipment such as climbing ropes, helmets, harnesses, and backpacks increases the burden of carrying.
 
 Before traveling, you should verify whether the specific routes allow the relevant equipment to be carried, as well as that day's operating arrangements.
 
 ### 2. Self-driving
 
-Self-driving is suitable for activities with fewer people, a controllable amount of equipment and the same start and end points.
+Self-driving is suitable for activities with fewer people, a controllable amount of equipment, and the same start and end points.
 
 Advantages include:
 
@@ -139,7 +139,7 @@ But self-driving also has several problems:
 
 First, whether the driver is participating in the activity.
 
-If the driver also takes part in climbing or mountaineering, fatigue driving needs to be considered after the activity ends.
+If the driver also takes part in climbing or mountaineering, you need to consider fatigue driving after the activity ends.
 
 Second, whether the vehicle can park near the activity area.
 
@@ -147,11 +147,11 @@ Mountain roads and parking locations need to be verified in advance; you cannot 
 
 Third, linear traverse activities may have different start and end points.
 
-If the vehicle is left at the start point, endpoint pickup needs to be arranged separately.
+If the vehicle is left at the start point, you need to arrange endpoint pickup separately.
 
 ### 3. Chartered car with driver
 
-For multi-person climbing, mountaineering or outdoor adventure activities, a chartered car with driver can reduce the organizer's transportation coordination work.
+For multi-person climbing, mountaineering, or outdoor adventure activities, a chartered car with driver can reduce the organizer's transportation coordination work.
 
 Common arrangements include:
 
@@ -168,7 +168,7 @@ Especially when participants carry a large amount of equipment, counting the num
 
 But the number of vehicle seats and the actual loading space are not the same thing.
 
-You cannot judge whether a vehicle is sufficient based only on the number of passengers; you also need to consider the space taken up by ropes, backpacks and other equipment.
+You cannot judge whether a vehicle is sufficient based only on the number of passengers; you also need to consider the space taken up by ropes, backpacks, and other equipment.
 
 ## 4. Climbing equipment transport: it's not just about how many people can sit
 
@@ -180,7 +180,7 @@ Different activity types require different equipment, and the activity leader sh
 
 | Equipment | Transport notes |
 |---|---|
-| Climbing ropes | Note length, storage and protection from compression |
+| Climbing ropes | Note length, storage, and protection from compression |
 | Harnesses | Separate storage recommended |
 | Climbing helmets | Avoid compression by heavy objects |
 | Climbing shoes | Keep separate from other equipment |
@@ -235,7 +235,7 @@ Some locations require first reaching the scenic area entrance and then walking 
 
 Some activity locations are near villages and towns, and the actual meeting point does not exactly match the location shown by navigation.
 
-Therefore, it is recommended to confirm the following information before departure.
+Therefore, confirm the following information before departure.
 
 ### 1. Provide an accurate activity entrance
 
@@ -313,7 +313,7 @@ Departure times, activity locations, waiting arrangements, and accommodation loc
 
 If team members have different skill levels, there may be differences in activity finishing times.
 
-It is recommended that the activity leader clarify in advance:
+The activity leader should clarify in advance:
 
 - The main gathering location.
 - The estimated earliest finishing time.
@@ -433,7 +433,7 @@ Suggestions:
 - Determine the return location in advance.
 - Return together after the activity ends.
 
-If it is a linear route, a separate pick-up at the ending point should be arranged.
+If it is a linear route, arrange a separate pick-up at the ending point.
 
 ### Scenario 4: Outdoor technical training and multi-day activities
 
@@ -493,7 +493,7 @@ Because the amount of equipment, activity locations, and vehicle waiting time ma
 - Whether multi-day continuous vehicle use is needed.
 - Whether there are special road and parking restrictions.
 
-If there is a lot of equipment, it is recommended to provide photos or dimension information first so that we can determine whether the vehicle space is sufficient.
+If there is a lot of equipment, provide photos or dimension information first so we can determine whether the vehicle space is sufficient.
 
 ## X. Pre-Departure Checklist
 
@@ -542,13 +542,13 @@ If there is a lot of equipment, it is recommended to provide photos or dimension
 
 This can be assessed based on the climbing venue, number of participants, and equipment situation.
 
-Indoor climbing gyms can usually provide an exact address directly; for outdoor climbing, it is first necessary to confirm whether the venue is open, whether activities are permitted, and where vehicles can reach.
+Indoor climbing gyms can usually provide an exact address directly. For outdoor climbing, you first need to confirm whether the venue is open, whether activities are permitted, and where vehicles can reach.
 
 ### 2. Can climbing ropes and safety equipment be transported together?
 
 This can be assessed based on the amount, volume, and vehicle space for the equipment.
 
-It is recommended to provide information in advance on the number of ropes, number of backpacks, and other group equipment.
+Provide information in advance on the number of ropes, number of backpacks, and other group equipment.
 
 ### 3. How many people does a climbing team need to have to charter a vehicle?
 
@@ -560,7 +560,7 @@ Whether it is suitable to arrange a vehicle can be assessed based on the actual 
 
 It cannot be assumed to be possible.
 
-It is necessary to confirm whether vehicles are allowed to enter the location, whether there are legal roads and parking locations, and whether the activity area is open.
+You need to confirm whether vehicles are allowed to enter the location, whether there are legal roads and parking locations, and whether the activity area is open.
 
 ### 5. For mountaineering activities, can drop-off at the starting point and pickup at the ending point be arranged?
 
@@ -572,13 +572,13 @@ Accurate starting point, ending point, estimated activity time, and backup picku
 
 This can be assessed based on each day's activity location, accommodation location, and vehicle usage time.
 
-It is necessary to clarify in advance whether the driver waits, accommodation, and other fees.
+Clarify in advance whether the driver waits, accommodation, and other fees.
 
 ### 7. For company team-building climbing, can unified pick-up and drop-off be arranged?
 
 Yes.
 
-It is recommended to provide in advance the number of participants, meeting point, venue address, activity time, and whether equipment transport is needed.
+Provide in advance the number of participants, meeting point, venue address, activity time, and whether equipment transport is needed.
 
 ### 8. Does outdoor adventure charter service include guides and safety support?
 
@@ -590,13 +590,13 @@ Event organization, technical guidance, risk assessment, and safety support shou
 
 This can be assessed based on the specific destination, activity area, number of people, and equipment.
 
-It is necessary to confirm local road conditions, venue opening status, and the actual vehicle service scope.
+You need to confirm local road conditions, venue opening status, and the actual vehicle service scope.
 
 ### 10. If the event is temporarily canceled, how are vehicle fees calculated?
 
 This should be based on the cancellation, rescheduling, and vehicle dispatch arrangements confirmed in advance by both parties.
 
-It is recommended to clarify the cancellation time, incurred costs, and rescheduling conditions before confirming the order.
+Clarify the cancellation time, incurred costs, and rescheduling conditions before confirming the order.
 
 ## XII. Climbing and Outdoor Adventure Transportation Services Around Beijing
 
@@ -741,7 +741,7 @@ Do not use unauthorized event or club images to pass them off as service cases o
 
 ## Example Walkthrough
 
-Example: 2 people hiking light and 6 people carrying photography equipment are two different transport plans. The former can compare public transport and short-distance shuttles; the latter requires first confirming gear volume, start-point parking, end-point pickup, and driver waiting time. Do not choose a vehicle based on passenger count alone.
+Example: 2 people hiking light and 6 people carrying photography equipment are two different transport plans. The former can compare public transport and short-distance shuttles. The latter requires first confirming gear volume, start-point parking, end-point pickup, and driver waiting time. Do not choose a vehicle based on passenger count alone.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*
 

@@ -11,7 +11,7 @@
 
 For visitors taking the high-speed train from Beijing or other cities to Chongli for skiing, arriving at Zhangjiakou Station does not mean the transport arrangements are over.
 
-From the station to Chongli hotels and ski resorts, there is still a connecting journey that needs to be planned in advance. Especially for winter ski trips, the number of people traveling together, the number of snowboards, luggage space, hotel location and arrival time will all affect the final transport choice.
+From the station to Chongli hotels and ski resorts, there is still a connecting journey that needs to be planned in advance. This is especially true for winter ski trips. The number of people traveling together, the number of snowboards, luggage space, hotel location and arrival time will all affect the final transport choice.
 
 If there are only one or two people with not much luggage, public transport or taxis can be considered. If traveling as a group, carrying snowboards, ski boots and other equipment, or hoping to go directly to the hotel or ski resort after arriving at the station, arranging a driver service in advance may be more convenient.
 
@@ -37,7 +37,7 @@ There is also more than one destination in Chongli:
 
 Different hotels and ski resorts are in different specific locations, and the transfer routes will also differ.
 
-Therefore, when looking up transport from Zhangjiakou Station to Chongli, you should not provide only a destination name; it is best to further confirm the hotel name, ski resort name or specific address.
+Therefore, when looking up transport from Zhangjiakou Station to Chongli, you should not provide only a destination name. It is best to further confirm the hotel name, ski resort name or specific address.
 
 ## 2. What transport options are there from Zhangjiakou Station to Chongli?
 
@@ -89,7 +89,7 @@ When booking in advance, the vehicle arrangement can be confirmed according to t
 
 Compared with finding a vehicle on the spot, communicating in advance allows clearer confirmation of pickup time, boarding point, destination and luggage space.
 
-It should be noted that vehicle arrangements must be based on the actual booking confirmation result; you cannot infer from a website page alone that a certain vehicle type or vehicle will definitely be available.
+It should be noted that vehicle arrangements must be based on the actual booking confirmation result. You cannot infer from a website page alone that a certain vehicle type or vehicle will definitely be available.
 
 ## 3. How to choose between different transport options?
 
@@ -184,7 +184,7 @@ But you need to confirm in advance:
 - Whether hotel check-in needs to be done first
 - Whether the vehicle can pick up and drop off passengers at the specified location
 
-It is not advisable to arrange skiing activities based only on the high-speed rail arrival time; you should also consider the time needed to exit the station, load equipment and continue the journey.
+It is not advisable to arrange skiing activities based only on the high-speed rail arrival time. You should also consider the time needed to exit the station, load equipment and continue the journey.
 
 ### Scenario 3: After pickup from Zhangjiakou Station, arrange multi-day vehicle use consecutively
 
@@ -262,7 +262,7 @@ Based on this information, the appropriate vehicle space, pickup arrangements, a
 
 ### 1. After getting off at Zhangjiakou Station, can I go directly to a Chongli ski resort?
 
-Transport from Zhangjiakou Station to a Chongli ski resort can be arranged based on actual traffic conditions, but you need to confirm the specific ski resort, road conditions, vehicle pickup location, and the day's activity schedule in advance.
+Transport from Zhangjiakou Station to a Chongli ski resort can be arranged based on actual traffic conditions. However, you need to confirm the specific ski resort, road conditions, vehicle pickup location, and the day's activity schedule in advance.
 
 ### 2. Can I book a charter from Zhangjiakou Station to Chongli in advance?
 

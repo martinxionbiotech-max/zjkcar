@@ -9,37 +9,37 @@
 }
 ---
 
-Gu Yuan is one of the key travel destinations in the Bashang area of northern Hebei. Unlike city sightseeing, grassland trips toward Gu Yuan usually involve multiple scattered locations: visitors may stay in the county town or nearby accommodation areas, head out during the day to grasslands, lakeside areas, rural roads, or photography spots, and then return to their accommodation in the evening.
+Gu Yuan is one of the key travel destinations in the Bashang area of northern Hebei. Unlike a city sightseeing trip, a grassland visit toward Gu Yuan usually involves several scattered locations. Visitors may stay in the county town or a nearby lodging area, head out during the day to grasslands, lakeside areas, rural roads, or photography spots, and then return to their lodging in the evening.
 
-If the itinerary includes hiking, photography, camping, or multiple attractions, transportation arrangements are often more important than simply deciding on a destination.
+If the itinerary includes hiking, photography, camping, or multiple attractions, transportation arrangements often matter more than simply picking a destination.
 
-In particular, travelers departing from Beijing need to consider round-trip transportation, movement between local activity areas, luggage and outdoor gear transport, and return arrangements at the end of each day in advance.
+Travelers departing from Beijing, in particular, need to think ahead about round-trip transportation, movement between local activity areas, luggage and outdoor gear transport, and return arrangements at the end of each day.
 
-This article, from the perspective of practical trip organization, introduces transportation planning for Gu Yuan Bashang grassland travel, as well as the scenarios suited to public transportation, self-driving, and chauffeured car hire respectively.
+This article looks at trip organization from a practical standpoint. It covers transportation planning for Gu Yuan Bashang grassland travel, along with the scenarios suited to public transportation, self-driving, and chauffeured car hire.
 
 ## I. What are the differences between Gu Yuan, Zhangbei, and Fengning Bashang?
 
 When planning a Bashang grassland trip, the first thing to clarify is the destination.
 
-Many travelers use the general term "Bashang Grassland" in searches, but Bashang is not a single county town or scenic area. There are geographical distances between different areas, and they cannot be treated as the same pickup and drop-off location in actual travel.
+Many travelers search using the general term "Bashang Grassland," but Bashang is not a single county town or scenic area. Different areas sit some distance apart, and they cannot be treated as the same pickup and drop-off location in actual travel.
 
-This article mainly discusses the Gu Yuan direction and does not directly apply the attractions and transportation conditions of other Bashang areas to Gu Yuan.
+This article focuses on the Gu Yuan direction. It does not directly apply the attractions and transportation conditions of other Bashang areas to Gu Yuan.
 
 ### 1. The Gu Yuan direction
 
 Gu Yuan is located in the north of Zhangjiakou City, Hebei Province, and is one of the important destinations for Bashang travel.
 
-Visitors can arrange county-town accommodation, tours of surrounding grassland areas, lakeside activities, and photography routes according to their actual itinerary.
+Visitors can arrange county-town lodging, tours of surrounding grassland areas, lakeside activities, and photography routes according to their actual itinerary.
 
-If you plan to stay in Gu Yuan for two days or longer, it is advisable to confirm the accommodation location and each day's activity areas in advance, rather than simply entering a vague "Bashang Grassland" as the destination.
+If you plan to stay in Gu Yuan for two days or longer, confirm the lodging location and each day's activity areas in advance. Do not simply enter a vague "Bashang Grassland" as the destination.
 
 ### 2. The Zhangbei direction
 
-Zhangbei is also an important travel area in northern Zhangjiakou, and the Grassland Sky Road and surrounding grassland landscapes are common travel themes for visitors.
+Zhangbei is also an important travel area in northern Zhangjiakou. The Grassland Sky Road and surrounding grassland landscapes are common travel themes for visitors.
 
 Zhangbei and Gu Yuan can be considered within the same larger regional travel plan, but the two are not the same pickup address.
 
-If you plan to travel from Zhangbei to Gu Yuan, or continue from Gu Yuan to Zhangbei, cross-regional movement needs to be separately incorporated into the route and vehicle time arrangements.
+If you plan to travel from Zhangbei to Gu Yuan, or continue from Gu Yuan to Zhangbei, cross-regional movement needs to be built separately into the route and vehicle time arrangements.
 
 Related guide:
 
@@ -47,31 +47,31 @@ Related guide:
 
 ### 3. The Fengning Bashang direction
 
-Fengning Bashang belongs to another specific Bashang travel area, and its destinations, accommodation locations, and local transportation arrangements cannot be directly equated with Gu Yuan.
+Fengning Bashang belongs to another specific Bashang travel area. Its destinations, lodging locations, and local transportation arrangements cannot be directly equated with Gu Yuan.
 
-If the travel plan includes both Gu Yuan and the Fengning direction, the actual route between the two places, accommodation connections, and vehicle arrangements should be confirmed in advance.
+If the travel plan includes both Gu Yuan and the Fengning direction, confirm the actual route between the two places, the lodging connections, and the vehicle arrangements in advance.
 
-**Planning principle: When asking for quotes and booking transportation, try to provide the county/district, township, accommodation name, or specific activity location, and do not just write "going to Bashang."**
+**Planning principle: When asking for quotes and booking transportation, try to provide the county/district, township, lodging name, or specific activity location. Do not just write "going to Bashang."**
 
 ## II. What travel activities are suitable for Gu Yuan Bashang?
 
-Travel in the Gu Yuan direction can be divided according to the group's interests into grassland sightseeing, hiking, photography, lakeside tours, and multi-day outdoor trips.
+Travel in the Gu Yuan direction can be divided by the group's interests into grassland sightseeing, hiking, photography, lakeside tours, and multi-day outdoor trips.
 
 Different activities have different transportation requirements.
 
 ### 1. Grassland sightseeing and leisure travel
 
-If the main purpose is to enjoy grassland landscapes, take photos, and experience the local environment, the accommodation location can serve as the daily starting point and return point.
+If the main purpose is to enjoy grassland landscapes, take photos, and experience the local environment, the lodging location can serve as the daily starting point and return point.
 
 This kind of itinerary usually does not require complex route design, but the following need to be confirmed in advance:
 
-- The transportation method between the accommodation location and the planned tour areas.
+- The transportation method between the lodging location and the planned tour areas.
 - Whether each activity location can be reached normally.
 - Whether vehicles can park or temporarily pick up and drop off passengers at suitable locations.
 - How long you expect to stay at each location.
 - Whether multiple different areas need to be visited on the same day.
 
-If the group includes elderly people and children, it is advisable to avoid arranging too many scattered locations and to reduce unnecessary getting on and off and long-distance walking.
+If the group includes elderly people and children, avoid arranging too many scattered locations. Reduce unnecessary getting on and off and long-distance walking.
 
 ### 2. Grassland hiking
 
@@ -79,16 +79,16 @@ Grassland hiking differs noticeably from ordinary scenic-area tours: the startin
 
 For example:
 
-- Depart from an accommodation area and head to the trailhead.
+- Depart from a lodging area and head to the trailhead.
 - Complete a section of grassland hiking and finish at another location.
 - Have the vehicle confirm the pickup location in advance.
-- Return to the accommodation after the hike.
+- Return to the lodging after the hike.
 
 If the route is an out-and-back route, the vehicle can wait near the starting point or return at the agreed time.
 
-If the route is a point-to-point traverse, Point A and Point B need to be determined in advance to avoid being unable to find suitable return transportation after the hike.
+If the route is a point-to-point traverse, Point A and Point B need to be determined in advance. Otherwise you may be unable to find suitable return transportation after the hike.
 
-Note that grassland areas do not mean you can enter at will. Before hiking, you should confirm land and pasture management requirements, activity rules for scenic areas or protected areas, and whether relevant activities are permitted locally.
+Note that grassland areas do not mean you can enter at will. Before hiking, confirm land and pasture management requirements, activity rules for scenic areas or protected areas, and whether relevant activities are permitted locally.
 
 You cannot assume that an area is free for hiking or camping simply because it appears open on a map.
 
@@ -110,9 +110,9 @@ This type of itinerary needs to distinguish three different questions:
 
 The fact that a vehicle can reach a nearby road does not mean it can drive directly to the lakeside or activity area.
 
-If you plan to arrange a day's itinerary around multiple lakes or natural landscape viewpoints, you should first confirm the specific locations and then plan the route according to road and actual traffic conditions.
+If you plan to arrange a day's itinerary around multiple lakes or natural landscape viewpoints, confirm the specific locations first. Then plan the route according to road and actual traffic conditions.
 
-For seasonal attractions, wetlands, and ecological protection areas, opening conditions and activity restrictions should also be verified in advance.
+For seasonal attractions, wetlands, and ecological protection areas, verify opening conditions and activity restrictions in advance.
 
 ### 4. Grassland photography and sunrise/sunset shooting
 
@@ -125,13 +125,13 @@ Common needs include:
 - Heading to shooting locations in the early morning.
 - Moving to other areas after sunrise.
 - Shooting grasslands, lakes, and natural landscapes at different locations.
-- Returning to the accommodation midway to rest.
+- Returning to the lodging midway to rest.
 - Heading out again to shooting areas in the evening.
-- Returning to the accommodation after shooting.
+- Returning to the lodging after shooting.
 
-If carrying tripods, camera bags, telephoto lenses, drones, and other equipment, the vehicle's actual storage space should be confirmed in advance.
+If carrying tripods, camera bags, telephoto lenses, drones, and other equipment, confirm the vehicle's actual storage space in advance.
 
-Drone photography must also comply with applicable airspace management and local regulations; you cannot assume that all grassland and lakeside areas permit flying.
+Drone photography must also comply with applicable airspace management and local regulations. You cannot assume that all grassland and lakeside areas permit flying.
 
 Related service:
 
@@ -139,7 +139,7 @@ Related service:
 
 ## III. How should transportation be chosen for Gu Yuan Bashang travel?
 
-When traveling from Beijing or other cities to Gu Yuan, the transportation method usually needs to be chosen based on departure location, group size, accommodation location, and trip duration.
+When traveling from Beijing or other cities to Gu Yuan, the transportation method usually needs to be chosen based on departure location, group size, lodging location, and trip duration.
 
 ### 1. Public transportation
 
@@ -149,7 +149,7 @@ Advantages:
 
 - No need to drive yourself.
 - Can reduce the burden of long-distance driving.
-- Suitable for simple itineraries with accommodation and activities in only one area.
+- Suitable for simple itineraries with lodging and activities in only one area.
 
 Issues to consider in advance:
 
@@ -182,11 +182,11 @@ However, grassland travel also has some points to note:
 - Hiking or photography after long periods of driving can easily increase fatigue.
 - After hiking, you still need to drive back, which may affect safety.
 
-If a longer outdoor activity is scheduled for the day and a longer distance also needs to be driven, the intensity of the activity and the return arrangements should be reasonably controlled.
+If a longer outdoor activity is scheduled for the day and a longer distance also needs to be driven, reasonably control the intensity of the activity and the return arrangements.
 
 ### 3. Chartered car with driver
 
-If the group is large, carries a lot of equipment, or plans to move between multiple locations in Guyuan, you can consider booking a chartered car with a driver in advance.
+If the group is large, carries a lot of equipment, or plans to move between multiple locations in Guyuan, consider booking a chartered car with a driver in advance.
 
 Its difference from ordinary car rental is that visitors do not need to take on the driving work themselves and can leave more time for travel activities.
 
@@ -196,7 +196,7 @@ Common applicable scenarios:
 - Multiple people traveling together, with unified arrangement of meeting and return.
 - Drop-off at the starting point and pickup at the ending point of hiking activities.
 - Photography teams transferring between multiple locations.
-- Pickup and drop-off between accommodation locations and different activity areas.
+- Pickup and drop-off between lodging locations and different activity areas.
 - Continuous vehicle arrangements during multi-day trips.
 
 However, a chartered car with driver is not the best choice for all itineraries.
@@ -205,47 +205,47 @@ If destinations are concentrated, public transport is convenient, the trip is lo
 
 If the group is very small and local transport can meet the needs, a full-day chartered car may not necessarily be needed.
 
-When choosing, the complete transport cost, time cost, and actual convenience should be compared.
+When choosing, compare the complete transport cost, time cost, and actual convenience.
 
 ## IV. How should transport be arranged for multi-location travel in Guyuan?
 
-A common problem in Guyuan travel is: the accommodation location has been decided, but the daily activity locations have not yet been planned.
+A common problem in Guyuan travel is this: the lodging location has been decided, but the daily activity locations have not yet been planned.
 
-If multiple dispersed areas need to be visited on the same day, there may be repeated backtracking, temporary increases in vehicle use time, and difficulty returning after activities end.
+If multiple dispersed areas need to be visited on the same day, you may face repeated backtracking, temporary increases in vehicle use time, and difficulty returning after activities end.
 
-It is recommended to first determine the activity areas, then arrange daily transport.
+A good rule is to determine the activity areas first, then arrange daily transport.
 
-### 1. Arrange round trips centered on the accommodation location
+### 1. Arrange round trips centered on the lodging location
 
 If you return to the same hotel or guesthouse every day, you can use a radial route.
 
 For example:
 
-- Day 1: Arrive in Guyuan and go to the accommodation location.
-- Day 2: Depart from the accommodation location and go to the planned grassland or natural landscape area.
-- Day 3: Go to another activity area and return to the accommodation location after finishing.
+- Day 1: Arrive in Guyuan and go to the lodging location.
+- Day 2: Depart from the lodging location and go to the planned grassland or natural landscape area.
+- Day 3: Go to another activity area and return to the lodging location after finishing.
 - Last day: Pack luggage and arrange the return trip.
 
 This arrangement is suitable for family trips, leisure sightseeing, and photography activities.
 
-The advantage is that you do not need to change accommodation every day, and luggage does not need to be moved repeatedly.
+The advantage is that you do not need to change lodging every day, and luggage does not need to be moved repeatedly.
 
 ### 2. Arrange continuous routes according to activity areas
 
-If there is a reasonably continuous route between several activity locations, you can consider arranging them on the same day.
+If there is a reasonably continuous route between several activity locations, consider arranging them on the same day.
 
 For example:
 
 - Go to the first activity location in the morning.
 - Stop at a suitable place for rest and supplies at noon.
 - Go to the second activity location in the afternoon.
-- Return to the accommodation location after the activity ends.
+- Return to the lodging location after the activity ends.
 
 Specific locations should be determined according to actual road conditions. Whether a route is reasonable cannot be judged only by straight-line distance on a map.
 
 ### 3. For hiking, use drop-off at point A and pickup at point B
 
-If the hiking route does not return along the original route, the pickup and drop-off plan should be determined before the activity starts.
+If the hiking route does not return along the original route, determine the pickup and drop-off plan before the activity starts.
 
 It is recommended to provide:
 
@@ -260,20 +260,20 @@ It is recommended to provide:
 | Route information | Track, route description, or location information |
 | People and equipment | Number of passengers, backpacks, and other equipment |
 
-If GPX or KML tracks are available, they can be used as auxiliary material for route communication, but actual roads, land management, and vehicle access conditions still need to be verified.
+If GPX or KML tracks are available, they can be used as auxiliary material for route communication. Actual roads, land management, and vehicle access conditions still need to be verified.
 
 ### 4. For multi-day trips, arrange the daily vehicle use scope in advance
 
 Multi-day chartered cars cannot simply be understood as returning to the same location every day.
 
-If the activity locations differ each day, the following should be clarified in advance:
+If the activity locations differ each day, clarify the following in advance:
 
 - The daily departure location.
 - The daily destination.
 - Whether cross-area movement is needed.
 - Whether the vehicle needs to wait.
 - Whether continuous vehicle arrangements are needed.
-- How driver accommodation and related costs are calculated.
+- How driver lodging and related costs are calculated.
 - Whether the return trip after activities is included.
 - How to handle temporary route changes.
 
@@ -281,7 +281,7 @@ It is recommended to organize the entire itinerary into a schedule before asking
 
 ## V. When departing from Beijing to Guyuan, what information is needed for a chartered car?
 
-If departing from Beijing to Guyuan, it is recommended not to simply say "chartered car from Beijing to Bashang" when asking for a quote.
+If departing from Beijing to Guyuan, do not simply say "chartered car from Beijing to Bashang" when asking for a quote.
 
 The actual destinations in Guyuan, Zhangbei, and Fengning Bashang are different, and vehicle scheduling and route arrangements may also differ.
 
@@ -305,24 +305,24 @@ Information can be organized in the following way.
 - Number of hiking backpacks, photography equipment, or camping equipment.
 - Whether there are special loading requirements.
 
-It should be noted that the number of passenger seats in a vehicle is not equal to the actual available luggage space. Seating and equipment loading capacity should be confirmed at the same time.
+Note that the number of passenger seats in a vehicle is not equal to the actual available luggage space. Confirm seating and equipment loading capacity at the same time.
 
 ### 3. Daily activity arrangements
 
 For example:
 
-| Date | Accommodation location | Activity area | Transport needs |
+| Date | Lodging location | Activity area | Transport needs |
 |---|---|---|---|
-| Day 1 | Guyuan accommodation | Depart from Beijing | Cross-city pickup and drop-off |
-| Day 2 | Guyuan accommodation | Grassland hiking area | Drop-off at start point, pickup after finishing |
-| Day 3 | Guyuan accommodation | Lake and photography area | Multi-location pickup and drop-off |
+| Day 1 | Guyuan lodging | Depart from Beijing | Cross-city pickup and drop-off |
+| Day 2 | Guyuan lodging | Grassland hiking area | Drop-off at start point, pickup after finishing |
+| Day 3 | Guyuan lodging | Lake and photography area | Multi-location pickup and drop-off |
 | Day 4 | — | Return to Beijing | Cross-city return trip |
 
-This is only an example of itinerary organization and does not mean that there are fixed routes or vehicle access conditions between specific attractions.
+This is only an example of itinerary organization. It does not mean that there are fixed routes or vehicle access conditions between specific attractions.
 
 ### 4. Specific vehicle requirements
 
-If carrying a large amount of equipment, the type and approximate volume of the equipment should be stated.
+If carrying a large amount of equipment, state the type and approximate volume of the equipment.
 
 For example:
 
@@ -332,13 +332,13 @@ For example:
 - Children's supplies.
 - Large luggage.
 
-The service provider should confirm a suitable vehicle based on the number of people, equipment, and road conditions, rather than determining the vehicle type only by the number of passengers.
+The service provider should confirm a suitable vehicle based on the number of people, equipment, and road conditions. Do not determine the vehicle type only by the number of passengers.
 
 ## VI. How many days are suitable for a grassland trip in Guyuan?
 
 The number of travel days should be determined by the departure location, number of activities, and team stamina.
 
-It is not recommended to force all activities into one day in order to cover more locations in a short time.
+Do not force all activities into one day in order to cover more locations in a short time.
 
 ### Option 1: Two days and one night
 
@@ -349,7 +349,7 @@ You can consider:
 **Day 1**
 
 - Depart from Beijing.
-- Go to the accommodation location after arriving in Guyuan.
+- Go to the lodging location after arriving in Guyuan.
 - Arrange light activities nearby according to actual time.
 
 **Day 2**
@@ -360,7 +360,7 @@ You can consider:
 
 This arrangement is suitable for teams focused on leisure sightseeing.
 
-If a longer hike also needs to be arranged, other activities of the day should be reduced to avoid an overly tight schedule.
+If a longer hike also needs to be arranged, reduce other activities of the day to avoid an overly tight schedule.
 
 ### Option 2: Three days and two nights
 
@@ -369,14 +369,14 @@ Suitable for visitors who wish to arrange multiple activity areas.
 **Day 1: Arrival and rest**
 
 - Depart from Beijing.
-- Go to the accommodation location in Guyuan.
+- Go to the lodging location in Guyuan.
 - Arrange simple activities according to arrival time.
 
 **Day 2: Grassland hiking or photography**
 
 - Go to the designated area according to the activity plan.
 - If a linear hike is arranged, confirm drop-off at point A and pickup at point B in advance.
-- If photography is arranged, determine each shooting location andtime on site in advance.
+- If photography is arranged, determine each shooting location and time on site in advance.
 
 **Day 3: Surrounding sightseeing and return**
 
@@ -389,13 +389,13 @@ Suitable for teams that want an in-depth grassland experience, photography, or m
 
 The itinerary can be divided into:
 
-- Accommodation and surrounding activities in Guyuan.
+- Lodging and surrounding activities in Guyuan.
 - Grassland hiking or natural landscape sightseeing.
 - Multi-location photography.
 - Other surrounding areas arranged according to the actual route.
 - Finally returning to the departure city.
 
-If you also plan to head toward Zhangbei or Fengning, cross-regional movement needs to be planned separately; do not assume they fall within the same local pickup and drop-off range.
+If you also plan to head toward Zhangbei or Fengning, plan cross-regional movement separately. Do not assume they fall within the same local pickup and drop-off range.
 
 For multi-day continuous vehicle use, refer to:
 
@@ -409,9 +409,9 @@ Grassland travel is affected by season, weather, and road conditions, so confirm
 
 Weather in grassland areas can change and may affect hiking, photography, and road access.
 
-If you plan outdoor activities, you should confirm the weather forecast in advance and prepare backup activity plans.
+If you plan outdoor activities, confirm the weather forecast in advance and prepare backup activity plans.
 
-In case of strong winds, rain, lightning, or other weather unsuitable for outdoor activities, priority should be given to personal safety rather than forcing the trip according to the original plan.
+In case of strong winds, rain, lightning, or other weather unsuitable for outdoor activities, give priority to personal safety rather than forcing the trip according to the original plan.
 
 ### 2. Unpaved roads
 
@@ -436,7 +436,7 @@ In particular, do not assume that grasslands can be crossed at will, that campin
 
 ### 4. Return time
 
-If there are long outdoor activities during the day, it is advisable to allow buffer time for the end of activities and the return trip.
+If there are long outdoor activities during the day, allow buffer time for the end of activities and the return trip.
 
 Do not treat the planned end time as the time when the vehicle will necessarily be able to pick everyone up on time.
 
@@ -462,7 +462,7 @@ Related service:
 
 Hiking teams usually need to solve the problems of drop-off at the starting point, pickup at the endpoint, and equipment transport.
 
-Especially for linear hikes, the actual pickup location at the endpoint should be confirmed in advance.
+Especially for linear hikes, confirm the actual pickup location at the endpoint in advance.
 
 ### Photography teams
 
@@ -486,21 +486,21 @@ Related service:
 
 No.
 
-Guyuan and Zhangbei are different specific areas in northern Zhangjiakou City. Although both can be included in discussions of Bashang travel, their actual geographic locations, accommodation addresses, and transport routes are not the same.
+Guyuan and Zhangbei are different specific areas in northern Zhangjiakou City. Although both can be included in discussions of Bashang travel, their actual geographic locations, lodging addresses, and transport routes are not the same.
 
-Accurate destinations should be provided when booking transport.
+Provide accurate destinations when booking transport.
 
 ### 2. Can I charter a vehicle from Beijing to Guyuan?
 
 Beijing to Guyuan can be inquired about as a cross-city chauffeured charter request.
 
-Whether it can be arranged specifically needs to be confirmed based on the departure date, number of passengers, pickup and drop-off addresses, trip duration, and vehicle scheduling.
+Whether it can be arranged specifically depends on the departure date, number of passengers, pickup and drop-off addresses, trip duration, and vehicle scheduling.
 
 ### 3. Is Guyuan suitable for grassland hiking?
 
 Outdoor activities can be planned according to the specific activity area and local management regulations.
 
-However, not all grassland areas can be regarded as open hiking areas. Before departure, land management, activity permits, route safety, and weather conditions should be confirmed.
+However, not all grassland areas can be regarded as open hiking areas. Before departure, confirm land management, activity permits, route safety, and weather conditions.
 
 ### 4. Does a Guyuan grassland trip require a charter vehicle?
 
@@ -526,7 +526,7 @@ These areas cannot simply be treated as the same location, nor can it be assumed
 
 It cannot be assumed that all grassland areas allow camping.
 
-The management regulations, opening status, and related requirements of the specific campsite or activity area should be verified in advance, and the location where vehicles can legally park should be confirmed.
+The management regulations, opening status, and related requirements of the specific campsite or activity area should be verified in advance. Confirm the location where vehicles can legally park as well.
 
 ### 8. How are charter fees calculated?
 
@@ -540,20 +540,20 @@ Reference:
 
 ## 10. How to plan a smoother Guyuan Bashang trip?
 
-The core of transport planning for a Guyuan trip is not simply solving the Beijing-to-Guyuan leg, but arranging activity transport after arrival in advance.
+The core of transport planning for a Guyuan trip is not simply solving the Beijing-to-Guyuan leg. It is arranging activity transport after arrival in advance.
 
-For ordinary sightseeing travelers, the most important thing is to determine the accommodation location and the daily sightseeing areas.
+For ordinary sightseeing travelers, the most important thing is to determine the lodging location and the daily sightseeing areas.
 
 For hiking teams, the starting point, endpoint, and backup pickup locations need to be determined in advance.
 
 For photography teams, transfers between multiple shooting locations and waiting need to be considered.
 
-For multi-day trips, accommodation, activities, vehicles, and return travel need to be considered within the same itinerary plan.
+For multi-day trips, lodging, activities, vehicles, and return travel need to be considered within the same itinerary plan.
 
 If preparing to depart from Beijing, it is recommended to first organize the following information:
 
 1. Departure date and return date.
-2. Specific accommodation location in Guyuan.
+2. Specific lodging location in Guyuan.
 3. Activity areas planned for each day.
 4. Number of passengers and amount of luggage and equipment.
 5. Whether hiking starting point drop-off or endpoint pickup is needed.
@@ -653,22 +653,22 @@ This article does not provide unverified specific route distances, drive times, 
 
 ## Example Scenario
 
-Example: Four people go to the same mountain area for a weekend. Two want to hike a loop, and two want to wait at the endpoint for pickup. For the loop portion, one vehicle can be shared to wait; for a linear route, the endpoint location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure differs, and so does the transportation plan.
+Example: Four people go to the same mountain area for a weekend. Two want to hike a loop, and two want to wait at the endpoint for pickup. For the loop portion, one vehicle can be shared to wait. For a linear route, the endpoint location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure differs, and so does the transportation plan.
 
 *The example is for illustrating the decision structure only and does not represent an actual route or quote.*
 
 ## The Author's Take
 
-**Position:** On the question of "Guyuan Bashang Grassland Travel Guide: Grassland Hiking, Photography, and Multi-Location Transportation Arrangements," for the Bashang Grassland, I do not recommend visiting Zhangbei, Guyuan, and Fengning all in one day. The core of Bashang is not "visiting more place names," but basing your accommodation in the main area and preserving windows for sunrise, sunset, and the return trip.
+**Position:** On the question of "Guyuan Bashang Grassland Travel Guide: Grassland Hiking, Photography, and Multi-Location Transportation Arrangements," for the Bashang Grassland, I do not recommend visiting Zhangbei, Guyuan, and Fengning all in one day. The core of Bashang is not "visiting more place names." It is basing your lodging in the main area and preserving windows for sunrise, sunset, and the return trip.
 
 **Reasoning:**
 
-1. Transfer times between the three areas are long. Packing them into one day means time is consumed on the road, and actualtime on site is compressed.
-2. Photography and family itineraries have different rhythms: the former revolves around light, the latter around rest and fewer transfers; neither suits changing accommodation every day.
+1. Transfer times between the three areas are long. Packing them into one day means time is consumed on the road, and actual time on site is compressed.
+2. Photography and family itineraries have different rhythms: the former revolves around light, the latter around rest and fewer transfers. Neither suits changing lodging every day.
 
-**Simulation:** Simulated case: 4 people, two days and one night, primarily focused on the Zhangbei Grassland Sky Road; I would choose to stay one night in the same area and add only one adjacent point the next day, rather than crossing over to Guyuan or Fengning.
+**Simulation:** Simulated case: 4 people, two days and one night, primarily focused on the Zhangbei Grassland Sky Road. I would choose to stay one night in the same area and add only one adjacent point the next day, rather than crossing over to Guyuan or Fengning.
 
-**Disclosure:** This is a judgment based on itinerary rhythm and does not mean roads are necessarily open; road closures, weather, and scenic area management should be verified before departure. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
+**Disclosure:** This is a judgment based on itinerary rhythm and does not mean roads are necessarily open. Road closures, weather, and scenic area management should be verified before departure. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 
 ## External Sources and Verification Standards
 
