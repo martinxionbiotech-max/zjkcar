@@ -1,0 +1,53 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import { entity } from "../data/entity";
+import type { LegalDoc } from "../data/legal";
+
+interface Props {
+  slug: string;
+  locale: "zh" | "en";
+  doc: LegalDoc;
+}
+
+const { slug, locale, doc } = Astro.props;
+const isEn = locale === "en";
+const canonical = isEn ? `/en/${slug}/` : `/${slug}/`;
+---
+
+<BaseLayout
+  title={doc.title}
+  description={doc.description}
+  canonical={canonical}
+  locale={locale}
+>
+  <article class="legal-page">
+    <div class="shell">
+      <header class="legal-header">
+        <span class="kicker">{isEn ? "Legal / Policy" : "合规 / 政策"}</span>
+        <h1>{doc.title}</h1>
+        <p class="legal-lead">{doc.description}</p>
+        <p class="legal-updated">{isEn ? "Last updated" : "最后更新"}：{doc.updated}</p>
+      </header>
+      <div class="legal-body prose">
+        <p>{doc.intro}</p>
+        {doc.sections.map((section) => (
+          <section>
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            {section.bullets?.length ? (
+              <ul>
+                {section.bullets.map((item) => <li>{item}</li>)}
+              </ul>
+            ) : null}
+          </section>
+        ))}
+        <div class="legal-contact">
+          <strong>{isEn ? "Operator" : "运营主体"}：</strong>
+          {isEn ? entity.legalNameEn : entity.legalName}<br />
+          {isEn ? entity.addressDisplayEn : entity.addressDisplay}<br />
+          <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}</a> · <a href={`mailto:${entity.email}`}>{entity.email}</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

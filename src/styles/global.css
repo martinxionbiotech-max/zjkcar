@@ -463,3 +463,16 @@ p { margin: 0 0 1.15rem; }
     margin-left: 0;
   }
 }
+.legal-page { padding: 4rem 0 5rem; }
+.legal-header { max-width: 860px; border-bottom: 1px solid var(--line); padding-bottom: 2rem; margin-bottom: 2rem; }
+.legal-header h1 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: .6rem 0 1rem; }
+.legal-lead { color: var(--muted); font-size: 1.05rem; max-width: 780px; }
+.legal-updated { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .04em; }
+.legal-body { max-width: 860px; }
+.legal-body h2 { font-size: 1.55rem; margin-top: 2.4rem; }
+.legal-body p, .legal-body li { color: #354139; }
+.legal-body li { margin-bottom: .4rem; }
+.legal-contact { margin-top: 3rem; padding: 1.2rem 1.4rem; border-left: 3px solid var(--trail); background: var(--paper-2); font-size: .9rem; line-height: 1.8; }
+.footer-legal { display: flex; flex-wrap: wrap; gap: 1.2rem; padding: 1.1rem 0 0; border-top: 1px solid rgba(242,238,229,.12); font-family: var(--mono); font-size: .62rem; letter-spacing: .04em; }
+.footer-legal a { color: rgba(242,238,229,.5); text-decoration: none; }
+.footer-legal a:hover { color: var(--trail); }

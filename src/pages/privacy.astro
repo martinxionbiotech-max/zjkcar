@@ -1,0 +1,6 @@
+---
+import LegalLayout from "../layouts/LegalLayout.astro";
+import { legalDocs } from "../data/legal";
+const doc = legalDocs["privacy"].zh;
+---
+<LegalLayout slug="privacy" locale="zh" doc={doc} />

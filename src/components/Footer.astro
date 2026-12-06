@@ -47,4 +47,13 @@ const prefix = isEn ? "/en" : "";
     <span>© {year} {isEn ? entity.legalNameEn : entity.legalName}</span>
     <span>ZJK / TRANSIT · Outdoor transport planning</span>
   </div>
+  <nav class="shell footer-legal" aria-label={isEn ? "Legal and policies" : "法律与政策"}>
+    <a href={`${prefix}/privacy/`}>{isEn ? "Privacy" : "隐私政策"}</a>
+    <a href={`${prefix}/terms/`}>{isEn ? "Terms" : "服务条款"}</a>
+    <a href={`${prefix}/refund/`}>{isEn ? "Cancellation & refund" : "取消与退款"}</a>
+    <a href={`${prefix}/disclaimer/`}>{isEn ? "Disclaimer" : "免责声明"}</a>
+    <a href={`${prefix}/cookies/`}>{isEn ? "Cookies" : "Cookie 政策"}</a>
+    <a href={`${prefix}/legal/`}>{isEn ? "Legal notice" : "法律声明"}</a>
+    <a href={`${prefix}/insurance/`}>{isEn ? "Qualifications & insurance" : "资质与保险"}</a>
+  </nav>
 </footer>
