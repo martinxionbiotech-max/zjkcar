@@ -1,6 +1,7 @@
 ---
-interface Props { label?: string }
-const { label = "示意路线剖面" } = Astro.props;
+interface Props { label?: string; locale?: "zh" | "en" }
+const { label = "示意路线剖面", locale = "zh" } = Astro.props;
+const isEn = locale === "en";
 ---
 
 <figure class="elevation-profile">
@@ -9,8 +10,8 @@ const { label = "示意路线剖面" } = Astro.props;
     <strong>{label}</strong>
   </div>
   <svg viewBox="0 0 900 260" role="img" aria-labelledby="elevation-title elevation-desc">
-    <title id="elevation-title">路线海拔剖面示意</title>
-    <desc id="elevation-desc">显示距离和相对海拔变化的示意图，不是具体路线数据。</desc>
+    <title id="elevation-title">{isEn ? "Schematic route elevation profile" : "路线海拔剖面示意"}</title>
+    <desc id="elevation-desc">{isEn ? "Schematic distance and relative elevation profile, not route data." : "显示距离和相对海拔变化的示意图，不是具体路线数据。"}</desc>
     <g class="profile-grid" stroke="currentColor" stroke-width="1" opacity=".18">
       <path d="M60 40H860M60 100H860M60 160H860M60 220H860"/>
       <path d="M60 40V220M260 40V220M460 40V220M660 40V220M860 40V220"/>
@@ -28,5 +29,5 @@ const { label = "示意路线剖面" } = Astro.props;
     <circle cx="440" cy="80" r="4" class="profile-dot" />
     <text x="452" y="75" class="profile-note">high point</text>
   </svg>
-  <figcaption>示意剖面用于说明“距离、爬升和终点关系”，不是某条具体路线的测量数据。实际徒步请使用轨迹、海拔和现场信息。</figcaption>
+  <figcaption>{isEn ? "Schematic profile showing the relationship between distance, climbing and the finish. It is not measured route data; use a real track and on-site information." : "示意剖面用于说明“距离、爬升和终点关系”，不是某条具体路线的测量数据。实际徒步请使用轨迹、海拔和现场信息。"}</figcaption>
 </figure>

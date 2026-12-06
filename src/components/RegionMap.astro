@@ -1,12 +1,13 @@
 ---
-interface Props { compact?: boolean }
-const { compact = false } = Astro.props;
+interface Props { compact?: boolean; locale?: "zh" | "en" }
+const { compact = false, locale = "zh" } = Astro.props;
+const isEn = locale === "en";
 ---
 
 <figure class:list={["region-map", compact ? "compact" : ""]}>
   <svg viewBox="0 0 920 520" role="img" aria-labelledby="map-title map-desc">
-    <title id="map-title">北京、张家口、崇礼、坝上和大同户外交通结构示意</title>
-    <desc id="map-desc">示意性路线图，不是导航地图。节点包括北京、张家口、崇礼、坝上和大同。</desc>
+    <title id="map-title">{isEn ? "Beijing, Zhangjiakou, Chongli, Bashang and Datong outdoor transport structure" : "北京、张家口、崇礼、坝上和大同户外交通结构示意"}</title>
+    <desc id="map-desc">{isEn ? "Schematic transport map, not for navigation. Nodes include Beijing, Zhangjiakou, Chongli, Bashang and Datong." : "示意性路线图，不是导航地图。节点包括北京、张家口、崇礼、坝上和大同。"}</desc>
     <g class="contours" fill="none" stroke="currentColor" stroke-width="1">
       <path d="M-20 410C120 360 160 390 270 320s170-80 285-20 180 100 365 30"/>
       <path d="M-20 440C120 390 160 420 270 350s170-80 285-20 180 100 365 30"/>
@@ -27,18 +28,18 @@ const { compact = false } = Astro.props;
       <path d="M280 210C240 230 210 250 210 270" />
     </g>
     <g class="nodes">
-      <g transform="translate(720 380)"><circle r="8"/><text x="16" y="5">北京</text><text class="sub" x="16" y="22">BEIJING</text></g>
-      <g transform="translate(480 300)"><circle r="7"/><text x="16" y="5">张家口</text><text class="sub" x="16" y="22">ZHANGJIAKOU</text></g>
-      <g transform="translate(520 160)"><circle r="7"/><text x="16" y="5">崇礼</text><text class="sub" x="16" y="22">CHONGLI</text></g>
-      <g transform="translate(330 90)"><circle r="6"/><text x="16" y="5">坝上</text><text class="sub" x="16" y="22">BASHANG</text></g>
-      <g transform="translate(210 270)"><circle r="7"/><text x="-16" y="5" text-anchor="end">大同</text><text class="sub" x="-16" y="22" text-anchor="end">DATONG</text></g>
+      <g transform="translate(720 380)"><circle r="8"/><text x="16" y="5">{isEn ? "Beijing" : "北京"}</text><text class="sub" x="16" y="22">BEIJING</text></g>
+      <g transform="translate(480 300)"><circle r="7"/><text x="16" y="5">{isEn ? "Zhangjiakou" : "张家口"}</text><text class="sub" x="16" y="22">ZHANGJIAKOU</text></g>
+      <g transform="translate(520 160)"><circle r="7"/><text x="16" y="5">{isEn ? "Chongli" : "崇礼"}</text><text class="sub" x="16" y="22">CHONGLI</text></g>
+      <g transform="translate(330 90)"><circle r="6"/><text x="16" y="5">{isEn ? "Bashang" : "坝上"}</text><text class="sub" x="16" y="22">BASHANG</text></g>
+      <g transform="translate(210 270)"><circle r="7"/><text x="-16" y="5" text-anchor="end">{isEn ? "Datong" : "大同"}</text><text class="sub" x="-16" y="22" text-anchor="end">DATONG</text></g>
     </g>
     <g class="labels">
       <text x="42" y="42">41°N / MOUNTAIN &amp; GRASSLAND</text>
       <text x="42" y="62">TRANSPORT STRUCTURE / NOT TO SCALE</text>
     </g>
   </svg>
-  <figcaption>示意性交通结构：北京出发，向西北连接张家口、崇礼与坝上，向西连接大同。实际路线、道路和景区开放状态以出发前确认信息为准。</figcaption>
+  <figcaption>{isEn ? "Schematic transport structure: Beijing to Zhangjiakou, Chongli and Bashang to the northwest, and Datong to the west. Check actual roads, access and weather before departure." : "示意性交通结构：北京出发，向西北连接张家口、崇礼与坝上，向西连接大同。实际路线、道路和景区开放状态以出发前确认信息为准。"}</figcaption>
 </figure>
 
 <style>

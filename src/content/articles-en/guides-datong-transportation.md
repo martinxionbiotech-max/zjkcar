@@ -9,53 +9,53 @@
 }
 ---
 
-Datong is not a single-point city.
+Datong isn't a single-point city.
 
-The old town is in the urban area, the Yungang Grottoes are west of the city, and the Hanging Temple and Mount Hengshan are in the Hunyuan direction. All three directions look like "around Datong," but their transport structures are completely different. If you cram the old town, Yungang, the Hanging Temple and Mount Hengshan all into one day, most of your time will be spent in the car and in queues.
+The old town sits in the urban area, the Yungang Grottoes are west of the city, and the Hanging Temple and Mount Hengshan lie in the Hunyuan direction. All three look like "around Datong" on a map, but their transport structures are completely different. If you cram the old town, Yungang, the Hanging Temple and Mount Hengshan into one day, most of your time will go to the car and to queues.
 
-This guide breaks the area around Datong into three transport circles, then discusses how to plan one-day, two-day and cross-city itineraries.
+This guide breaks the area around Datong into three transport circles, then walks through how to plan one-day, two-day and cross-city itineraries.
 
 ## The Three Transport Circles
 
 ### Urban Circle: The Old Town and City Attractions
 
-The old town, Huayan Temple, Shanhua Temple and others are concentrated in the urban area, suitable for walking, taxis or short transfers. If you stay near the old town, you don't need a chartered car every day.
+The old town, Huayan Temple, Shanhua Temple and other city sights are concentrated in the urban area. They work well on foot, by taxi or with short transfers. If you stay near the old town, you don't need a chartered car every day.
 
 ### West Line: Yungang Grottoes
 
-The Yungang Grottoes are located west of the city and suit a half-day round trip. The transport focus is hotel to site, parking/entrance, visit duration and the return trip. If you're heading back to the old town the same day, the route is relatively smooth.
+The Yungang Grottoes sit west of the city and suit a half-day round trip. The transport focus here is hotel to site, parking and entrance, visit duration and the return trip. If you're heading back to the old town the same day, the route is relatively smooth.
 
 ### South Line: Hanging Temple and Mount Hengshan
 
-The Hanging Temple and Mount Hengshan are in the Hunyuan direction, farther from the city. The two can be combined, but you need to factor in mountain roads, scenic-area transport, climbing time and the return trip. Going back to Beijing from Datong the same day would be very tight.
+The Hanging Temple and Mount Hengshan are in the Hunyuan direction, farther from the city. You can combine the two, but you need to factor in mountain roads, scenic-area transport, climbing time and the return trip. Going back to Beijing from Datong the same day would be very tight.
 
 ## How to Plan One Day
 
 ### Yungang + Old Town
 
-The most reliable one-day combination. Yungang Grottoes in the morning, back to the old town in the afternoon, dinner in the city in the evening. Suitable for first-time visitors to Datong, those traveling with elderly people or children, or anyone who doesn't want to spend long hours in a car.
+This is the most reliable one-day combination. Yungang Grottoes in the morning, back to the old town in the afternoon, dinner in the city in the evening. It suits first-time visitors to Datong, travelers with elderly people or children, and anyone who doesn't want to spend long hours in a car.
 
 ### Hanging Temple + Mount Hengshan
 
-Suitable for early starters focused on mountains and historic architecture. You need to confirm the transfer between the Hanging Temple and Mount Hengshan, the climbing entrance and the return time. Doing it in one day is fairly tight; a chartered car or self-driving is more controllable.
+This suits early starters focused on mountains and historic architecture. You need to confirm the transfer between the Hanging Temple and Mount Hengshan, the climbing entrance and the return time. Doing it in one day is fairly tight; a chartered car or self-driving gives you more control.
 
 ### Old Town + Yungang + Hanging Temple
 
-Not recommended. The three directions span a large area, and actual visiting time will be compressed. Even with a chartered car, it becomes a "been there, done that" transport day.
+Not recommended. The three directions span a large area, and actual visiting time will be compressed. Even with a chartered car, it turns into a "been there, done that" transport day.
 
 ## How to Plan Two Days
 
 ### Day One: Yungang + Old Town
 
-Handle the west line and the urban area on the first day, and stay in Datong overnight. Go to the Hunyuan direction the next day, with less pressure on the return trip.
+Handle the west line and the urban area on the first day, and stay in Datong overnight. Head to the Hunyuan direction the next day, with less pressure on the return trip.
 
 ### Day One: Hanging Temple + Mount Hengshan
 
-Go straight to Hunyuan on the first day and stay in Hunyuan or return to Datong; see Yungang and the old town on the second day. Suitable for self-driving or a chartered car, but you need to confirm the accommodation location.
+Go straight to Hunyuan on the first day and stay in Hunyuan or return to Datong; see Yungang and the old town on the second day. This suits self-driving or a chartered car, but you need to confirm the accommodation location.
 
 ### Two Days from Beijing
 
-Getting from Beijing to Datong itself takes time. For two days and one night, it's better to choose either "Yungang + Old Town" or "Hanging Temple + Mount Hengshan"; it's not recommended to cover all directions around Datong within two days.
+Getting from Beijing to Datong itself takes time. For two days and one night, it's better to choose either "Yungang + Old Town" or "Hanging Temple + Mount Hengshan." Covering all directions around Datong within two days isn't recommended.
 
 ## Transport Mode Comparison
 

@@ -1,15 +1,18 @@
 ---
 import MapLegend from "./MapLegend.astro";
+interface Props { locale?: "zh" | "en" }
+const { locale = "zh" } = Astro.props;
+const isEn = locale === "en";
 ---
 
 <figure class="route-map">
   <div class="route-map-head">
     <span class="kicker">Route anatomy / 01</span>
-    <strong>北京 → 张家口 → 崇礼</strong>
+    <strong>{isEn ? "Beijing → Zhangjiakou → Chongli" : "北京 → 张家口 → 崇礼"}</strong>
   </div>
   <svg viewBox="0 0 900 460" role="img" aria-labelledby="route-map-title route-map-desc">
-    <title id="route-map-title">北京到崇礼路线结构示意</title>
-    <desc id="route-map-desc">示意性路线图，包含北京、延庆、张家口和崇礼节点。不是导航地图。</desc>
+    <title id="route-map-title">{isEn ? "Beijing to Chongli route structure" : "北京到崇礼路线结构示意"}</title>
+    <desc id="route-map-desc">{isEn ? "Schematic route map with Beijing, Yanqing, Zhangjiakou and Chongli. Not for navigation." : "示意性路线图，包含北京、延庆、张家口和崇礼节点。不是导航地图。"}</desc>
     <g class="contour" fill="none" stroke="currentColor" stroke-width="1">
       <path d="M0 350C120 300 190 340 300 280s180-80 280-15 190 90 340 25"/>
       <path d="M0 385C120 335 190 375 300 315s180-80 280-15 190 90 340 25"/>
@@ -20,16 +23,16 @@ import MapLegend from "./MapLegend.astro";
       <path d="M120 330C260 300 320 260 430 235S650 170 780 145" />
     </g>
     <g class="route-nodes">
-      <g transform="translate(120 330)"><circle r="9"/><text x="14" y="5">北京</text><text class="sub" x="14" y="22">BEIJING</text></g>
-      <g transform="translate(300 270)"><circle r="6"/><text x="14" y="5">延庆</text><text class="sub" x="14" y="22">YANQING</text></g>
-      <g transform="translate(510 210)"><circle r="7"/><text x="14" y="5">张家口</text><text class="sub" x="14" y="22">ZHANGJIAKOU</text></g>
-      <g transform="translate(780 145)"><circle r="9"/><text x="-14" y="5" text-anchor="end">崇礼</text><text class="sub" x="-14" y="22" text-anchor="end">CHONGLI</text></g>
+      <g transform="translate(120 330)"><circle r="9"/><text x="14" y="5">{isEn ? "Beijing" : "北京"}</text><text class="sub" x="14" y="22">BEIJING</text></g>
+      <g transform="translate(300 270)"><circle r="6"/><text x="14" y="5">{isEn ? "Yanqing" : "延庆"}</text><text class="sub" x="14" y="22">YANQING</text></g>
+      <g transform="translate(510 210)"><circle r="7"/><text x="14" y="5">{isEn ? "Zhangjiakou" : "张家口"}</text><text class="sub" x="14" y="22">ZHANGJIAKOU</text></g>
+      <g transform="translate(780 145)"><circle r="9"/><text x="-14" y="5" text-anchor="end">{isEn ? "Chongli" : "崇礼"}</text><text class="sub" x="-14" y="22" text-anchor="end">CHONGLI</text></g>
     </g>
     <g class="route-caption">
       <text x="42" y="42">MOUNTAIN PASS / SKI CORRIDOR</text>
       <text x="42" y="62">SCHEMATIC / NOT FOR NAVIGATION</text>
     </g>
   </svg>
-  <MapLegend />
-  <figcaption>路线结构示意：城市节点、山口方向与雪场接驳关系。实际道路、铁路、停车和开放状态以出发前确认信息为准。</figcaption>
+  <MapLegend locale={locale} />
+  <figcaption>{isEn ? "Route structure: city nodes, mountain-pass direction and resort transfers. Check actual roads, rail, parking and opening status before departure." : "路线结构示意：城市节点、山口方向与雪场接驳关系。实际道路、铁路、停车和开放状态以出发前确认信息为准。"}</figcaption>
 </figure>

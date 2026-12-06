@@ -11,9 +11,9 @@
 
 Chongli is not a single ski resort.
 
-Yunding, Thaiwoo, Wanlong, Fulong and other areas are spread across different parts of Chongli. Hotels may be in the town at the foot of the mountains or near the resorts; the high-speed rail station to hotel, hotel to resort, and resort to resort — each leg needs to be assessed separately.
+Yunding, Thaiwoo, Wanlong, Fulong and other areas are spread across different parts of Chongli. Hotels may sit in the town at the foot of the mountains or near the resorts. That means the trip breaks into separate legs: high-speed rail station to hotel, hotel to resort, and resort to resort. Each leg needs to be assessed on its own.
 
-If you're skiing at the same resort for several days, transport is relatively simple; if the group wants to experience different resorts, or some people go to Resort A while others go to Resort B, transfers become the core of trip organization.
+If you're skiing at the same resort for several days, transport is relatively simple. If the group wants to sample different resorts, or some people go to Resort A while others go to Resort B, transfers become the core of trip organization.
 
 ## First, pin down three points
 
@@ -23,19 +23,19 @@ Before arranging Chongli transport, confirm:
 2. Which resort you'll mainly go to each day;
 3. Whether you need to transfer from one resort to another.
 
-Hotels with the same name may be in different locations; resorts also have multiple entrances. Writing only "Chongli hotel" or "Chongli resort" is not enough to arrange a vehicle.
+Hotels with the same name may be in different locations, and resorts also have multiple entrances. Writing only "Chongli hotel" or "Chongli resort" is not enough to arrange a vehicle.
 
 ## Hotel to resort
 
 Hotel shuttle buses are the most common option, but you need to confirm:
 
-- Whether reservation is required;
+- Whether a reservation is required;
 - Departure times and the last bus time;
 - Whether ski equipment is accepted;
 - How far the drop-off point is from the resort entrance;
-- Whether there are backups when full or when weather changes.
+- Whether there are backups when the bus is full or the weather turns.
 
-If the hotel shuttle schedule doesn't match your skiing plan, chartered cars or taxis can supplement. With multiple people carrying ski gear, an ordinary taxi may not have enough space.
+If the hotel shuttle schedule doesn't match your skiing plan, chartered cars or taxis can fill the gap. With multiple people carrying ski gear, an ordinary taxi may not have enough space.
 
 ## Transfers between resorts
 
@@ -50,9 +50,9 @@ If you ski half a day at each of two resorts, actual skiing time gets chopped up
 
 ## High-speed rail station transfers
 
-Transfers from Taizicheng Station and other Chongli stations to hotels and resorts need to be arranged individually based on train schedules and accommodation locations. When high-speed rail arrivals cluster, finding a car on the spot and queuing become more noticeable; with ski gear, vehicle space also needs to be confirmed in advance.
+Transfers from Taizicheng Station and other Chongli stations to hotels and resorts need to be arranged individually, based on train schedules and where you're staying. When high-speed rail arrivals cluster, finding a car on the spot and queuing become more noticeable. With ski gear, vehicle space also needs to be confirmed in advance.
 
-If the group is large with lots of ski gear, arranging a station pickup in advance is usually more reliable than finding one after arrival. For the return trip, likewise allow time from hotel/resort to the station — don't estimate based on "arriving at the station half an hour before the train."
+If the group is large and loaded with ski gear, arranging a station pickup in advance is usually more reliable than finding one after arrival. For the return trip, likewise allow time from hotel or resort to the station. Don't estimate based on "arriving at the station half an hour before the train."
 
 ## When each option fits
 
@@ -65,16 +65,16 @@ If the group is large with lots of ski gear, arranging a station pickup in advan
 
 ## Scheduling suggestions
 
-- Arrival day: prioritize station/hotel to accommodation transfers; don't schedule long-distance resort transfers the same day.
-- Ski days: confirm resort opening times and changeover time in advance; the vehicle arriving doesn't mean you can get on the lift immediately.
-- Return day: return gear and check out first, then head to the station; don't cut checkout time close to departure.
+- Arrival day: prioritize station or hotel to accommodation transfers. Don't schedule long-distance resort transfers the same day.
+- Ski days: confirm resort opening times and changeover time in advance. The vehicle arriving doesn't mean you can get on the lift immediately.
+- Return day: return gear and check out first, then head to the station. Don't cut checkout time close to departure.
 - Multiple resorts: place transfers in the middle of the day and keep a backup resort.
 
 ## FAQ
 
 ### Is there public transport between Chongli resorts?
 
-There may be area shuttles or hotel buses, but schedules, seasons and pickup points change. Don't treat it as an always-available city bus; confirm before departure.
+There may be area shuttles or hotel buses, but schedules, seasons and pickup points change. Don't treat it as an always-available city bus. Confirm before departure.
 
 ### Can a chartered car visit two resorts in one day?
 
@@ -96,7 +96,7 @@ It depends on the station, hotel and resort locations, as well as the day's road
 
 ## Worked example
 
-Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances and return-trip waiting. Listing the four variables — people, equipment, start/end points and time — usually makes the plan clearer.
+Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers. A group of 5 with camping or photography gear needs to first confirm vehicle loading, activity entrances and return-trip waiting. Listing the four variables — people, equipment, start/end points and time — usually makes the plan clearer.
 
 *The example is only to illustrate the decision structure, not an actual route or quote.*
 
@@ -106,12 +106,12 @@ Example: for the same "two days around Beijing," 2 people with light luggage can
 
 **Reasoning:**
 
-1. High-speed rail suits light luggage and fixed itineraries, but station-to-hotel and hotel-to-resort still require transfers; with lots of ski gear, transfer costs get amplified.
+1. High-speed rail suits light luggage and fixed itineraries, but station-to-hotel and hotel-to-resort still require transfers. With lots of ski gear, transfer costs get amplified.
 2. Visiting two resorts in one day looks efficient, but gear pickup and return, changeover, parking and transfers actually eat into skiing time.
 
-**Simulation:** Simulated case: 6 people, 4 sets of ski gear, two days, staying in Chongli town and planning to visit two resorts; I would prioritize comparing a full-vehicle charter rather than high-speed rail plus multiple transfers.
+**Simulation:** Simulated case: 6 people, 4 sets of ski gear, two days, staying in Chongli town and planning to visit two resorts. I would prioritize comparing a full-vehicle charter rather than high-speed rail plus multiple transfers.
 
-**Disclosure:** This is an editorial judgment based on slope time and transfer structure; resort openings, shuttle schedules and road conditions are subject to official and on-site information. This is an editorial judgment, not an official announcement, fixed quote or vehicle commitment.
+**Disclosure:** This is an editorial judgment based on slope time and transfer structure. Resort openings, shuttle schedules and road conditions are subject to official and on-site information. This is an editorial judgment, not an official announcement, fixed quote or vehicle commitment.
 
 ## External sources and verification
 

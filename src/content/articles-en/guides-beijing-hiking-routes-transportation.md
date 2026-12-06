@@ -9,11 +9,11 @@
 }
 ---
 
-The challenges of hiking around Beijing often aren't just "how long the route is" or "how much elevation gain there is," but how to connect a full day's itinerary smoothly.
+The challenges of hiking around Beijing often aren't just "how long the route is" or "how much elevation gain there is." The real difficulty is how to connect a full day's itinerary smoothly.
 
-A hiking route may enter from a valley and exit along a ridge; it may complete a loop and return to the parking point, or it may end at another village or road exit. Public transportation can get people nearby, but it may not cover the actual trailhead. Even after completing the hike successfully, the team still needs to consider how to return from the endpoint to the starting point.
+A hiking route may enter from a valley and exit along a ridge. It may complete a loop and return to the parking point, or it may end at another village or road exit. Public transportation can get people nearby, but it may not cover the actual trailhead. Even after completing the hike successfully, the team still needs to consider how to return from the endpoint to the starting point.
 
-Therefore, when planning hikes around Beijing, it's advisable to first determine the route's transportation structure, then choose the mode of travel. This article addresses route types, start-end point relationships, connections, and return arrangements to help you build a reusable method for hike transportation planning.
+So when planning hikes around Beijing, first determine the route's transportation structure, then choose the mode of travel. This article addresses route types, start-end point relationships, connections, and return arrangements. The goal is to help you build a reusable method for hike transportation planning.
 
 ## I. First Determine Which Transportation Structure the Hiking Route Belongs To
 
@@ -34,9 +34,9 @@ A loop doesn't mean transportation is necessarily simple. If the starting parkin
 
 ### 2. Out-and-Back Route: Return Along the Original Path
 
-Out-and-back routes can usually use the same start and end point, making them suitable for teams with limited transportation resources who want to reduce connection complexity.
+Out-and-back routes can usually use the same start and end point. That makes them suitable for teams with limited transportation resources who want to reduce connection complexity.
 
-When planning, pay special attention to whether the team might change the planned turnaround point due to weather, stamina, or trail conditions. If a mid-route turnaround is planned, determine an executable meeting point in advance and make sure all members understand the return method after route adjustments.
+When planning, pay special attention to whether the team might change the planned turnaround point due to weather, stamina, or trail conditions. If a mid-route turnaround is planned, determine an executable meeting point in advance. Make sure all members understand the return method after route adjustments.
 
 ### 3. Linear Traverse: Different Start and End Points
 
@@ -55,7 +55,7 @@ Linear traverses aren't necessarily harder than loops, but "how to leave the end
 
 Many hiking plans research the route first, then solve the return trip on the fly. A more reliable approach is the reverse: first determine how the team will leave after the route ends, then decide whether the route is suitable for completing that day.
 
-It's recommended to record the following information in your route planning table:
+Record the following information in your route planning table:
 
 | Item | Information to Confirm |
 |---|---|
@@ -100,7 +100,7 @@ The actual suitability of public transportation should be based on the schedules
 
 ## IV. Why Is "Start Drop-off + Endpoint Pickup" a Key Service in Hike Transportation?
 
-For routes with different start and end points, the value of transportation services isn't just taking the team from Beijing to the foot of the mountain, but making the hiking route and vehicle arrangements form a complete loop.
+For routes with different start and end points, the value of transportation services isn't just taking the team from Beijing to the foot of the mountain. It's making the hiking route and vehicle arrangements form a complete loop.
 
 A common arrangement is:
 
@@ -125,7 +125,7 @@ This type of service requires clarifying several details before booking:
 
 By the time the hike ends, the team may have already walked for several hours. Checking for vehicles, waiting for connections, or walking to find stops at that point will increase the uncertainty of the itinerary.
 
-Especially for same-day round trips from Beijing, it's recommended to clarify before departure:
+Especially for same-day round trips from Beijing, clarify the following before departure:
 
 - The latest time to end the hike;
 - The expected time range for reaching the pickup point;
@@ -152,7 +152,7 @@ Specific vehicle types should be confirmed based on actual passengers, luggage, 
 
 ## VII. A Transportation Planning Example: How Does a Team Return After Completing a Linear Hike?
 
-The following is a hypothetical scenario used to illustrate the planning method; it does not represent any real route, actual vehicle service, or fixed pricing.
+The following is a hypothetical scenario used to illustrate the planning method. It does not represent any real route, actual vehicle service, or fixed pricing.
 
 Suppose a team of 6 plans a one-day hike around Beijing. The route is expected to take about 6 hours, the start and end points are different, and the team wants to return to Beijing the same day.
 
@@ -162,25 +162,25 @@ If the team only arranges a vehicle to drop them at the start point, they still 
 
 Suitable when there are reliable public transport connections near both the start and end points, and the team can accept schedule and timing constraints.
 
-It is necessary to verify in advance the stops near the end point, actual operating schedules, last service times, and the distance from the hike exit to the stop.
+Verify in advance the stops near the end point, actual operating schedules, last service times, and the distance from the hike exit to the stop.
 
 ### Option B: Separate transport at both ends
 
 Drop-off at the start point and pickup at the end point are completed by different vehicles or different transport resources.
 
-This approach suits teams whose pickup location is farther away, whose timing is clear, and who can coordinate multiple vehicles. It is necessary to confirm timing at both ends, vehicle responsibilities, and how delays are handled.
+This approach suits teams whose pickup location is farther away, whose timing is clear, and who can coordinate multiple vehicles. Confirm timing at both ends, vehicle responsibilities, and how delays are handled.
 
 ### Option C: A vehicle with driver completes both start drop-off and end pickup
 
 The vehicle takes the team to the start point and picks them up near the end point in a pre-arranged manner.
 
-This option can reduce the steps for the team to find return transport on their own, but the service scope, waiting method, pickup location, and time adjustment rules need to be clarified. Whether the driver waits, rests nearby, or participates in the hike should all be stated when the order is confirmed.
+This option can reduce the steps for the team to find return transport on their own. However, the service scope, waiting method, pickup location, and time adjustment rules need to be clarified. Whether the driver waits, rests nearby, or participates in the hike should all be stated when the order is confirmed.
 
-Which option to choose should be based on the actual route, transport conditions, team budget, and return time, rather than assuming that chartering a vehicle is always more suitable in all cases.
+Which option to choose should be based on the actual route, transport conditions, team budget, and return time. Don't assume that chartering a vehicle is always more suitable in all cases.
 
 ## 8. Pre-departure hiking transport checklist
 
-It is recommended to reconfirm the following items the day before departure:
+Reconfirm the following items the day before departure:
 
 - [ ] Whether the route is currently open and whether there are temporary restrictions;
 - [ ] Whether the exact locations of the start and end points have been confirmed;
@@ -195,9 +195,9 @@ It is recommended to reconfirm the following items the day before departure:
 
 ## 9. Planning principles for hiking transport around Beijing
 
-A hiking route suitable for completion in one day should not only meet distance, elevation gain, and scenery requirements, but also have an executable transport plan.
+A hiking route suitable for completion in one day should not only meet distance, elevation gain, and scenery requirements. It should also have an executable transport plan.
 
-For loop routes and out-and-back routes, the focus is on confirming parking, entrances, and return time; for point-to-point traverses, the focus is on drop-off at the start and pickup at the end; for routes not covered by public transport, it is necessary to assess last-mile shuttle or other transport methods.
+For loop routes and out-and-back routes, the focus is on confirming parking, entrances, and return time. For point-to-point traverses, the focus is on drop-off at the start and pickup at the end. For routes not covered by public transport, it is necessary to assess last-mile shuttle or other transport methods.
 
 If the route's transport itself is complex, transport services can be incorporated into route design in advance, rather than looking for vehicles after the route is determined. This makes it easier to control meeting times, waiting after the hike ends, and the team's return arrangements when they are tired.
 
@@ -215,9 +215,9 @@ The above links are target URLs in the website content plan and should be aligne
 
 ## Editorial and publication verification notes
 
-This article provides a method for hiking transport planning, not a real-time access guide for specific routes. If specific hiking routes are to be added before publication, the route name, start and end points, open status, road access, parking conditions, public transport schedules, shuttle rules, and local management requirements should be verified one by one, and the verification date should be noted.
+This article provides a method for hiking transport planning, not a real-time access guide for specific routes. If specific hiking routes are to be added before publication, the route name, start and end points, open status, road access, parking conditions, public transport schedules, shuttle rules, and local management requirements should be verified one by one. Note the verification date as well.
 
-Hypothetical cases must not be written as real customer cases; vehicles must not be promised to reach all hiking end points before service capability is confirmed, and prices, waiting policies, qualifications, reviews, or safety guarantees must not be fabricated.
+Hypothetical cases must not be written as real customer cases. Vehicles must not be promised to reach all hiking end points before service capability is confirmed. Prices, waiting policies, qualifications, reviews, or safety guarantees must not be fabricated.
 
 ![Schematic of transport structure in Beijing outdoor areas](/maps/beijing.svg)
 
@@ -229,7 +229,7 @@ Hypothetical cases must not be written as real customer cases; vehicles must not
 
 ## Example walkthrough
 
-Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local shuttle; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables of people, gear, start and end points, and time usually makes the plan clearer.
+Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local shuttle. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables of people, gear, start and end points, and time usually makes the plan clearer.
 
 *The example is only used to illustrate the decision structure and does not represent an actual route or quote.*
 
@@ -237,15 +237,15 @@ Example: For the same "two days around Beijing," 2 people with light packs can p
 
 ### What is the transport difference between a loop and a traverse?
 
-A loop can be arranged around one parking point for waiting; a traverse requires drop-off at the start and pickup at the end, which are two locations.
+A loop can be arranged around one parking point for waiting. A traverse requires drop-off at the start and pickup at the end, which are two locations.
 
 ### Can public transport reach the start point?
 
-It may reach nearby villages or scenic areas, but not necessarily the actual entrance; the last segment still needs to be calculated separately.
+It may reach nearby villages or scenic areas, but not necessarily the actual entrance. The last segment still needs to be calculated separately.
 
 ### How should end-point pickup be arranged?
 
-Determine the end-point location, estimated time, and backup point, and confirm whether the vehicle can legally reach, park, and wait.
+Determine the end-point location, estimated time, and backup point. Confirm whether the vehicle can legally reach, park, and wait.
 
 ## The Author's Take
 
@@ -256,7 +256,7 @@ Determine the end-point location, estimated time, and backup point, and confirm 
 1. A loop can be arranged around one parking point; a point-to-point route requires two locations and a clear waiting window.
 2. Public transport reaching a village does not mean it reaches the mountain pass; the last segment is often where the transport cost lies.
 
-**Simulation:** Simulated case: 5 people hike a point-to-point route entering at point A and exiting at point B; I would prioritize the budget for "end-point pickup" rather than only buying one segment of start-point drop-off.
+**Simulation:** Simulated case: 5 people hike a point-to-point route entering at point A and exiting at point B. I would prioritize the budget for "end-point pickup" rather than only buying one segment of start-point drop-off.
 
 **Disclosure:** This is an editorial judgment based on route structure; entrances, parking, and road conditions need to be verified according to same-day information. This is editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
 

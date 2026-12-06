@@ -11,7 +11,7 @@
 
 The most common misjudgment in outdoor transport is choosing a vehicle by headcount while forgetting the gear.
 
-Five people fitting in the car doesn't mean five sets of ski gear, four tents, or three bicycles will fit too. The volume, weight, shape, and moisture sensitivity of your gear all affect the vehicle type and loading method.
+Five people fitting in the car doesn't mean five sets of ski gear, four tents, or three bicycles will fit too. The volume, weight, shape, and moisture sensitivity of your gear all affect the vehicle type and loading method. A sedan that seats five comfortably can become unusable the moment you add a single ski bag, and a van with generous seating may still lack the height for a loaded bike. Treat the passenger count as only the starting point, then work outward from the gear.
 
 ## List Your Gear First, Then Choose the Vehicle
 
@@ -24,19 +24,19 @@ Don't just say "some luggage." Sort your gear into four categories:
 | Bicycles | Road bikes, mountain bikes | Disassembly, securing, scratches |
 | Photography | Camera bags, tripods, lighting | Shock, moisture, keep with you |
 
-Write down quantities, dimensions, and whether items fold, so vehicle arrangements have a basis.
+Write down quantities, dimensions, and whether items fold, so vehicle arrangements have a basis. Note the longest single item, not just the total count. One 190 cm ski bag can rule out more vehicles than four duffel bags combined. Also flag anything that cannot be stacked, such as a hard camera case or a cooler, because those items consume floor space rather than vertical space.
 
 ## Ski Gear Transport
 
-Skis usually exceed the length of standard luggage, and ski boots are heavy and take up space. Confirm whether the trunk can hold them flat, whether a roof rack is needed, and how wet gear will be kept separate from regular luggage.
+Skis usually exceed the length of standard luggage, and ski boots are heavy and take up space. Confirm whether the trunk can hold them flat, whether a roof rack is needed, and how wet gear will be kept separate from regular luggage. A trunk that holds skis diagonally may leave no room for the boot bags, so measure the cargo area before you commit.
 
-For group ski gear, it's best to separate ski bags and boot bags in advance to reduce on-site repacking.
+For group ski gear, it's best to separate ski bags and boot bags in advance to reduce on-site repacking. Label each bag by owner. When four people load in the dark before a dawn start, labeled bags move faster and get lost less often. Plan a waterproof layer, such as a tarp or liner, for the return trip when gear is wet.
 
 ## Camping Gear
 
-Tents, tarps, tables, chairs, and stoves are bulky and may still exceed estimates after packing. Specify whether there are large items, whether anything has odors or liquids, and whether gear needs to be transported inside the campsite.
+Tents, tarps, tables, chairs, and stoves are bulky and may still exceed estimates after packing. Specify whether there are large items, whether anything has odors or liquids, and whether gear needs to be transported inside the campsite. Fuel canisters and liquid stove fuel often carry transport restrictions, so check the rules for your vehicle type and route before departure.
 
-Campsite roads may not be suitable for large vehicles. Confirm in advance how far the vehicle can go and how far the gear must be carried.
+Campsite roads may not be suitable for large vehicles. Confirm in advance how far the vehicle can go and how far the gear must be carried. A 200-meter carry is a minor inconvenience; a one-kilometer carry over uneven ground changes the whole packing plan. If the last stretch is on foot, pack in stages or bring a folding cart.
 
 ## Bicycle Transport
 
@@ -48,13 +48,13 @@ Bicycles usually require removing the front wheel or using a dedicated rack. Con
 - Whether the vehicle has mounting points;
 - Whether bicycles are allowed at the destination.
 
-Don't assume a standard trunk can casually hold multiple bicycles.
+Don't assume a standard trunk can casually hold multiple bicycles. Two bikes may fit with wheels removed and frames wrapped; four usually require a rack or a van. Bring padding for contact points, and check whether the destination restricts bikes on trails, paths, or public transport connections.
 
 ## Photography Equipment
 
-Camera bags, tripods, and lighting equipment are vulnerable to vibration, moisture, and heat. Equipment should be placed in stable positions first, not piled in aisles or on passengers' laps.
+Camera bags, tripods, and lighting equipment are vulnerable to vibration, moisture, and heat. Equipment should be placed in stable positions first, not piled in aisles or on passengers' laps. Heat matters as much as shock: a camera left in a closed trunk on a sunny day can suffer damage that shows up only later.
 
-If the itinerary includes sunrise, sunset, or multiple shooting locations, vehicle waiting time and the number of loading/unloading cycles must also factor into the transport plan.
+If the itinerary includes sunrise, sunset, or multiple shooting locations, vehicle waiting time and the number of loading/unloading cycles must also factor into the transport plan. Each stop adds handling time and risk. A photographer who unloads gear six times in a day needs a vehicle where the bags stay accessible, not buried under camping equipment.
 
 ## Vehicle Selection
 
@@ -92,7 +92,6 @@ Usually yes, but gear shape matters too. Several small items may affect loading 
 ### Can gear be added at the last minute?
 
 It depends on the day's vehicle space and other passengers' luggage. Stating it in advance is more reliable than adding on the fly.
-
 
 ## Example Walkthrough
 

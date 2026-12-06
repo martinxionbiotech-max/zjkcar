@@ -29,7 +29,7 @@ We provide private car-with-driver transport services in Beijing and the surroun
 - Weekend and multi-day ski charters.
 - Travel for families, friends, and small ski groups.
 
-The specific vehicle, service scope, road conditions, costs, and timing need to be confirmed based on the actual itinerary.
+The specific vehicle, service scope, road conditions, costs, and timing depend on your actual itinerary and will be confirmed with you before booking.
 
 [Inquire about ski charter services](/en/contact/)
 
@@ -57,7 +57,7 @@ A full ski trip may include:
 
 If multiple people bring their own boards and boots, the vehicle needs not only enough seats but also enough luggage space.
 
-By arranging the vehicle in advance, you can confirm the amount of equipment and how it will be loaded before departure, avoiding the problem of discovering insufficient space on the day you leave.
+By arranging the vehicle in advance, you can confirm the amount of equipment and how it will be loaded before departure. That way you avoid discovering on the morning you leave that there simply isn't room for everything.
 
 ### 2. Group travel is easier to arrange with unified transport
 
@@ -131,7 +131,7 @@ This may involve:
 - Transport between different ski resorts.
 - Fixed transfers during multi-day skiing.
 
-Whether full-day waiting, scheduled transfers, or segmented transfers are needed should be stated when requesting a quote.
+Whether you need full-day waiting, scheduled transfers, or segmented transfers should be stated when requesting a quote.
 
 ### 4. Multi-day ski charters in Chongli
 
@@ -156,7 +156,7 @@ If the vehicle lacks space, even if passengers can sit down, it may still be imp
 
 ### 1. Count the number of skis in advance
 
-When requesting a quote, it is recommended to provide:
+When requesting a quote, please provide:
 
 - Number of snowboards.
 - Number of skis.

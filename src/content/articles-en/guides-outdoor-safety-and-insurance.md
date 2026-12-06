@@ -22,7 +22,11 @@ Confirm team members' experience and gear
 Arrange retreat and contact methods
 ```
 
-Route difficulty, mobile signal, supply points, and the latest turnaround time should be written down clearly before departure. The driver and the trip leader should be separate roles: the driver is responsible for the vehicle, and the trip leader is responsible for the group.
+Write down the route difficulty, mobile signal coverage, supply points, and the latest turnaround time clearly before departure. The driver and the trip leader should be separate roles: the driver is responsible for the vehicle, and the trip leader is responsible for the group.
+
+This split matters more than it sounds. When one person is both driving and making call-the-turn decisions, the group loses its independent check on conditions. The trip leader should be the one watching pace, morale, and weather, and the driver should be the one watching road closures, parking rules, and fuel. Before the trip, both should exchange phone numbers and agree on a check-in schedule, not just a pickup time. A simple plan works well: the leader texts the driver at the trailhead, at the turnaround point, and one hour before the expected pickup. If any of those messages don't arrive, the driver knows to start asking questions rather than waiting in silence.
+
+It also helps to leave a copy of the plan with someone who is not on the trip. That person should have the route, the vehicle's plate number and driver contact, the expected return time, and the number to call if the group is overdue. This is basic trip planning, and it costs nothing.
 
 ## What a Vehicle Can Do
 
@@ -40,6 +44,8 @@ A vehicle cannot:
 - Guarantee that there will be signal at the endpoint;
 - Take on risks beyond the plan on behalf of the group.
 
+The withdrawal option is the most underused benefit on that list. Many groups treat the vehicle as a reward waiting at the end, when it is really an exit door. If the weather turns, if someone twists an ankle, or if the group is moving far slower than planned, having a driver who can meet you at a lower trailhead is worth more than any shortcut on the map. Agree in advance on one or two alternate pickup points, and make sure the driver knows how to reach them.
+
 ## What to Look for in Insurance
 
 Insurance is not just "buy a policy and you're done." You need to check clearly:
@@ -56,13 +62,19 @@ Exclusions
 
 Different products have different coverage conditions for hiking, mountaineering, skiing, self-driving, and trail running. Before departure, save the policy, emergency contact information, and rescue phone numbers, and inform your companions.
 
+Read the exclusions section first, not the headline coverage number. The most common surprises are activities listed as excluded (via ferrata, scrambling, off-trail travel), altitude caps that sit just below your route's high point, and rescue coverage that applies only when a local authority initiates the operation. Check whether the policy requires you to call a specific assistance line before seeking treatment; skipping that call is a frequent reason claims get denied. If the policy covers medical evacuation, note whether it covers transport from the trail itself or only from a hospital. Keep a screenshot of the policy number and the 24-hour assistance line on your phone, and give a paper copy to the trip leader in case phones die.
+
 ## Weather and Retreat
 
 Mountain weather changes quickly. In strong winds, heavy rain, lightning, snowfall, or reduced visibility, there should be clear conditions for turning back or canceling. Do not force yourself to continue just because the vehicle has already arrived and costs have already been incurred.
 
+Set the turnaround time before you start walking, and write it where everyone can see it. A turnaround time is not a suggestion; it is the point at which the group turns around no matter how close the summit looks. Pair it with a weather trigger: if thunder is heard, if visibility drops below a set distance, or if wind makes standing unstable, the group stops and reassesses. Deciding these rules on the trail, when everyone is tired and invested, is much harder than deciding them at the trailhead.
+
 ## Example Scenario
 
 Example: 6 people plan a one-day hike, with a vehicle picking them up at the endpoint. The weather deteriorates in the afternoon, and the group is two hours behind schedule. At this point, priority should be given to contacting the driver to explain the delay, confirming the waiting window at the endpoint, and assessing whether to turn back; do not speed up the descent just to catch the vehicle.
+
+Speeding up on a wet descent to save the driver a wait is how minor delays turn into injuries. The driver's time is recoverable; a fall on slick rock is not. If contact can't be made, the group should default to the safer option: slow down, stay together, and use the alternate pickup point if one was agreed.
 
 ## The Author's Take
 
