@@ -93,10 +93,14 @@ You can complete one key direction, but it's not recommended to cram Yungang, th
 
 *Schematic diagram, not a navigation map; for actual routes, refer to information confirmed before departure.*
 
+*Distance reference: Beijing–Datong approx. 340–350 km; Datong–Yungang 15–20 km; Datong–Hunyuan 60–70 km.*
+
 
 ![Schematic of Datong Old Town, Yungang, Hanging Temple and Mount Hengshan](/maps/datong-sites.svg)
 
 *Schematic diagram, not a navigation map.*
+
+*Distance reference: Datong Old City–Yungang 15–20 km; Old City–Hanging Temple/Hengshan 60–70 km.*
 
 
 ## Example Walkthrough

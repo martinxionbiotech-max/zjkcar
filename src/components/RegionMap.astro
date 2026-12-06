@@ -39,7 +39,7 @@ const isEn = locale === "en";
       <text x="42" y="62">TRANSPORT STRUCTURE / NOT TO SCALE</text>
     </g>
   </svg>
-  <figcaption>{isEn ? "Schematic transport structure: Beijing to Zhangjiakou, Chongli and Bashang to the northwest, and Datong to the west. Check actual roads, access and weather before departure." : "示意性交通结构：北京出发，向西北连接张家口、崇礼与坝上，向西连接大同。实际路线、道路和景区开放状态以出发前确认信息为准。"}</figcaption>
+  <figcaption>{isEn ? "Schematic transport structure: Beijing to Zhangjiakou, Chongli and Bashang to the northwest, and Datong to the west. Approx. road distance: Beijing–Zhangjiakou 200 km, Beijing–Chongli 220–240 km, Beijing–Datong 340–350 km. Check actual roads, access and weather before departure." : "示意性交通结构：北京出发，向西北连接张家口、崇礼与坝上，向西连接大同。参考道路距离：北京—张家口约 200 km，北京—崇礼约 220–240 km，北京—大同约 340–350 km。实际路线、道路和景区开放状态以出发前确认信息为准。"}</figcaption>
 </figure>
 
 <style>
@@ -53,5 +53,5 @@ const isEn = locale === "en";
   .nodes text.sub { font-family: var(--mono); font-size: 7px; letter-spacing: .08em; fill: var(--muted); font-weight: 400; }
   .labels text { font-family: var(--mono); font-size: 7px; letter-spacing: .1em; fill: var(--muted); }
   figcaption { padding: .85rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; line-height: 1.6; }
-  .compact svg { max-height: 360px; }
+  .compact svg { max-height: 520px; }
 </style>

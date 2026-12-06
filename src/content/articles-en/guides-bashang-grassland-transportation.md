@@ -107,6 +107,8 @@ You need to check the weather, roads and scenic-area status, not just "whether t
 
 *Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
 
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 ## Example walkthrough
 
 Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances and return waiting. Listing the four variables—people, equipment, start/end points and time—usually makes the plan clearer.

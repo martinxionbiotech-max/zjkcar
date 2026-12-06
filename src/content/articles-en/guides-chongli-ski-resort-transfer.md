@@ -93,6 +93,8 @@ It depends on the station, hotel and resort locations, as well as the day's road
 
 *Schematic diagram, not a navigation map.*
 
+*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
+
 
 ## Worked example
 

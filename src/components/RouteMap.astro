@@ -8,7 +8,7 @@ const isEn = locale === "en";
 <figure class="route-map">
   <div class="route-map-head">
     <span class="kicker">Route anatomy / 01</span>
-    <strong>{isEn ? "Beijing → Zhangjiakou → Chongli" : "北京 → 张家口 → 崇礼"}</strong>
+    <strong>{isEn ? "Beijing → Zhangjiakou → Chongli · approx. 220–240 km" : "北京 → 张家口 → 崇礼 · 约 220–240 km"}</strong>
   </div>
   <svg viewBox="0 0 900 460" role="img" aria-labelledby="route-map-title route-map-desc">
     <title id="route-map-title">{isEn ? "Beijing to Chongli route structure" : "北京到崇礼路线结构示意"}</title>
@@ -34,5 +34,5 @@ const isEn = locale === "en";
     </g>
   </svg>
   <MapLegend locale={locale} />
-  <figcaption>{isEn ? "Route structure: city nodes, mountain-pass direction and resort transfers. Check actual roads, rail, parking and opening status before departure." : "路线结构示意：城市节点、山口方向与雪场接驳关系。实际道路、铁路、停车和开放状态以出发前确认信息为准。"}</figcaption>
+  <figcaption>{isEn ? "Route structure: city nodes, mountain-pass direction and resort transfers. Approx. road distance: Beijing–Chongli 220–240 km; local resort transfers 5–20 km. Check actual roads, rail, parking and opening status before departure." : "路线结构示意：城市节点、山口方向与雪场接驳关系。参考道路距离：北京—崇礼约 220–240 km；雪场之间接驳约 5–20 km。实际道路、铁路、停车和开放状态以出发前确认信息为准。"}</figcaption>
 </figure>

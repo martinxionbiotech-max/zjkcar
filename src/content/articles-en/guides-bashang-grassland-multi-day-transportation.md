@@ -92,6 +92,8 @@ Confirm in advance during peak season, weekends and the photography season. The 
 
 *Schematic diagram, not a navigation map.*
 
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 
 ## Example walkthrough
 

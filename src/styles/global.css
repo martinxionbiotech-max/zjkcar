@@ -167,6 +167,21 @@ p { margin: 0 0 1.15rem; }
 .prose th, .prose td { border: 1px solid var(--line); padding: .65rem .7rem; text-align: left; }
 .prose th { background: var(--paper-2); }
 .prose img { border: 1px solid var(--line); }
+.prose img[src*="/maps/"] {
+  display: block;
+  width: calc(100% + 8rem);
+  max-width: min(1080px, calc(100vw - 2rem));
+  margin: 2.2rem 0 .75rem -4rem;
+  background: var(--paper-2);
+}
+.prose img[src*="/maps/"] + em {
+  display: block;
+  margin: 0 0 2rem -4rem;
+  max-width: calc(100% + 8rem);
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1.6;
+}
 .prose a { text-decoration-color: var(--trail); }
 .aside-card { position: sticky; top: 105px; border-top: 3px solid var(--trail); background: var(--surface); border-inline: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 1.2rem; }
 .aside-card h2 { font-size: 1.25rem; margin-top: 0; }
@@ -432,3 +447,15 @@ p { margin: 0 0 1.15rem; }
   text-decoration: none;
 }
 .lang-switch:hover { border-color: var(--forest); color: var(--forest); }
+
+@media (max-width: 1100px) {
+  .prose img[src*="/maps/"] {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .prose img[src*="/maps/"] + em {
+    max-width: 100%;
+    margin-left: 0;
+  }
+}

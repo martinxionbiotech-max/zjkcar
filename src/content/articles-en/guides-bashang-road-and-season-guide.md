@@ -77,6 +77,8 @@ Example: 5 people in winter want to do a same-day round trip from Beijing to Gra
 
 *Schematic diagram, not a navigation map.*
 
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 ## FAQ
 
 ### Can Grassland Sky Road be driven in winter?

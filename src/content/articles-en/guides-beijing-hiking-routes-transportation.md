@@ -223,9 +223,13 @@ Hypothetical cases must not be written as real customer cases. Vehicles must not
 
 *Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
 
+*Distance reference: Beijing urban area–trailheads approx. 50–120 km, depending on the district and entrance.*
+
 ![Schematic of major outdoor areas and entrance directions in Beijing](/maps/beijing-trailheads.svg)
 
 *Schematic diagram, not a navigation map.*
+
+*Distance reference: Beijing urban area–entrances approx. 50–120 km, depending on the district and entrance.*
 
 ## Example walkthrough
 

@@ -111,6 +111,8 @@ Example: A team of 6 with 4 sets of their own gear, staying in Chongli town, wan
 
 *Illustrative diagram, not a navigation map.*
 
+*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
+
 ## FAQ
 
 ### First time in Chongli—which resort should I choose?

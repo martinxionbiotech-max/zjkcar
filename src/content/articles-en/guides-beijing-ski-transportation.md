@@ -116,6 +116,8 @@ Most hotels provide a storage area or have related arrangements, but policies di
 
 *Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
 
+*Distance reference: Beijing–Chongli approx. 220–240 km; Beijing–Zhangjiakou approx. 200 km; Taizicheng station–resorts 5–20 km.*
+
 
 ## Example walkthrough
 
