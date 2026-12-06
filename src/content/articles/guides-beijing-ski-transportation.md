@@ -142,6 +142,8 @@ date: '2026-12-05'
 - [北京市文化和旅游局](https://whlyj.beijing.gov.cn/)
 - [中国铁路 12306](https://www.12306.cn/index/)
 
+- [崇礼雪场怎么选：云顶、太舞、万龙、富龙与翠云山](/guides/chongli-ski-resorts-comparison/)
+
 ## 相关路线与服务
 
 - [北京至崇礼滑雪交通指南](/routes/beijing-to-chongli-skiing/)
