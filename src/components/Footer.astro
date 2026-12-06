@@ -15,7 +15,7 @@ const prefix = isEn ? "/en" : "";
       <p>{isEn ? "Driver-assisted transport planning for outdoor trips around Beijing, Zhangjiakou, Chongli, Bashang and Datong." : "北京、张家口、崇礼、坝上、大同及周边户外旅行的带司机交通规划。"}</p>
       <p class="footer-operator">{isEn ? `Operated by ${entity.legalNameEn}` : `由 ${entity.legalName} 运营`}</p>
       <p class="footer-contact">
-        <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}{isEn ? " (Manager Lan)" : "（兰经理）"}</a><br />
+        <a href={`tel:${entity.telephone}`}>{isEn ? `${entity.telephoneDisplay} (Manager Lan)` : entity.telephoneDisplayZh}</a><br />
         <a href={`mailto:${entity.email}`}>{entity.email}</a>
       </p>
       <p class="footer-note">{isEn ? entity.addressDisplayEn : entity.addressDisplay}</p>

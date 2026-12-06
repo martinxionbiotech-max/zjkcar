@@ -7,6 +7,7 @@ export const entity = {
   url: "https://zjktravel.com/",
   telephone: "+86-15324337506",
   telephoneDisplay: "+86 153-2433-7506",
+  telephoneDisplayZh: "电话 (微信）： 153 2433 7506",
   email: "info@zjktravel.com",
   description:
     "专注张家口短期周边游、研学游、团建拓展24年，自有12辆大巴车队，98.6%客户满意率，价格透明无购物套路，可开正规发票。河北省文旅厅备案旅行社。",

@@ -45,7 +45,7 @@ const canonical = isEn ? `/en/${slug}/` : `/${slug}/`;
           <strong>{isEn ? "Operator" : "运营主体"}：</strong>
           {isEn ? entity.legalNameEn : entity.legalName}<br />
           {isEn ? entity.addressDisplayEn : entity.addressDisplay}<br />
-          <a href={`tel:${entity.telephone}`}>{entity.telephoneDisplay}</a> · <a href={`mailto:${entity.email}`}>{entity.email}</a>
+          <a href={`tel:${entity.telephone}`}>{isEn ? entity.telephoneDisplay : entity.telephoneDisplayZh}</a> · <a href={`mailto:${entity.email}`}>{entity.email}</a>
         </div>
       </div>
     </div>

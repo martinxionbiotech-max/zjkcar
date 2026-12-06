@@ -14,7 +14,7 @@ export type LegalDoc = {
 
 const updated = "2026-12-06";
 
-const contactZh = "如对本页有疑问，请通过 info@zjktravel.com 或 +86 153 2433 7506 联系我们。";
+const contactZh = "如对本页有疑问，请通过 info@zjktravel.com 或电话 (微信）： 153 2433 7506 联系我们。";
 
 const contactEn = "If you have questions about this page, contact us at info@zjktravel.com or +86 153 2433 7506.";
 
