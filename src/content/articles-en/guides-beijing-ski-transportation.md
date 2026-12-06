@@ -9,6 +9,12 @@
 }
 ---
 
+![Schematic of Beijing to Chongli ski transport structure](/maps/chongli.svg)
+
+*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
+
+*Distance reference: Beijing–Chongli approx. 220–240 km; Beijing–Zhangjiakou approx. 200 km; Taizicheng station–resorts 5–20 km.*
+
 The biggest difference between ski transport and an ordinary weekend trip is that "people" and "gear" move at the same time.
 
 For Beijing to Chongli, two people with two sets of ski gear, a family with three sets, and a ten-person team with rented equipment are not suited to the same transport. Whether the hotel is in Chongli town, Genting, Thaiwoo, Wanlong or Fulong, and whether you need to transfer between resorts, also changes vehicle waiting and shuttle arrangements.
@@ -110,13 +116,6 @@ Yes, but it is not advisable to pack the skiing time too full. Transfers, loadin
 ### Can ski gear be left at the hotel?
 
 Most hotels provide a storage area or have related arrangements, but policies differ. Confirm directly before booking, and do not assume all hotels allow wet ski gear in the room.
-
-
-![Schematic of Beijing to Chongli ski transport structure](/maps/chongli.svg)
-
-*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
-
-*Distance reference: Beijing–Chongli approx. 220–240 km; Beijing–Zhangjiakou approx. 200 km; Taizicheng station–resorts 5–20 km.*
 
 
 ## Scenario

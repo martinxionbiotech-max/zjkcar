@@ -9,6 +9,12 @@
 }
 ---
 
+![Map of main areas of Bashang Grassland](/maps/bashang-points.svg)
+
+*Schematic diagram, not a navigation map.*
+
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 For multi-day itineraries on the Bashang Grassland, the hard part usually isn't getting there on day one. It's deciding where to set out from on day two, and whether to change accommodation again on day three.
 
 Zhangbei, Guyuan and Fengning lie in different directions. Cramming all three into three days may look manageable on a map, but in practice it means a lot of time spent on transfers, loading and unloading luggage, and finding accommodation. The core of multi-day transport is to cut pointless movement, not to stuff more place names into the itinerary.
@@ -86,13 +92,6 @@ It can be discussed, but the driver's schedule, roads and meeting point must be 
 ### Do I need to book Bashang accommodation in advance?
 
 Confirm in advance during peak season, weekends and the photography season. The location of accommodation directly affects the next day's transport structure.
-
-
-![Map of main areas of Bashang Grassland](/maps/bashang-points.svg)
-
-*Schematic diagram, not a navigation map.*
-
-*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
 
 
 ## Scenario

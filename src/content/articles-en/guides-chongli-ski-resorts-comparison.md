@@ -9,6 +9,12 @@
 }
 ---
 
+![Chongli resorts and high-speed rail station shuttle diagram](/maps/chongli-resorts.svg)
+
+*Illustrative diagram, not a navigation map.*
+
+*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
+
 Choosing a Chongli ski resort shouldn't start with "which one ranks highest."
 
 For most skiers coming from Beijing, what really determines the experience is: where you stay, whether you bring your own gear, the level of the people you're traveling with, how many days you plan to ski, and whether you're willing to switch resorts every day. A resort's fame only answers "where do I want to go." It doesn't answer "how do I get there, where do I stay, and will the skiing flow smoothly."
@@ -105,12 +111,6 @@ Example: A team of 6 with 4 sets of their own gear, staying in Chongli town, wan
 **Simulation:** 6 people, 4 sets of gear, two days, staying in Chongli town, planning to ski two resorts. I would prioritize comparing a full-vehicle charter and schedule the second-day resort switch at midday. If there are children or beginners in the group, I would switch to one main resort for two days to reduce changing and waiting.
 
 **Disclosure:** This is an editorial judgment based on accommodation, transport, and group structure. It is not an official resort ranking, fixed ticket price, or vehicle commitment. Resort openings, trails, rentals, and shuttles are subject to official and on-site information.
-
-![Chongli resorts and high-speed rail station shuttle diagram](/maps/chongli-resorts.svg)
-
-*Illustrative diagram, not a navigation map.*
-
-*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
 
 ## FAQ
 

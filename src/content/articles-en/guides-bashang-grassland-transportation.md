@@ -9,6 +9,12 @@
 }
 ---
 
+![Bashang Grassland transport structure diagram](/maps/bashang.svg)
+
+*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
+
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 Bashang Grassland is not a single destination.
 
 Zhangbei, Guyuan, Fengning and the Grassland Sky Road sit in different directions from Beijing. Each has its own entrances, roads, lodging and return times. Searching only for "Beijing to Bashang" easily blurs together a three-hour drive, a five-hour drive and a multi-day cross-region trip.
@@ -102,12 +108,6 @@ If you change lodging, cross regions, carry photography equipment or travel with
 ### Can you go to Bashang in winter?
 
 You need to check the weather, roads and scenic-area status, not just "whether there is snow." Winter driving is riskier. Confirm the vehicle, tires and alternative routes.
-
-![Bashang Grassland transport structure diagram](/maps/bashang.svg)
-
-*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
-
-*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
 
 ## Scenario
 Example: for the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances and return waiting. Listing the four variables—people, equipment, start/end points and time—usually makes the plan clearer.

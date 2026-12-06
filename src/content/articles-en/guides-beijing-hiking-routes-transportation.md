@@ -9,6 +9,18 @@
 }
 ---
 
+![Schematic of transport structure in Beijing outdoor areas](/maps/beijing.svg)
+
+*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
+
+*Distance reference: Beijing urban area–trailheads approx. 50–120 km, depending on the district and entrance.*
+
+![Schematic of major outdoor areas and entrance directions in Beijing](/maps/beijing-trailheads.svg)
+
+*Schematic diagram, not a navigation map.*
+
+*Distance reference: Beijing urban area–entrances approx. 50–120 km, depending on the district and entrance.*
+
 The challenges of hiking around Beijing often aren't just "how long the route is" or "how much elevation gain there is." The real difficulty is how to connect a full day's itinerary smoothly.
 
 A hiking route may enter from a valley and exit along a ridge. It may complete a loop and return to the parking point, or it may end at another village or road exit. Public transportation can get people nearby, but it may not cover the actual trailhead. Even after completing the hike successfully, the team still needs to consider how to return from the endpoint to the starting point.
@@ -218,18 +230,6 @@ The above links are target URLs in the website content plan and should be aligne
 This article provides a method for hiking transport planning, not a real-time access guide for specific routes. If specific hiking routes are to be added before publication, the route name, start and end points, open status, road access, parking conditions, public transport schedules, shuttle rules, and local management requirements should be verified one by one. Note the verification date as well.
 
 Hypothetical cases must not be written as real customer cases. Vehicles must not be promised to reach all hiking end points before service capability is confirmed. Prices, waiting policies, qualifications, reviews, or safety guarantees must not be fabricated.
-
-![Schematic of transport structure in Beijing outdoor areas](/maps/beijing.svg)
-
-*Schematic diagram, not a navigation map; actual routes are subject to information confirmed before departure.*
-
-*Distance reference: Beijing urban area–trailheads approx. 50–120 km, depending on the district and entrance.*
-
-![Schematic of major outdoor areas and entrance directions in Beijing](/maps/beijing-trailheads.svg)
-
-*Schematic diagram, not a navigation map.*
-
-*Distance reference: Beijing urban area–entrances approx. 50–120 km, depending on the district and entrance.*
 
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local shuttle. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables of people, gear, start and end points, and time usually makes the plan clearer.

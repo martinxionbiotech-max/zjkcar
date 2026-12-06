@@ -9,6 +9,18 @@
 }
 ---
 
+![Schematic of transport structure around Datong](/maps/datong.svg)
+
+*Schematic diagram, not a navigation map; for actual routes, refer to information confirmed before departure.*
+
+*Distance reference: Beijing–Datong approx. 340–350 km; Datong–Yungang 15–20 km; Datong–Hunyuan 60–70 km.*
+
+![Schematic of Datong Old Town, Yungang, Hanging Temple and Mount Hengshan](/maps/datong-sites.svg)
+
+*Schematic diagram, not a navigation map.*
+
+*Distance reference: Datong Old City–Yungang 15–20 km; Old City–Hanging Temple/Hengshan 60–70 km.*
+
 Datong isn't a single-point city.
 
 The old town sits in the urban area, the Yungang Grottoes are west of the city, and the Hanging Temple and Mount Hengshan lie in the Hunyuan direction. All three look like "around Datong" on a map, but their transport structures are completely different. If you cram the old town, Yungang, the Hanging Temple and Mount Hengshan into one day, most of your time will go to the car and to queues.
@@ -87,20 +99,6 @@ Not necessarily for activities in the urban area. You can take a taxi or bus to 
 ### Is two days enough from Beijing to Datong?
 
 You can complete one key direction, but it's not recommended to cram Yungang, the Hanging Temple, Mount Hengshan and the old town all in. Two days and one night is better for choosing one of two options.
-
-
-![Schematic of transport structure around Datong](/maps/datong.svg)
-
-*Schematic diagram, not a navigation map; for actual routes, refer to information confirmed before departure.*
-
-*Distance reference: Beijing–Datong approx. 340–350 km; Datong–Yungang 15–20 km; Datong–Hunyuan 60–70 km.*
-
-
-![Schematic of Datong Old Town, Yungang, Hanging Temple and Mount Hengshan](/maps/datong-sites.svg)
-
-*Schematic diagram, not a navigation map.*
-
-*Distance reference: Datong Old City–Yungang 15–20 km; Old City–Hanging Temple/Hengshan 60–70 km.*
 
 
 ## Scenario

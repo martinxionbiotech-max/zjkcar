@@ -9,6 +9,12 @@
 }
 ---
 
+![Map of main areas of Bashang Grassland](/maps/bashang-points.svg)
+
+*Schematic diagram, not a navigation map.*
+
+*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
+
 Bashang Grassland is not a year-round, one-size-fits-all travel product.
 
 The same Zhangbei, Guyuan, or Fengning can differ in road conditions, open areas, accommodation availability, and arrangeable activities across summer, autumn, after snowfall, and winter. Treating "Bashang" as a fixed destination makes it easy to plan an itinerary in the wrong season that looks reasonable but is actually unworkable.
@@ -71,12 +77,6 @@ Example: 5 people in winter want to do a same-day round trip from Beijing to Gra
 **Simulation:** 4 people, two days and one night, main Zhangbei area; I would put the accommodation near the activity area, arrange only one direction on the first day, and on the second day decide based on roads and weather whether to add an adjacent spot—rather than pre-filling Zhangbei, Guyuan, and Fengning.
 
 **Disclosure:** This is an editorial judgment based on season and road structure, not an official road closure notice or a fixed itinerary. Local traffic, scenic area, and accommodation information must be verified before departure.
-
-![Map of main areas of Bashang Grassland](/maps/bashang-points.svg)
-
-*Schematic diagram, not a navigation map.*
-
-*Distance reference: Beijing–Zhangbei approx. 230–250 km; Zhangbei–Guyuan/Fengning approx. 100–150 km.*
 
 ## FAQ
 

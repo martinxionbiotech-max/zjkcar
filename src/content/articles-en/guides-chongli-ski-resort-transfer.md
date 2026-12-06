@@ -9,6 +9,12 @@
 }
 ---
 
+![Chongli resorts and high-speed rail station transfer diagram](/maps/chongli-resorts.svg)
+
+*Schematic diagram, not a navigation map.*
+
+*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
+
 Chongli is not a single ski resort.
 
 Yunding, Thaiwoo, Wanlong, Fulong and other areas are spread across different parts of Chongli. Hotels may sit in the town at the foot of the mountains or near the resorts. That means the trip breaks into separate legs: high-speed rail station to hotel, hotel to resort, and resort to resort. Each leg needs to be assessed on its own.
@@ -87,13 +93,6 @@ It can be discussed, but it depends on the vehicle, parking location and storage
 ### How long does it take from the high-speed rail station to the resorts?
 
 It depends on the station, hotel and resort locations, as well as the day's road and transfer conditions. No single fixed number of minutes covers all combinations.
-
-
-![Chongli resorts and high-speed rail station transfer diagram](/maps/chongli-resorts.svg)
-
-*Schematic diagram, not a navigation map.*
-
-*Distance reference: Taizicheng station–main resorts approx. 5–20 km; resort-to-resort transfers 5–20 km.*
 
 
 ## Worked example
