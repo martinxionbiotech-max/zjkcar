@@ -9,6 +9,10 @@
 }
 ---
 
+![Winter hiking turnaround](/diagrams/en/winter-turnaround.svg)
+
+*Schematic: darkness, cold and pickup belong in the plan.*
+
 Winter hiking and summer hiking have different transportation structures.
 
 Daylight comes later and darkness falls earlier, mountain roads may be icy, and vehicles need to be considered for both starting and parking in low temperatures. Teams also need more warm clothing, spare clothes, and hot water. Even if the route distance is the same, the actual time window in winter is shorter.

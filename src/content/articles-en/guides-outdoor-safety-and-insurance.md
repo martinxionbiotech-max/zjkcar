@@ -9,6 +9,10 @@
 }
 ---
 
+![Safety responsibility boundaries](/diagrams/en/safety-boundaries.svg)
+
+*Schematic: a vehicle is not rescue or guiding.*
+
 Transport is only one part of an outdoor trip; it cannot replace a safety plan.
 
 A vehicle can take people to the trailhead and pick them up at the endpoint, but it will not judge whether the group is fit to go up the mountain, whether the weather is changing, or whether team members have brought enough gear. Treating a "chartered vehicle" as a safety guarantee is a common misunderstanding in outdoor travel.

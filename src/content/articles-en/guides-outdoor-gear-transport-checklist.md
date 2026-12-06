@@ -9,6 +9,10 @@
 }
 ---
 
+![Loading by activity](/diagrams/en/gear-load.svg)
+
+*Schematic: choose by gear volume and fixing.*
+
 The most common misjudgment in outdoor transport is choosing a vehicle by headcount while forgetting the gear.
 
 Five people fitting in the car doesn't mean five sets of ski gear, four tents, or three bicycles will fit too. The volume, weight, shape, and moisture sensitivity of your gear all affect the vehicle type and loading method. A sedan that seats five comfortably can become unusable the moment you add a single ski bag, and a van with generous seating may still lack the height for a loaded bike. Treat the passenger count as only the starting point, then work outward from the gear.

@@ -9,6 +9,10 @@
 }
 ---
 
+![Zhangjiakou station–Chongli](/diagrams/en/station-chongli.svg)
+
+*Schematic: count legs separately.*
+
 For visitors taking the high-speed train from Beijing or other cities to Chongli for skiing, arriving at Zhangjiakou Station does not mean the transport arrangements are over.
 
 From the station to Chongli hotels and ski resorts, there is still a connecting journey that needs to be planned in advance. This is especially true for winter ski trips. The number of people traveling together, the number of snowboards, luggage space, hotel location and arrival time will all affect the final transport choice.

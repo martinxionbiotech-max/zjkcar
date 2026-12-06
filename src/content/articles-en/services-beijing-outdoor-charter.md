@@ -9,6 +9,10 @@
 }
 ---
 
+![Charter service process](/diagrams/en/charter-process.svg)
+
+*Schematic: without a brief, a quote is only a range.*
+
 Planning a hike, climb, ski trip, or camping getaway from Beijing to the surrounding mountains, only to find that the real hassle isn't the destination—it's the transportation?
 
 Some hiking routes don't start and end at the same place. Some mountain scenic areas sit far from public transit stops. Ski trips mean hauling skis and gear. Camping, photography, and other outdoor activities may involve multiple people, lots of luggage, and long waits.

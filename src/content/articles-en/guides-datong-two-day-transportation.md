@@ -9,6 +9,10 @@
 }
 ---
 
+![Datong two-day structure](/diagrams/en/datong-two-day.svg)
+
+*Schematic: adjust to opening and return.*
+
 Two days in Datong: the biggest risk is turning four directions into a "must check off everything" list.
 
 The Yungang Grottoes sit on the west side of the city. The ancient city is in the center. The Xuankong Temple and Mount Hengshan are out toward Hunyuan. Two days is enough for one focused combination, but not enough to cram in every direction. The core of transport planning is deciding where to stay and which direction you'll return from on the second day.

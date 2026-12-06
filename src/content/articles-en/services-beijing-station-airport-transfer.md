@@ -9,6 +9,10 @@
 }
 ---
 
+![Airport / station transfer flow](/diagrams/en/station-transfer.svg)
+
+*Schematic: agree a waiting window for delays.*
+
 When you arrive in Beijing from out of town and plan to head to Zhangjiakou, Chongli, the Grassland Sky Road, or another outdoor destination, the first leg of the trip usually needs to be arranged ahead of time.
 
 Some visitors fly into Beijing. Others arrive at a railway station by high-speed or regular train. They may be carrying skis, mountaineering gear, photography equipment, or camping supplies. After arriving, they still need to continue to activity locations far from the city center.

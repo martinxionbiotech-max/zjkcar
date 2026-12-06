@@ -6,6 +6,10 @@ type: guide
 date: "2026-12-06"
 ---
 
+![坝上季节与道路](/diagrams/zh/bashang-season.svg)
+
+*示意图：实际道路和开放状态以当天为准。*
+
 ![坝上草原主要区域示意](/maps/bashang-points.svg)
 
 *示意图，不是导航地图。*

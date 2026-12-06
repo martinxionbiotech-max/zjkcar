@@ -9,6 +9,10 @@
 }
 ---
 
+![Beijing–Zhangjiakou fork](/diagrams/en/beijing-zhangjiakou.svg)
+
+*Schematic: do not force both into one day.*
+
 Zhangjiakou is one of the most important outdoor travel destinations around Beijing.
 
 A trip from Beijing to Zhangjiakou is not just about the city itself. From there, you can keep going—skiing in Chongli, a self-drive tour on the Grassland Sky Road, photography on the Bashang grasslands, hiking, or camping.

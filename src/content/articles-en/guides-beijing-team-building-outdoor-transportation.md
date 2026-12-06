@@ -9,6 +9,10 @@
 }
 ---
 
+![Team convoy diagram](/diagrams/en/team-convoy.svg)
+
+*Schematic: assign a lead and a supply vehicle.*
+
 Team-building transport is different from family travel. The problem is usually not "not enough seats," but "how to synchronize people, supplies, and multiple vehicles."
 
 With a dozen or so people, several departments, different meeting points, activity materials, prizes, drinking water, and spare clothing, any one link falling behind will make the organizer spend time waiting for people and looking for vehicles. Team-building transport should start with the gathering, transfers, and return trip, rather than just booking a bus.

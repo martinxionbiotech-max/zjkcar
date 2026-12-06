@@ -9,6 +9,10 @@
 }
 ---
 
+![Beijing–Datong road distance](/diagrams/en/beijing-datong.svg)
+
+*Schematic: distance reference, not navigation.*
+
 Datong is one of the destinations near Beijing that works well for a short cultural trip. It has historical and cultural sightseeing areas such as Datong Ancient City, along with representative heritage sites such as the Yungang Grottoes. If you plan to explore further around Datong, you may also need to connect transport between different counties and districts.
 
 When traveling from Beijing to Datong, choosing a transport method is only part of the trip. What really shapes the travel experience is often what happens after you arrive: how to get from the station to the hotel, how to move between the ancient city and the attractions, how to link multiple destinations, and how to return smoothly after sightseeing.

@@ -9,6 +9,10 @@
 }
 ---
 
+![Pet and child transport check](/diagrams/en/pet-child.svg)
+
+*Schematic: policies vary.*
+
 For pet owners, travel planning often involves not only themselves but also their pets.
 
 For short-distance trips, pet owners may choose ride-hailing services or taxis, but not all vehicles accept pets. Even if a vehicle willing to take the booking is found, problems may still arise. There may be insufficient space for pet transport, no convenient rest stops along the way, and nowhere to place pet supplies.

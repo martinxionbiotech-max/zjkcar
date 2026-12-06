@@ -9,6 +9,9 @@
 }
 ---
 
+![Sunrise photography timeline](/diagrams/en/sunrise-timeline.svg)
+
+*Schematic: parking, walking and gear all count.*
 
 Sunrise photography transport is not a normal "hotel to scenic spot" run. You leave in the middle of the night, arrive before first light, wait at the shooting location, and then maybe move to a second spot or head back after the shoot. None of that fits a standard transfer. You also have to plan around camera gear, tripods, cold-weather clothing, and the safety of driving in the dark, all at the same time.
 

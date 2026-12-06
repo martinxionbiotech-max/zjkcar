@@ -9,6 +9,10 @@
 }
 ---
 
+![Chongli stay choice](/diagrams/en/chongli-stay.svg)
+
+*Schematic: stay location shapes daily transfers.*
+
 When you plan a ski trip to Chongli, most people focus on getting from Beijing to Chongli. They often overlook another practical question: once you've arrived in Chongli and checked into your hotel, how do you get to the ski resort every day?
 
 If your hotel sits near the ski resort, walking or using the hotel's shuttle service may be all you need.

@@ -9,6 +9,10 @@
 }
 ---
 
+![Bashang seasons and roads](/diagrams/en/bashang-season.svg)
+
+*Schematic: check local roads and opening.*
+
 ![Map of main areas of Bashang Grassland](/maps/bashang-points.svg)
 
 *Schematic diagram, not a navigation map.*
