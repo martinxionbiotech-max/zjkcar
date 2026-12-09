@@ -2,15 +2,101 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import ArticleCard from "../../../components/ArticleCard.astro";
+
 const all = await getCollection("articlesEn");
-const items = all.filter((e) => ["guide", "destination-guide", "informational", "scenario"].includes(e.data.type)).sort((a,b)=>a.data.title.localeCompare(b.data.title));
+const items = all
+  .filter((entry) => ["guide", "destination-guide", "informational", "scenario"].includes(entry.data.type))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const definitions = [
+  {
+    key: "business",
+    title: "Business and meetings",
+    note: "Airport reception, meetings, client visits, corporate retreats and multi-city roadshows.",
+    test: (slug: string) => /business|corporate|roadshow/.test(slug),
+  },
+  {
+    key: "hiking",
+    title: "Hiking, mountains and the Great Wall",
+    note: "Regional access, loops and traverses, no-car trips, autumn, the Great Wall and overnight routes.",
+    test: (slug: string) => /hiking|mountain|climbing|trail-running|without-car|great-wall|overnight|autumn/.test(slug),
+  },
+  {
+    key: "ski",
+    title: "Ski and Chongli",
+    note: "Beijing to Chongli, resort transfers, ski gear, hotel location and summer outdoors.",
+    test: (slug: string) => /ski|chongli/.test(slug),
+  },
+  {
+    key: "bashang",
+    title: "Bashang grassland",
+    note: "Zhangbei, Guyuan, Fengning, Grassland Sky Road and photography seasons.",
+    test: (slug: string) => /bashang|grassland|zhangbei|guyuan|fengning/.test(slug),
+  },
+  {
+    key: "datong",
+    title: "Datong and northern Shanxi",
+    note: "Old city, Yungang, Hanging Temple, Hengshan and two-day routes.",
+    test: (slug: string) => /datong/.test(slug),
+  },
+  {
+    key: "practical",
+    title: "Gear, safety and decisions",
+    note: "Camping, photography, family, teams, pets, pricing, rental comparison and return planning.",
+    test: (slug: string) => /camping|cycling|photography|family|team|safety|gear|pet|charter|return|outdoor|road-trip/.test(slug),
+  },
+];
+const used = new Set<string>();
+const groups = definitions.map((definition) => {
+  const groupItems = items.filter((entry) => !used.has(entry.data.slug) && definition.test(entry.data.slug));
+  groupItems.forEach((entry) => used.add(entry.data.slug));
+  return { ...definition, items: groupItems };
+});
+const remaining = items.filter((entry) => !used.has(entry.data.slug));
+if (remaining.length) groups.push({ key: "more", title: "More guides", note: "Other routes, regions and outdoor topics.", test: () => true, items: remaining });
+
 const title = "Outdoor transport guides for Beijing and beyond";
-const description = "Practical guides to hiking, skiing, camping, photography and group transport around Beijing, Zhangjiakou and Datong.";
+const description = "Practical guides to hiking, skiing, camping, photography, business travel and group transport around Beijing, Zhangjiakou and Datong.";
+const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: "https://zjkcar.com/en/guides/" };
 ---
 
-<BaseLayout title={title} description={description} canonical="/en/guides/" locale="en">
-  <section class="page-hero"><div class="shell"><span class="kicker">Field notes / 03</span><h1>Read the route.<br />Then choose the transport.</h1><p>Trailheads, finish points, gear, daylight and return windows — the details that decide whether an outdoor day works.</p></div></section>
-  <section class="page-list"><div class="shell"><div class="section-head"><h2>Transport and route guides</h2><p>{items.length} articles · expanded by region and activity</p></div><div class="grid grid-3">
-    {items.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}
-  </div></div></section>
+<BaseLayout title={title} description={description} canonical="/en/guides/" locale="en" jsonLd={jsonLd}>
+  <section class="page-hero">
+    <div class="shell">
+      <span class="kicker">Field notes / 03</span>
+      <h1>Read the route.<br />Then choose the transport.</h1>
+      <p>Trailheads, finish points, gear, daylight and return windows — the details that decide whether an outdoor or business day works. Browse by scenario, not a wall of cards.</p>
+    </div>
+  </section>
+  <section class="page-list">
+    <div class="shell">
+      <div class="section-head">
+        <h2>Transport and route guides</h2>
+        <p>{items.length} articles · grouped by region and activity</p>
+      </div>
+      {groups.filter((group) => group.items.length).map((group, index) => (
+        <section class="guide-group" id={group.key}>
+          <div class="section-head">
+            <div>
+              <span class="kicker">{String(index + 1).padStart(2, "0")} / Topic</span>
+              <h2>{group.title}</h2>
+            </div>
+            <p>{group.items.length} articles</p>
+          </div>
+          <p class="group-note">{group.note}</p>
+          <div class="grid grid-3">
+            {group.items.map((entry) => (
+              <ArticleCard
+                title={entry.data.title}
+                description={entry.data.description}
+                href={entry.data.slug}
+                type={entry.data.type}
+                locale="en"
+              />
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
 </BaseLayout>

@@ -12,6 +12,9 @@ const all = await getCollection("articles");
 const services = all.filter((entry) => ["service", "commercial"].includes(entry.data.type)).slice(0, 6);
 const routes = all.filter((entry) => entry.data.type === "route").slice(0, 4);
 const guides = all.filter((entry) => ["guide", "destination-guide", "informational"].includes(entry.data.type)).slice(0, 6);
+const business = all
+  .filter((entry) => ["service", "commercial"].includes(entry.data.type) && /business|corporate/.test(entry.data.slug))
+  .slice(0, 4);
 
 const title = "北京张家口户外包车与交通规划";
 const description = "北京、张家口、崇礼、坝上与大同周边的户外旅行带司机包车：徒步起终点接送、滑雪装备运输、露营与摄影交通。";
@@ -57,6 +60,37 @@ const description = "北京、张家口、崇礼、坝上与大同周边的户�
     </div>
   </div>
 
+  <section class="quick-paths">
+    <div class="shell">
+      <div class="path-grid">
+        <a class="path-card" href="/guides/beijing-hiking-routes-transportation/">
+          <span class="path-index">01</span>
+          <strong>徒步与登山</strong>
+          <small>起终点、接应、无车出行</small>
+          <span class="path-arrow">→</span>
+        </a>
+        <a class="path-card" href="/guides/beijing-ski-transportation/">
+          <span class="path-index">02</span>
+          <strong>滑雪与崇礼</strong>
+          <small>高铁、雪具、酒店与雪场</small>
+          <span class="path-arrow">→</span>
+        </a>
+        <a class="path-card" href="/guides/business-charter-transportation/">
+          <span class="path-index">03</span>
+          <strong>商务包车</strong>
+          <small>机场、会议、客户拜访</small>
+          <span class="path-arrow">→</span>
+        </a>
+        <a class="path-card" href="/services/beijing-multi-day-charter/">
+          <span class="path-index">04</span>
+          <strong>多日与跨城</strong>
+          <small>坝上、大同与连续用车</small>
+          <span class="path-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="shell">
       <div class="section-head">
@@ -98,6 +132,21 @@ const description = "北京、张家口、崇礼、坝上与大同周边的户�
       </div>
       <div class="grid grid-3">
         {services.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <div><span class="kicker">Business / 02</span><h2>商务出行，也需要一条清晰的路线。</h2></div>
+        <a class="section-link" href="/guides/business-charter-transportation/">商务包车指南 →</a>
+      </div>
+      <div class="business-intro">
+        <p>机场接机、会议用车、客户拜访和三城路演。先确认时间窗、行李、接待方式和费用边界，再安排车辆。</p>
+      </div>
+      <div class="grid grid-4">
+        {business.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} />)}
       </div>
     </div>
   </section>
