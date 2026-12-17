@@ -10,8 +10,7 @@ const isEn = locale === "en";
     <span class="kicker">Route anatomy / 01</span>
     <strong>{isEn ? "Beijing → Zhangjiakou → Chongli · approx. 220–240 km" : "北京 → 张家口 → 崇礼 · 约 220–240 km"}</strong>
   </div>
-  <svg viewBox="0 0 900 460" role="img" aria-labelledby="route-map-title route-map-desc">
-    <title id="route-map-title">{isEn ? "Beijing to Chongli route structure" : "北京到崇礼路线结构示意"}</title>
+  <svg viewBox="0 0 900 460" role="img" aria-label={isEn ? "Beijing to Chongli route structure" : "北京到崇礼路线结构示意"} aria-describedby="route-map-desc">
     <desc id="route-map-desc">{isEn ? "Schematic route map with Beijing, Yanqing, Zhangjiakou and Chongli. Not for navigation." : "示意性路线图，包含北京、延庆、张家口和崇礼节点。不是导航地图。"}</desc>
     <g class="contour" fill="none" stroke="currentColor" stroke-width="1">
       <path d="M0 350C120 300 190 340 300 280s180-80 280-15 190 90 340 25"/>

@@ -5,8 +5,7 @@ const isEn = locale === "en";
 ---
 
 <figure class:list={["region-map", compact ? "compact" : ""]}>
-  <svg viewBox="0 0 920 520" role="img" aria-labelledby="map-title map-desc">
-    <title id="map-title">{isEn ? "Beijing, Zhangjiakou, Chongli, Bashang and Datong outdoor transport structure" : "北京、张家口、崇礼、坝上和大同户外交通结构示意"}</title>
+  <svg viewBox="0 0 920 520" role="img" aria-label={isEn ? "Beijing, Zhangjiakou, Chongli, Bashang and Datong outdoor transport structure" : "北京、张家口、崇礼、坝上和大同户外交通结构示意"} aria-describedby="map-desc">
     <desc id="map-desc">{isEn ? "Schematic transport map, not for navigation. Nodes include Beijing, Zhangjiakou, Chongli, Bashang and Datong." : "示意性路线图，不是导航地图。节点包括北京、张家口、崇礼、坝上和大同。"}</desc>
     <g class="contours" fill="none" stroke="currentColor" stroke-width="1">
       <path d="M-20 410C120 360 160 390 270 320s170-80 285-20 180 100 365 30"/>

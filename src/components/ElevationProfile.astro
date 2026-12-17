@@ -9,8 +9,7 @@ const isEn = locale === "en";
     <span class="kicker">Elevation profile / 01</span>
     <strong>{label}</strong>
   </div>
-  <svg viewBox="0 0 900 260" role="img" aria-labelledby="elevation-title elevation-desc">
-    <title id="elevation-title">{isEn ? "Schematic route elevation profile" : "路线海拔剖面示意"}</title>
+  <svg viewBox="0 0 900 260" role="img" aria-label={isEn ? "Schematic route elevation profile" : "路线海拔剖面示意"} aria-describedby="elevation-desc">
     <desc id="elevation-desc">{isEn ? "Schematic distance and relative elevation profile, not route data." : "显示距离和相对海拔变化的示意图，不是具体路线数据。"}</desc>
     <g class="profile-grid" stroke="currentColor" stroke-width="1" opacity=".18">
       <path d="M60 40H860M60 100H860M60 160H860M60 220H860"/>
