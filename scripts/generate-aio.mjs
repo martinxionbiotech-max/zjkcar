@@ -61,6 +61,12 @@ const llms = [header, '## Pages\n'];
 for (const r of records) {
   llms.push(`- [${r.title}](${r.url})${r.description ? ` — ${r.description}` : ''}`);
 }
+llms.push('');
+llms.push('## Markdown copies');
+llms.push('');
+llms.push('- Every page has a Markdown copy at https://zjkcar.com/markdown/<path>/index.md (root: https://zjkcar.com/markdown/index.md), served as text/markdown; charset=utf-8.');
+llms.push('- Send Accept: text/markdown to a page URL to receive that Markdown directly. HTML pages declare the copy with <link rel="alternate" type="text/markdown">.');
+llms.push('');
 fs.writeFileSync(path.join(dist, 'llms.txt'), llms.join('\n') + '\n');
 
 const full = records.map((r) => `# ${r.title}\n\nURL: ${r.url}\n\n${r.description ? `Description: ${r.description}\n\n` : ''}${r.body}`).join('\n\n---\n\n');
