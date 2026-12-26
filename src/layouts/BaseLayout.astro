@@ -91,7 +91,7 @@ const websiteLd = {
     <meta name="author" content={entity.legalName} />
     <link rel="me" href={entity.url} />
     <link rel="canonical" href={canonicalUrl} />
-    {!is404 && <link rel="alternate" type="text/markdown" href={mdUrl} />}
+    {!is404 && <link rel="alternate" type="text/markdown" href={mdUrl} title="Markdown source" />}
     {!is404 && <link rel="alternate" hreflang="zh-CN" href={`${site}${zhPath}`} />}
     {!is404 && <link rel="alternate" hreflang="en" href={`${site}${enPath}`} />}
     {!is404 && <link rel="alternate" hreflang="x-default" href={`${site}${zhPath}`} />}
