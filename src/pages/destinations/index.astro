@@ -7,7 +7,7 @@ import RegionMap from "../../components/RegionMap.astro";
 const all = await getCollection("articles");
 const items = all.filter((entry) => entry.data.type === "destination").sort((a, b) => a.data.title.localeCompare(b.data.title, "zh-CN"));
 const title = "户外目的地";
-const description = "北京、张家口、坝上、大同及周边户外目的地的交通与路线规划。";
+const description = "北京、张家口、崇礼、坝上与大同周边户外目的地指南，解析草原天路、雪场、长城、古道及大同古城与石窟等区域的交通条件和路线安排，并提示确认季节变化与停车位置。";
 const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: "https://zjkcar.com/destinations/" };
 ---
 

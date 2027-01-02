@@ -56,7 +56,7 @@ const remaining = items.filter((entry) => !used.has(entry.data.slug));
 if (remaining.length) groups.push({ key: "more", title: "More guides", note: "Other routes, regions and outdoor topics.", test: () => true, items: remaining });
 
 const title = "Outdoor transport guides for Beijing and beyond";
-const description = "Practical guides to hiking, skiing, camping, photography, business travel and group transport around Beijing, Zhangjiakou and Datong.";
+const description = "Practical guides for hiking, skiing, camping, photography, business travel and group transport across Beijing, Zhangjiakou, Chongli and Datong.";
 const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: "https://zjkcar.com/en/guides/" };
 ---
 

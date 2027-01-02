@@ -56,7 +56,7 @@ const remaining = items.filter((entry) => !used.has(entry.data.slug));
 if (remaining.length) groups.push({ key: "more", title: "更多指南", note: "其他路线、区域和出行主题。", test: () => true, items: remaining });
 
 const title = "北京周边户外交通指南";
-const description = "北京、张家口、崇礼、坝上与大同周边的徒步、滑雪、露营、摄影、商务和团队出行交通指南。";
+const description = "北京、张家口、崇礼、坝上与大同周边的户外交通指南，按徒步登山、长城、滑雪、坝上、大同、商务会议及装备安全等场景梳理交通安排与返程时间。";
 const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: "https://zjkcar.com/guides/" };
 ---
 

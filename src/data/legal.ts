@@ -22,7 +22,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   privacy: {
     zh: {
       title: "隐私政策",
-      description: "了解 ZJK Outdoor Transit 如何收集、使用、保存和保护您的个人信息，以及您可以如何行使权利。",
+      description: "了解 zjkcar.com 与 ZJK Outdoor Transit 如何收集、使用、共享、保存和保护个人信息，以及如何行使访问、更正、删除等权利。",
       updated,
       intro: "本隐私政策适用于 zjkcar.com 以及由张家口美景国际旅行社有限公司运营的 ZJK Outdoor Transit 相关咨询、报价和包车服务。我们只收集完成咨询、预订和服务所必需的信息，并按照适用的个人信息保护法律处理这些信息。",
       sections: [
@@ -90,7 +90,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Privacy Policy | ZJK Outdoor Transit",
-      description: "How ZJK Outdoor Transit collects, uses, stores and protects personal information, and how you can exercise your privacy rights.",
+      description: "How ZJK Outdoor Transit collects, uses, shares, stores and protects personal information for inquiries and charters, and how to exercise privacy rights.",
       updated,
       intro: "This Privacy Policy applies to zjkcar.com and to inquiries, quotations and charter services operated by Zhangjiakou Meijing International Travel Agency Co., Ltd. under the ZJK Outdoor Transit brand. We collect only what is necessary for an inquiry, booking and service, and handle it under applicable personal-information law.",
       sections: [
@@ -161,7 +161,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   terms: {
     zh: {
       title: "服务条款",
-      description: "ZJK Outdoor Transit 包车咨询、报价、预订、变更、取消、责任与服务边界条款。",
+      description: "了解 ZJK Outdoor Transit 包车服务的咨询报价、预订付款、行程变更、取消退款、乘客行李、延误、责任保险及服务边界等条款。",
       updated,
       intro: "本条款适用于 zjkcar.com 上的咨询、报价和由张家口美景国际旅行社有限公司运营的包车相关服务。具体车辆、路线、费用和取消规则以订单确认单、合同和实际确认信息为准。",
       sections: [
@@ -229,7 +229,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Terms of Service | ZJK Outdoor Transit",
-      description: "Terms for ZJK Outdoor Transit inquiries, quotations, bookings, changes, cancellations, liability and service boundaries.",
+      description: "Terms for ZJK Outdoor Transit inquiries, quotations, bookings, payments, changes, cancellations, passenger rules, liability and service boundaries.",
       updated,
       intro: "These terms apply to inquiries, quotations and charter-related services on zjkcar.com operated by Zhangjiakou Meijing International Travel Agency Co., Ltd. The vehicle, route, price and cancellation terms in the booking confirmation and contract control.",
       sections: [
@@ -300,7 +300,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   refund: {
     zh: {
       title: "取消与退款政策",
-      description: "包车订单取消、改期、天气与不可抗力、未出现和退款流程说明。",
+      description: "了解 ZJK Outdoor Transit 包车订单的取消条件、改期费用、天气与道路影响、未出现处理及退款流程，具体以确认单、合同和供应商规则为准。",
       updated,
       intro: "包车服务涉及车辆、司机和合作机构的预留，取消和改期会产生实际成本。以下为一般原则，具体订单以确认单、合同和供应商规则为准。",
       sections: [
@@ -357,7 +357,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Cancellation and Refund Policy",
-      description: "Cancellation, rescheduling, weather, no-show and refund process for ZJK Outdoor Transit charter bookings.",
+      description: "Cancellation and refund policy for ZJK Outdoor Transit charter bookings, covering timing, rescheduling, weather, no-shows, incurred costs and refunds.",
       updated,
       intro: "A charter booking reserves a vehicle, driver and partner capacity, so cancellation and rescheduling have real costs. The following are general principles; the booking confirmation, contract and supplier rules control the specific order.",
       sections: [
@@ -417,7 +417,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   disclaimer: {
     zh: {
       title: "免责声明",
-      description: "ZJK Outdoor Transit 网站信息、户外活动、第三方服务、保险与责任边界声明。",
+      description: "本免责声明说明 zjkcar.com 信息与路线内容的参考性质、徒步滑雪等户外活动风险、第三方服务责任、保险范围、外部链接边界及合同优先原则。",
       updated,
       intro: "本免责声明适用于 zjkcar.com 的信息、图表、路线说明和包车咨询。网站内容用于行程规划参考，不构成专业安全、医疗、法律或保险建议。",
       sections: [
@@ -470,7 +470,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Disclaimer | ZJK Outdoor Transit",
-      description: "Website information, outdoor risk, third-party services, insurance and liability boundaries for ZJK Outdoor Transit.",
+      description: "Disclaimer on the reference nature of zjkcar.com content, outdoor activity risk, third-party services, insurance, liability and contract priority.",
       updated,
       intro: "This disclaimer applies to information, diagrams, route notes and charter inquiries on zjkcar.com. The content is for trip planning reference and is not professional safety, medical, legal or insurance advice.",
       sections: [
@@ -520,7 +520,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   cookies: {
     zh: {
       title: "Cookie 政策",
-      description: "zjkcar.com 使用 Cookie 和类似技术的方式、类型、目的与管理选择。",
+      description: "了解 zjkcar.com 如何使用必要、偏好、分析及第三方 Cookie 和类似技术，并说明保存期限、第三方处理以及浏览器设置与同意管理方式。",
       updated,
       intro: "本政策说明 zjkcar.com 如何使用 Cookie 和类似技术。我们尽量只使用维持网站基本功能、安全和必要统计所需的技术。",
       sections: [
@@ -573,7 +573,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Cookie Policy | ZJK Outdoor Transit",
-      description: "How zjkcar.com uses cookies and similar technologies, the types, purposes and your choices.",
+      description: "Learn how zjkcar.com uses cookies and similar technologies, why they are stored, how third parties may use them and how to manage choices in your browser.",
       updated,
       intro: "This policy explains how zjkcar.com uses cookies and similar technologies. We aim to use only what is needed for basic site functions, security and essential measurement.",
       sections: [
@@ -628,7 +628,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   legal: {
     zh: {
       title: "法律声明与运营主体",
-      description: "ZJK Outdoor Transit 运营主体、服务资质、保险声明、投诉与知识产权信息。",
+      description: "了解 ZJK Outdoor Transit 运营方张家口美景国际旅行社有限公司、包车合作机构资质、保险安排、服务边界、投诉渠道及知识产权声明。",
       updated,
       intro: "本页说明 zjkcar.com 的运营主体、服务边界、合作机构资质、保险安排和投诉渠道。具体订单以确认单和合同为准。",
       sections: [
@@ -682,7 +682,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Legal Notice and Operator",
-      description: "Operator identity, service qualifications, insurance statement, complaints and intellectual property for ZJK Outdoor Transit.",
+      description: "Operator identity, service qualifications, insurance, service boundaries, complaints, intellectual property and external links for ZJK Outdoor Transit.",
       updated,
       intro: "This page explains the operator of zjkcar.com, service boundaries, partner qualifications, insurance arrangements and complaint channels. The booking confirmation and contract control each order.",
       sections: [
@@ -739,7 +739,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
   insurance: {
     zh: {
       title: "服务资质与保险说明",
-      description: "ZJK Outdoor Transit 包车合作机构资质、车辆保险、承运人责任险、旅行社责任险与核验说明。",
+      description: "了解 ZJK Outdoor Transit 如何核验包车合作机构的营业执照与运营资质，以及车辆保险、承运人责任险、旅行社责任险和理赔协助说明。",
       updated,
       intro: "本页说明我们如何核验包车合作机构的资质与保险。具体承运方、车辆、保单和保额以订单确认信息和实际凭证为准。",
       sections: [
@@ -786,7 +786,7 @@ export const legalDocs: Record<string, { zh: LegalDoc; en: LegalDoc }> = {
     },
     en: {
       title: "Qualifications and Insurance",
-      description: "Partner qualifications, vehicle insurance, carrier liability, travel-agency liability and verification for ZJK Outdoor Transit charters.",
+      description: "Partner qualifications, vehicle insurance, carrier and travel-agency liability, verification and claims assistance for ZJK Outdoor Transit charters.",
       updated,
       intro: "This page explains how we verify the qualifications and insurance of charter partners. The actual carrier, vehicle, policy and limits are stated in the booking confirmation and documents.",
       sections: [

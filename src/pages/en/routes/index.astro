@@ -7,7 +7,7 @@ import ElevationProfile from "../../../components/ElevationProfile.astro";
 const all = await getCollection("articlesEn");
 const items = all.filter((e) => e.data.type === "route").sort((a,b)=>a.data.title.localeCompare(b.data.title));
 const title = "Outdoor routes from Beijing";
-const description = "Transport routes from Beijing to Zhangjiakou, Chongli, Datong and the Bashang grassland.";
+const description = "Routes from Beijing to Zhangjiakou, Chongli, Datong and Bashang, covering meeting points, passes, activity entrances, finish transfers and return timing.";
 ---
 
 <BaseLayout title={title} description={description} canonical="/en/routes/" locale="en">

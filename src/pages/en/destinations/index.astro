@@ -6,7 +6,7 @@ import RegionMap from "../../../components/RegionMap.astro";
 const all = await getCollection("articlesEn");
 const items = all.filter((e) => e.data.type === "destination").sort((a,b)=>a.data.title.localeCompare(b.data.title));
 const title = "Outdoor destinations";
-const description = "Outdoor destinations around Beijing, Zhangjiakou, Bashang and Datong, with transport planning notes.";
+const description = "Outdoor destinations around Beijing, Zhangjiakou, Bashang and Datong, with practical guidance on access, parking, seasons, gear and return windows.";
 ---
 
 <BaseLayout title={title} description={description} canonical="/en/destinations/" locale="en">

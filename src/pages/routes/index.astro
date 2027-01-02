@@ -8,7 +8,7 @@ import ElevationProfile from "../../components/ElevationProfile.astro";
 const all = await getCollection("articles");
 const items = all.filter((entry) => entry.data.type === "route").sort((a, b) => a.data.title.localeCompare(b.data.title, "zh-CN"));
 const title = "北京出发的户外路线与交通";
-const description = "北京到崇礼、张家口、大同、草原天路及周边户外目的地的路线与接驳安排。";
+const description = "北京前往张家口、崇礼、大同与草原天路的路线及接驳安排，梳理单程、环线与跨城行程的集合点、山口、活动入口、终点接应和返程时间，并提醒出发前核对道路与停车。";
 const jsonLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: "https://zjkcar.com/routes/" };
 ---
 
