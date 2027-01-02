@@ -48,7 +48,7 @@ Scope: `zjkcar.com` 全站 210 个 sitemap 页面 / 210 个 HTML（另 1 个 404
 | 目的地索引 | 1 | 642 | 368 |
 | 首页 | 1 | 2,512 | 1,046 |
 | 信任页（about / contact / privacy / terms / cookies / disclaimer / insurance / refund / legal） | 9 | 726 | 367 |
-| **全部 105 页** | **105** | **4,579** | **3,135** |
+| **内容页 91** | **91** | **4,579** | **3,135** |
 
 深度分档（内容页 91 篇 / 语言）：
 
