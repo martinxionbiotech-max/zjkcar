@@ -1,5 +1,7 @@
 # zjkcar 深度内容审计 — 2027-01-02
 
+> 修复进度见 `docs/content-audit-2027-01-round1.md`（2027-01-02 Round 1）。
+
 Scope: `zjkcar.com` 全站 210 个 sitemap 页面 / 210 个 HTML（另 1 个 404）；
 源码提交 `fd10291`；`npm run build` 通过（211 HTML），线上 CSS hash
 `/_astro/_slug_.yZFc7CUX.css` 与本地一致，sitemap 210 条与本地一致。
