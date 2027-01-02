@@ -749,16 +749,16 @@ Example: 2 people hiking light and 6 people carrying photography equipment are t
 
 ## The Author's Take
 
-**Position:** On the question of "How to arrange photography hiking transportation around Beijing? Sunrise shooting, photography equipment transportation, and multi-location pickups," my judgment for outdoor activity transportation is "look at equipment volume first, then the number of people." Tents, bicycles, photography bags, and supplies will change the vehicle type. Choosing a vehicle based solely on the number of passengers is the most common misjudgment.
+**Position:** For photography hikes, I would treat the parking-to-vantage walk, equipment custody, and hiking endpoint as one transport problem. A vehicle plan that ignores shooting setup or the walk into and out of the scene can still fail even when seats are available.
 
 **Reasoning:**
 
-1. Equipment determines the loading method, securing method, and whether waiting is needed. The number of people only determines seating.
-2. Activity end times are usually uncertain. Return trips and driver waiting should be designed in advance, rather than finding a vehicle at the endpoint.
+1. Sunrise timing must include road conditions, parking, walking distance, equipment setup, and possible reservation or entry restrictions, not just the drive to the area.
+2. Camera bodies, lenses, tripods, drones, lighting, and props need protected storage, and any gear left with the vehicle during the hike requires a clear safekeeping agreement.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, 1 supply box. I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 4 members take a sunrise photography hike with multiple camera backpacks, tripods, telephoto lenses, and lighting equipment. I would confirm the parking point, pre-dawn setup window, Point B pickup, and gear-custody plan before departure.
 
-**Disclosure:** This is an editorial judgment based on loading logic. Specific vehicle types and legality are subject to the vehicle and on-site conditions. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
+**Disclosure:** This is an editorial judgment; shooting-area access, reservations, parking, drone restrictions, and early-morning road conditions must be verified before the trip.
 
 ## External Sources and Verification Standards
 

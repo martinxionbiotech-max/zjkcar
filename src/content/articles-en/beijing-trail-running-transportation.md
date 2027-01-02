@@ -791,16 +791,16 @@ Example: 2 people hiking light and 6 people carrying photography equipment are t
 
 ## The Author's Take
 
-**Position:** On the question of "How to arrange trail running transport around Beijing? Start and finish point transfers, supply transfer and team charter", for outdoor activity transport, my judgment is "look at equipment volume first, then the number of people". Tents, bicycles, photography bags and supplies will change the vehicle type. Choosing a vehicle based solely on the number of passengers is the most common misjudgment.
+**Position:** For trail running transport, I would organize the plan around early start access, finish timing, and staggered returns rather than a single round-trip transfer. Drop-off, supply movement, waiting, and pickup should be agreed as one schedule.
 
 **Reasoning:**
 
-1. Equipment determines the loading method, securing method and whether waiting is needed. The number of people only determines seating.
-2. Event finish times are usually uncertain, so return trips and driver waiting should be designed in advance, rather than finding a vehicle at the finish point.
+1. Runners move at different speeds, may finish early or withdraw, and may need a backup exit, so the finish and backup pickup points need a clear waiting arrangement.
+2. Running packs, headlamps, spare clothing, first-aid items, shared supplies, and race materials add load, while official-event supplies and personnel pickup should be planned separately.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, 1 supply box. I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 6 runners leave one Beijing gathering point for a linear training route from Point A to Point B. I would confirm vehicle access, expected and latest finish times, a backup exit, and whether supplies travel with the group or separately.
 
-**Disclosure:** This is an editorial judgment based on loading logic. The specific vehicle type and legality are subject to the vehicle and on-site conditions. This is an editorial judgment, not an official announcement, fixed quote or vehicle commitment.
+**Disclosure:** This is an editorial judgment; route conditions, access permissions, event controls, and organizer rules still determine whether pickup and supply vehicles can operate.
 
 ## External Sources and Verification Standards
 

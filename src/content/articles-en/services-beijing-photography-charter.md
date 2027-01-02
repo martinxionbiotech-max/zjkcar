@@ -492,16 +492,16 @@ Example: 6 people departing from Beijing with 4 sets of ski equipment and two da
 
 ## The Author's Take
 
-**Position:** On the question of "Beijing outdoor photography charter services | sunrise and sunset, landscape photography, and multi-location transfers," my judgment for outdoor activity transport is "look at equipment volume first, then the number of people." Tents, bicycles, camera bags, and supplies will change the vehicle type; selecting a vehicle based solely on the number of passengers is the most common misjudgment.
+**Position:** For Beijing landscape photography charters, I would organize the trip around light windows and protected equipment space before passenger count. The vehicle plan should connect early arrival, transfers between vantage points, and a realistic return after the shoot.
 
 **Reasoning:**
 
-1. Equipment determines the loading method, securing method, and whether waiting is needed; the number of people only determines seating.
-2. Activity end times are usually uncertain, so return transport and driver waiting should be designed in advance rather than finding a vehicle at the endpoint.
+1. Sunrise, sunset, cloud cover, and wind direction can shift the shooting position or delay the finish, so the route needs buffer time and a backup plan.
+2. Camera bodies, telephoto lenses, tripods, backpacks, drones, and lighting gear need protected, accessible stowage, making passenger seats an incomplete measure of vehicle capacity.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, and 1 supply box. I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 4 photographers spend two days around Grassland Sky Road with 4 cameras, 4 camera backpacks, 3 tripods, and 1 drone. I would confirm legal parking, the longest equipment dimensions, and the Day 2 sunrise transfer before selecting a vehicle.
 
-**Disclosure:** This is an editorial judgment based on loading logic; specific vehicle models and legality are subject to the vehicle and on-site conditions. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
+**Disclosure:** This is an editorial judgment; vehicle availability, road and parking access, drone rules, and shooting-point permissions still depend on confirmed conditions.
 
 ## External Sources and Verification Standards
 

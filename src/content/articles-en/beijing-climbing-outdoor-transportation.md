@@ -679,16 +679,16 @@ Example: 2 people hiking light and 6 people carrying photography equipment are t
 
 ## The Author's Take
 
-**Position:** On the question of "How should transport be arranged for rock climbing, mountaineering, and outdoor adventures around Beijing? Gear transport, activity entrances, and return pickup," my judgment for outdoor activity transport is "look at gear volume first, then the number of people." Tents, bicycles, camera bags, and supplies will change the vehicle type; choosing a vehicle based solely on passenger count is the most common misjudgment.
+**Position:** For climbing and outdoor adventure transport around Beijing, I would settle the approved activity entrance, legal vehicle reach, and equipment load before choosing a vehicle. A mountain name or rock-wall reference is not enough to plan drop-off, parking, or return pickup.
 
 **Reasoning:**
 
-1. Gear determines the loading method, securing method, and whether waiting is needed; the number of people only determines seating.
-2. Activity end times are usually uncertain, so return trips and driver waiting should be designed in advance rather than finding a vehicle at the end point.
+1. Natural rock walls and mountain activity areas may require permission, reservations, or seasonal access checks, and the event entrance can differ from the vehicle parking and unloading point.
+2. Ropes, helmets, harnesses, quickdraws, carabiners, packs, and communal gear need protection and secure storage, so raw participant count does not establish loading capacity.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, 1 supply box; I would first confirm the trunk and securing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 6 people travel to a confirmed outdoor climbing venue with shared ropes and protective equipment. I would verify opening and permission status, count the load, and agree on the final legal pickup point before scheduling the return.
 
-**Disclosure:** This is an editorial judgment based on loading logic; specific vehicle types and legality are subject to the vehicle and on-site conditions. This is an editorial judgment, not an official announcement, fixed quote, or vehicle commitment.
+**Disclosure:** This is an editorial judgment; route openings, permits, parking, and vehicle access are subject to the venue, managing authority, and same-day conditions.
 
 ## External Sources and Verification Standards
 

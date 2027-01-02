@@ -746,16 +746,16 @@ Example: 2 people hiking light and 6 people carrying photography equipment are t
 
 ## The Author's Take
 
-**Position:** On the question of "How to arrange transport for cycling activities around Beijing? Bicycle transport, start/end point pickup and group charter," for outdoor activity transport, my judgment is "look at equipment volume first, then the number of people." Tents, bicycles, photography bags and supplies will change the vehicle type; choosing a vehicle based solely on the number of passengers is the most common misjudgment.
+**Position:** For cycling transport around Beijing, I would plan the vehicle around bicycle dimensions, protection, and route endpoints before passenger count. People and bikes have to load together, and the finish or early-exit plan may matter more than the outbound transfer.
 
 **Reasoning:**
 
-1. Equipment determines the loading method, securing method and whether waiting is needed; the number of people only determines seating.
-2. Activity end times are usually uncertain, so return trips and driver waiting should be designed in advance, rather than finding a vehicle at the end point.
+1. Bicycles, frames, helmets, backpacks, and repair tools require dedicated loading space and may need disassembly, securing, and protection, so approved passenger capacity alone is not a fit test.
+2. Mountain rides and linear routes can finish late, end away from the vehicle, or require mid-route pickup, making legal end-point access and backup exits essential.
 
-**Simulation:** Simulated case: 5 people, 2 tents, 1 set of photography equipment, 1 supply box; I would first confirm the trunk and fixing points, then decide whether an SUV or a larger vehicle is needed, rather than directly requesting a quote for a 5-seat vehicle.
+**Simulation:** Simulated case: 6 people with 6 bicycles, helmets, backpacks, and repair tools plan a linear ride from Point A to Point B. I would compare bicycle dimensions and loading methods, then verify start access, finish pickup, and a backup exit before choosing the vehicle.
 
-**Disclosure:** This is an editorial judgment based on loading logic; specific vehicle models and legality are subject to the vehicle and on-site conditions. This is editorial judgment, not an official announcement, fixed quote or vehicle commitment.
+**Disclosure:** This is an editorial judgment; cycling permission, vehicle access, legal stopping, and actual loading fit remain subject to route rules and on-site conditions.
 
 ## External Sources and Verification Standards
 
