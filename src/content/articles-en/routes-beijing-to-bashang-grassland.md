@@ -79,11 +79,11 @@ Not recommended. Transfers between the three places are long, and doing them all
 
 ## Related Content
 
-- [Bashang Grassland Transportation Full Guide](/guides/bashang-grassland-transportation/)
-- [Bashang Grassland Multi-Day Transportation](/guides/bashang-grassland-multi-day-transportation/)
-- [Bashang Seasons and Roads](/guides/bashang-road-and-season-guide/)
-- [Grassland Sky Road Travel and Transportation](/destinations/grassland-sky-road/)
-- [Bashang Grassland Charter Service](/services/bashang-grassland-charter/)
+- [Bashang Grassland Transportation Full Guide](/en/guides/bashang-grassland-transportation/)
+- [Bashang Grassland Multi-Day Transportation](/en/guides/bashang-grassland-multi-day-transportation/)
+- [Bashang Seasons and Roads](/en/guides/bashang-road-and-season-guide/)
+- [Grassland Sky Road Travel and Transportation](/en/destinations/grassland-sky-road/)
+- [Bashang Grassland Charter Service](/en/services/bashang-grassland-charter/)
 
 ## External Sources and Verification Standards
 

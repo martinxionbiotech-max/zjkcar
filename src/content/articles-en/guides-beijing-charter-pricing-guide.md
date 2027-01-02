@@ -642,58 +642,6 @@ We will confirm the available vehicles, service scope, and cost structure based 
 
 ---
 
-## Editing and Publishing Notes
-
-### SEO Settings
-
-- Page type: Informational / Commercial Support page
-- Primary keyword: Beijing charter car costs
-- SEO Title: How Are Beijing Charter Car Costs Calculated? A Breakdown of Vehicle Types, Routes, and Multi-Day Charter Prices
-- Meta Description: What factors determine the cost of chauffeured charter cars around Beijing? Learn how one-way, round-trip, full-day, and multi-day charter costs are structured, and how vehicle type, travel distance, waiting time, deadhead mileage, highway tolls, and parking fees affect quotes.
-
-### Content Differentiation
-
-This page mainly explains cost structure and does not provide unverified fixed prices.
-
-Division of roles with existing commercial service pages:
-
-- Outdoor charter service overview page: explains which services can be provided.
-- Specialized service pages for skiing, camping, photography, etc.: explain how to arrange those specific scenarios.
-- This page: explains how quotes are formed, how to compare different quotes, and what inquiry information customers need to provide.
-
-Do not turn this article into a simple price list, and do not invent daily vehicle rental prices just to cover keywords.
-
-### Image Suggestions
-
-Real transportation and travel scenes are recommended:
-
-1. Actual space display of different vehicle types.
-2. Loading scenes with luggage and outdoor gear.
-3. Transport of ski equipment for multiple people.
-4. A hiking team meeting at an agreed location.
-5. Vehicles picking up and dropping off passengers in legal parking areas.
-
-If vehicle types are shown, they should match the vehicle types actually available for service.
-
-### Structured Data
-
-- Use the website's existing Article and BreadcrumbList.
-- If applicable, link to real Service pages.
-- Do not fabricate Price, AggregateRating, Review, or other pricing or review information.
-- Do not present hypothetical information from sample itineraries as real service cases.
-
-### Pre-Publication Verification
-
-- Confirm the actual current service vehicle types and vehicle resources.
-- Confirm whether quotes include highway tolls and parking fees.
-- Confirm the rules for waiting time and overtime charges.
-- Confirm driver accommodation and meal arrangements for multi-day services.
-- Confirm how deadhead mileage and cross-region dispatch are charged.
-- Confirm pricing rules for public holidays and peak seasons.
-- Confirm cancellation, rescheduling, and last-minute change policies.
-- Check whether the `/contact/` contact entry is working.
-- Check whether all internal links have been published.
-
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light luggage can prioritize public transportation plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. Listing the four variables of people, gear, origin/destination, and timing usually makes the plan clearer.
 

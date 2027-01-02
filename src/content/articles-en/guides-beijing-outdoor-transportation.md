@@ -248,7 +248,6 @@ For group teams, confirming the meeting point, vehicle space, and return arrange
 - [Beijing outdoor charter service](/en/services/beijing-outdoor-charter/)
 - [Hiking trailhead drop-off and finish-point pickup](/en/services/hiking-trailhead-pickup/)
 
-> Editor's note: The specific routes, public transport, scenic area opening, road, and transfer information in this article should be verified before publication, and the last verification date should be noted on the relevant pages. The number of people and activity durations in the case are used only to illustrate transport decisions and should not be treated as actual route commitments or pricing bases.
 
 ## Scenario
 Example: for the same "two days around Beijing," two people with light packs can prioritize public transport plus local transfers. Five people with camping or photography equipment need to first confirm vehicle loading, the activity entrance, and return waiting. Listing the four variables — people, equipment, start/finish points, and time — usually makes the options clearer.

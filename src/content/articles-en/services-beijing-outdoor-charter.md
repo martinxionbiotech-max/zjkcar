@@ -408,7 +408,6 @@ We will confirm the service scope, vehicle arrangement, and quote based on the a
 
 This page describes the scope of demand and booking methods for chauffeured transport services. Specific service areas, vehicle types, number of vehicles, driver arrangements, costs, waiting times, road access conditions and order rules are subject to the information actually confirmed.
 
-Before publishing, please add real contact details, service procedures, serviceable areas, vehicle information and an inquiry entry point. Do not add unverified vehicle photos, customer reviews, operating qualifications, insurance commitments or service guarantees.
 
 ## Scenario
 Example: a family of 5 with 3 sets of ski gear and children's luggage, traveling from Beijing to Chongli for two nights. Self-driving requires confirming winter tires and parking; high-speed rail requires solving station transfers; a chartered car means factoring in ski gear loading, hotel waiting and the return trip together. With the same number of people but different equipment, the vehicle type and cost will change.

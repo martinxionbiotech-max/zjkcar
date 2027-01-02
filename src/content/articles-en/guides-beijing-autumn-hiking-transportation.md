@@ -84,11 +84,11 @@ Determine the endpoint, pickup time, and backup point in advance. Don't wait unt
 
 ## Related content
 
-- [Beijing hiking routes and transportation](/guides/beijing-hiking-routes-transportation/)
-- [Beijing hiking without a car](/guides/beijing-hiking-without-car/)
-- [Beijing to Mentougou hiking](/guides/beijing-mentougou-hiking-transportation/)
-- [Beijing to Fangshan hiking](/guides/beijing-fangshan-hiking-transportation/)
-- [Hiking endpoint pickup](/services/hiking-trailhead-pickup/)
+- [Beijing hiking routes and transportation](/en/guides/beijing-hiking-routes-transportation/)
+- [Beijing hiking without a car](/en/guides/beijing-hiking-without-car/)
+- [Beijing to Mentougou hiking](/en/guides/beijing-mentougou-hiking-transportation/)
+- [Beijing to Fangshan hiking](/en/guides/beijing-fangshan-hiking-transportation/)
+- [Hiking endpoint pickup](/en/services/hiking-trailhead-pickup/)
 
 ## External sources and verification standards
 

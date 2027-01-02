@@ -170,8 +170,6 @@ The following ski areas are representative.
 
 ### 1. Thaiwoo Ski Town
 
-<Image suggestion: Winter panorama of Thaiwoo Ski Town>
-
 Thaiwoo Ski Town is itself a comprehensive resort area. Accommodation, dining, and skiing activities can all revolve around the resort area.
 
 If your hotel is within the Thaiwoo area, first confirm whether there is a walking route or internal shuttle between the hotel and the ski resort.
@@ -182,8 +180,6 @@ Before you travel, confirm the exact location of the hotel rather than giving on
 
 ### 2. Wanlong Ski Resort
 
-<Image suggestion: Ski slopes and resort environment at Wanlong Ski Resort>
-
 When going to Wanlong Ski Resort, confirm the actual roads and pickup/drop-off points between the hotel and the ski resort.
 
 If you arrange accommodation around the ski resort, you may reduce your daily transportation steps.
@@ -193,8 +189,6 @@ If you're staying in Chongli town or another resort area, plan round-trip vehicl
 For multi-person ski teams, also consider loading space for skis and luggage in advance.
 
 ### 3. Genting Snow Park
-
-<Image suggestion: Actual winter scene of Genting Snow Park>
 
 Genting Snow Park is also an important ski destination in Chongli.
 
@@ -440,66 +434,6 @@ We offer driver-included charter and transfer consultation for Chongli and the s
 - [How Are Beijing Charter Costs Calculated?](/en/guides/beijing-charter-pricing-guide/)
 
 ---
-
-## Editorial and Publishing Notes
-
-### 1. Page Positioning
-
-This page mainly addresses:
-
-**How to get to the ski resorts after checking in at a Chongli hotel, and how to arrange daily round-trip transport.**
-
-The core keywords are "Chongli hotel to ski resort" and "Chongli ski resort transport".
-
-The page should not be rewritten as a general introduction to Chongli charter services.
-
-### 2. Content Division with Existing Pages
-
-| Page | Primary Search Intent |
-|---|---|
-| `/routes/zhangjiakou-station-to-chongli/` | Transfers from Zhangjiakou Station to Chongli |
-| `/routes/beijing-to-chongli-skiing/` | Overall transport from Beijing to Chongli |
-| `/services/chongli-charter/` | Local commercial charter services in Chongli |
-| `/services/beijing-ski-charter/` | Ski charters departing from Beijing |
-| `/guides/beijing-ski-equipment-transportation/` | Ski equipment transport |
-| Current page | Daily transport between Chongli hotels and ski resorts |
-
-### 3. Image Suggestions
-
-Use real images with identifiable locations:
-
-1. Winter exterior of a Chongli hotel.
-2. Winter environment of Thaiwoo Ski Resort.
-3. Transport environment at Wanlong Ski Resort.
-4. Surroundings of Genting Snow Park.
-5. Scenes of ski equipment loading and vehicle transfers.
-
-Image ALT text should describe the actual scene. Do not label every image uniformly as "Chongli charter" for SEO purposes.
-
-### 4. Structured Data
-
-Recommended:
-
-- Article
-- WebPage
-- BreadcrumbList
-
-If the body contains a genuine, visible FAQ, FAQPage may be considered according to the site's structured data strategy.
-
-Do not add unverified hotel partnerships, resort partnerships, vehicle qualifications, customer reviews, or fixed service prices.
-
-### 5. Pre-Publishing Verification
-
-Key items to verify:
-
-- The exact names and locations of ski areas such as Thaiwoo, Wanlong, and Genting.
-- Actual hotel addresses and shuttle arrangements.
-- Whether hotel shuttles are charged and whether reservation is required.
-- Resort pick-up/drop-off and parking regulations.
-- Local winter road conditions.
-- The actual range of vehicles and transfer services offered by the website.
-
-Special note: do not imply that the website has a partnership with any ski resort or hotel unless a provable partnership actually exists.
 
 ## Scenario
 Example: for the same "two days around Beijing", 2 people with light luggage can prioritize public transport plus local transfers. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, start/end points, and time—usually makes the plan clearer.

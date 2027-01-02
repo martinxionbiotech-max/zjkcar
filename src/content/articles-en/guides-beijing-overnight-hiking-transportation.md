@@ -79,11 +79,11 @@ Determine the end point, pickup time and backup retreat points in advance. Don't
 
 ## Related Content
 
-- [Beijing Hiking Routes and Transport](/guides/beijing-hiking-routes-transportation/)
-- [Beijing Camping Transport](/guides/beijing-camping-transportation/)
-- [Beijing Winter Hiking Transport](/guides/beijing-winter-hiking-transportation/)
-- [Outdoor Gear Transport Checklist](/guides/outdoor-gear-transport-checklist/)
-- [Hiking Trailhead Pickup](/services/hiking-trailhead-pickup/)
+- [Beijing Hiking Routes and Transport](/en/guides/beijing-hiking-routes-transportation/)
+- [Beijing Camping Transport](/en/guides/beijing-camping-transportation/)
+- [Beijing Winter Hiking Transport](/en/guides/beijing-winter-hiking-transportation/)
+- [Outdoor Gear Transport Checklist](/en/guides/outdoor-gear-transport-checklist/)
+- [Hiking Trailhead Pickup](/en/services/hiking-trailhead-pickup/)
 
 ## External Sources and Verification Standards
 

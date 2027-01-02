@@ -555,17 +555,6 @@ If you plan to depart from Beijing for hiking in Zhangjiakou, Chongli, Datong or
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, verify the opening status of the hiking areas, reservation requirements, vehicle access rules, and parking regulations mentioned in the article.
-2. Do not describe the Zhangjiakou, Datong, or Beijing surrounding areas in the examples as confirmed fixed routes with available services.
-3. Do not add unverified hiking route difficulty, elevation, mileage, opening hours, or driving times.
-4. Charter vehicle services in the article should link to the actual service page, and inquiry entries should uniformly use the website's existing contact page or form.
-5. Images should prioritize real mountain roads, trailheads, mountain environments, and outdoor group scenes, with Alt descriptions accurately reflecting the image content.
-6. Do not use fabricated customer reviews, fabricated vehicle photos, or unverified service promises.
-7. It is recommended to establish bidirectional internal links with the hiking route guide, return transport guide, and hiking transfer service pages.
-8. If the website uses Article or BreadcrumbList structured data, follow the existing project template; when there are no real reviews and business information, do not generate Review, AggregateRating, or fabricated LocalBusiness data.
-
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables—people, gear, start/end points, and time—usually makes the plan clearer.
 

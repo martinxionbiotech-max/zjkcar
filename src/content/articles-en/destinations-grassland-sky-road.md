@@ -224,15 +224,8 @@ For teams that want to reduce the driving burden, arrange multi-point stops, or 
 - [Beijing Outdoor Charter Services](/en/services/beijing-outdoor-charter/)
 - [Hiking Trailhead Drop-off and Endpoint Pickup](/en/services/hiking-trailhead-pickup/)
 
-The links above are target URLs in content planning and must be aligned with the website's final routes before publication.
 
 ---
-
-## Editorial and Publication Verification Notes
-
-This article is destination transportation planning content for Grassland Sky Road. If specific roads, scenic area entrances, route segments, parking points, accommodation, or public transportation information need to be added before publication, verify the latest official announcements, local management regulations, and actual operating conditions item by item. Note the verification date.
-
-Hypothetical cases must not be written as real client cases. Do not fabricate road opening status, vehicle access permissions, scenic area services, schedules, prices, driver waiting policies, qualifications, or customer reviews.
 
 ## Example Reasoning
 

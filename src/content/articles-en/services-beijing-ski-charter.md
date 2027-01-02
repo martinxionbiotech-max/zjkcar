@@ -441,20 +441,6 @@ For skiers traveling from Beijing to Chongli, especially groups traveling togeth
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, confirm the actual service area, available vehicle types, ski equipment loading capacity, and multi-day service scope.
-2. Do not add vehicle models, seat counts, ski/snowboard loading quantities, or vehicle photo promises without actual vehicle information.
-3. Do not fabricate fixed prices, travel times, or specific ski resort transfer capabilities for Beijing to Chongli.
-4. If ski resort names, hotel names, and addresses are to be expanded into standalone landing pages, verify their official names and current operating information.
-5. The page's main CTA should point to the website's existing contact page or inquiry form.
-6. If the existing form supports it, add fields such as departure point, destination, date, number of passengers, number of skis/snowboards, number of luggage items, and trip duration.
-7. If the form does not yet support these fields, do not claim on the page that automatic quoting or online booking has been implemented.
-8. Use real skiing scenario images, prioritizing service-relevant scenes such as ski equipment loading, group departures, ski resort transfers, and winter roads.
-9. Image Alt text should describe the actual scene; do not mechanically repeat keywords across all images.
-10. Follow the existing website's structured data conventions for Article, BreadcrumbList, or Service pages; do not fabricate reviews, star ratings, or unverified business qualifications.
-11. This page should establish bidirectional internal links with the Beijing to Chongli Skiing Transport Guide, creating a relationship where informational pages capture traffic and commercial pages convert inquiries.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments must be calculated separately; if chartering a vehicle, confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time. Before quoting, separate the number of people, equipment, origin/destination, and waiting duration to compare different options.
 

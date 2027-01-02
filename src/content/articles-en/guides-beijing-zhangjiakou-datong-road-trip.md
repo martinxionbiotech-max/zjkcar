@@ -78,11 +78,11 @@ If you are familiar with winter roads and there are few people, you can self-dri
 
 ## Related Content
 
-- [Beijing to Zhangjiakou Chartered Car](/services/beijing-to-zhangjiakou-charter/)
-- [Beijing to Datong Chartered Car](/services/beijing-to-datong-charter/)
-- [Chongli Ski Transport](/guides/beijing-ski-transportation/)
-- [Datong Two-Day Transport](/guides/datong-two-day-transportation/)
-- [Beijing Multi-Day Chartered Car](/services/beijing-multi-day-charter/)
+- [Beijing to Zhangjiakou Chartered Car](/en/services/beijing-to-zhangjiakou-charter/)
+- [Beijing to Datong Chartered Car](/en/services/beijing-to-datong-charter/)
+- [Chongli Ski Transport](/en/guides/beijing-ski-transportation/)
+- [Datong Two-Day Transport](/en/guides/datong-two-day-transportation/)
+- [Beijing Multi-Day Chartered Car](/en/services/beijing-multi-day-charter/)
 
 ## External Sources and Verification Standards
 

@@ -505,22 +505,6 @@ If you are preparing to depart from Beijing for Zhangjiakou, Chongli, Caoyuan Ti
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, verify the actual transfer service scope, airport and station service capabilities, and vehicle availability.
-2. Clearly distinguish Capital Airport, Daxing Airport, Beijing Railway Station, Beijing South Railway Station, Beijing North Railway Station, and Qinghe Railway Station. Do not mix up location names.
-3. Do not promise fixed vehicle models, vehicle quantities, waiting periods, free waiting, or fixed prices without confirmation.
-4. Rules for handling flight delays, train delays, and overtime waiting should be based on the actual service agreement.
-5. Do not claim unverified airport-specific pickup qualifications, parking permissions, or special access rights.
-6. Do not fabricate customer reviews, pickup cases, or service qualifications.
-7. Page CTAs should uniformly point to the existing contact page or a genuinely available inquiry form.
-8. If the existing form supports it, you can add fields for airport/station, flight/train number, arrival time, number of passengers, equipment quantity, and destination.
-9. If the form does not yet support this, do not claim that automatic flight tracking or real-time pickup dispatch has been implemented.
-10. Images should preferably use real scenes of airport pickups, railway station meetings, outdoor equipment loading, and team departures.
-11. Image Alt text should accurately describe the actual scene and avoid mechanically stuffing keywords.
-12. Follow the website's existing SEO, breadcrumb, and structured data standards. Do not fabricate Review, AggregateRating, or unverified LocalBusiness data.
-13. This page should establish reasonable internal links with the outdoor charter main service page, ski charter page, hiking start/end pickup page, and team building charter page.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If they take the high-speed rail, the two legs of "station to hotel" and "hotel to ski resort" need to be calculated separately. If they charter a vehicle, you need to confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time. Before quoting, separate the number of people, equipment, start/end points, and waiting time so different plans can be compared.
 

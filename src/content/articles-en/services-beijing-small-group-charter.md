@@ -488,22 +488,6 @@ If you are preparing to depart from Beijing for Zhangjiakou, Chongli, Grassland 
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, verify the actual small-group charter service scope, vehicle supply, and approved seating.
-2. 2–9 passengers is a description of the target customer demand. It does not mean the website promises that all group sizes can use the same vehicle.
-3. Do not promise specific vehicle models, free waiting, fixed prices, or always-available vehicles without confirmation.
-4. Child seats, special luggage, and large equipment requirements should be based on actual service capability and safety requirements.
-5. Do not describe ordinary driver-included charter service as unverified tourism passenger transport or large-scale passenger transport qualifications.
-6. Destinations and routes on the page are for service scenario reference only. Actual access conditions need to be verified.
-7. CTAs should consistently point to the existing contact page or an actually available inquiry form.
-8. If the existing form supports it, fields such as number of passengers, equipment, departure point, destination, date, and trip type can be added.
-9. Do not claim support for automatic quoting, online booking, or real-time vehicle dispatch unless implemented.
-10. Images should preferably use real scenes of family travel, small groups of friends, outdoor equipment loading, and nearby travel.
-11. Image Alt text should describe the actual image and avoid mechanically stuffing keywords.
-12. Follow the website's existing SEO, breadcrumb, and structured data standards. Do not fabricate Review, AggregateRating, or unverified LocalBusiness information.
-13. This page should establish reasonable internal links with the multi-day charter page, the main outdoor service page, and the hiking, skiing, camping, and photography service pages.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and luggage for two days. If traveling by high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of passengers, equipment, start and end points, and waiting time before quoting can different plans be compared.
 

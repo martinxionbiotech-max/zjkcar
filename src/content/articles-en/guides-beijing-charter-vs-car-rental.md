@@ -560,54 +560,6 @@ If you already have a rough travel plan, you can provide the departure date, num
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page Type: Informational Article (Informational / Commercial Support)
-- Primary Keyword: Beijing charter and car rental
-- SEO Title: What Is the Difference Between Charter and Car Rental in Beijing? Self-Drive, Chauffeured, and Ride-Hailing Comparison
-- Meta Description: Choosing between self-drive rental and chauffeured car service for travel around Beijing? Compare self-drive rental, chauffeured car service, ride-hailing, and public transportation in terms of driving responsibility, vehicle use, route arrangements, equipment transport, waiting time, and cost structure.
-
-### Content Differentiation
-
-The core task of this page is to explain the differences between various transportation methods and naturally guide customers suited for chauffeured services.
-
-Differences from Article 20, the cost guide:
-
-- Article 20: Explains what factors make up charter quotes.
-- Article 21: Explains the differences between transportation methods and how users should choose.
-
-Do not write this page as content that attacks rental platforms or disparages ride-hailing. The advantages and limitations of different transportation methods should be presented objectively.
-
-### Image Suggestions
-
-The following scenarios are recommended:
-
-1. A self-drive vehicle traveling on roads around Beijing.
-2. A chauffeured vehicle picking up and dropping off an outdoor team in a legal parking area.
-3. Ski equipment loading and transport.
-4. A hiking team gathering at the starting or ending point.
-5. Family members with luggage preparing to depart.
-
-Images should highlight the differences between transportation methods, rather than simply showing vehicle exteriors.
-
-### Structured Data
-
-- Use the website's existing Article and BreadcrumbList.
-- Do not add fabricated prices, customer reviews, or vehicle service data.
-- If the page is associated with commercial services, you may use the website's existing internal linking methods.
-- Do not incorrectly label self-drive rentals and chauffeured services as the same type of Service.
-
-### Pre-publication verification
-
-- Check whether the descriptions of all transport modes are accurate.
-- Verify the actual scope of operations and compliance requirements for chauffeured services.
-- Verify the vehicle types offered on the website and the actual service capacity.
-- Confirm whether multi-location pickups and multi-day services can be provided.
-- Check the `/contact/` contact entry.
-- Check whether all internal links have been published.
-
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light luggage can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return-trip waiting. Listing the four variables—people, equipment, origin and destination, and time—usually makes the plan clearer.
 

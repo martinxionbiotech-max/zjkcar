@@ -517,23 +517,6 @@ If you are preparing to travel from Beijing to Zhangjiakou, Chongli, Grassland S
 
 ---
 
-## Editorial and publishing notes
-
-1. Before publishing, confirm actual multi-day charter service capabilities, service areas, vehicle availability and driver arrangements.
-2. Clarify the daily start and end times, vehicle usage method, waiting rules and cross-regional arrangements for multi-day services.
-3. Driver accommodation, parking, empty running and other additional expenses should be clearly stated in the quote.
-4. Do not promise a fixed vehicle, fixed driver, unlimited all-day waiting or a fixed price without confirmation.
-5. Do not describe ordinary driver-included charters as large passenger transport or tour charter qualifications that have not been verified.
-6. Routes on the page are only itinerary planning examples. Road conditions and actual access requirements at destinations should be verified before publishing.
-7. CTAs should consistently point to the existing contact page or a genuinely available inquiry form.
-8. If the existing form supports it, fields such as travel date, end date, daily route, accommodation area, number of passengers, equipment and vehicle waiting requirements can be added.
-9. Do not claim support for automatic route quotes, online booking or real-time vehicle dispatch if these are not implemented.
-10. For images, it is recommended to use real scenes such as multi-day outdoor travel, group vehicle transfers, mountain routes, camping and photography.
-11. Image alt text should describe the actual image content and avoid mechanically repeating keywords.
-12. Follow the existing website SEO, breadcrumb and structured data conventions. Do not fabricate Review, AggregateRating or unverified LocalBusiness information.
-13. This page should have reasonable internal links to the general outdoor charter service page and the team-building, camping, photography and ski service pages.
-14. It is recommended to use this page as the commercial entry point for multi-day charters and to link it with specific destination and route guides.
-
 ## Scenario
 Example: 6 people departing from Beijing, with 4 sets of ski equipment and two days' luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, you need to confirm the loading, driver waiting, and return timing for a 7-seat or 9-seat vehicle. Before quoting, separate the number of people, equipment, origin and destination, and waiting time so that different options can be compared.
 

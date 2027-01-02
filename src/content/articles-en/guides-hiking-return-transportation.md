@@ -389,7 +389,6 @@ If you already have a GPX, KML, or map route, you can also provide route informa
 
 ---
 
-
 ## Scenario
 Example: The team originally planned to return from the endpoint at 16:00, but the hike was actually delayed to 17:30. If the driver only waits at the start point, the team will need to call another vehicle. If endpoint pickup and a waiting window are agreed in advance, the return trip will be more controllable. The route's finish time should be treated as part of the transport plan.
 
@@ -441,8 +440,3 @@ The following pages are for verifying official information before departure and 
 
 ---
 
-## Editorial and Publishing Notes
-
-This article covers transport planning after hiking activities. Specific public transport operations, last departure times, road access conditions, vehicle service coverage, and pickup/drop-off fees should be verified for your travel date and specific route.
-
-Do not add unconfirmed bus schedules, specific road access commitments, fixed pickup/drop-off prices, or fictional service cases when publishing.

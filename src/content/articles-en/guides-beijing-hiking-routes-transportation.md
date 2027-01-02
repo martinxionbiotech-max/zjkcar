@@ -221,15 +221,8 @@ If the route's transport itself is complex, transport services can be incorporat
 - [How to arrange return transport after a hike](/en/guides/hiking-trip-return-transportation/)
 - [Beijing outdoor charter service](/en/services/beijing-outdoor-charter/)
 
-The above links are target URLs in the website content plan and should be aligned with the project's final routes before publication.
 
 ---
-
-## Editorial and publication verification notes
-
-This article provides a method for hiking transport planning, not a real-time access guide for specific routes. If specific hiking routes are to be added before publication, the route name, start and end points, open status, road access, parking conditions, public transport schedules, shuttle rules, and local management requirements should be verified one by one. Note the verification date as well.
-
-Hypothetical cases must not be written as real customer cases. Vehicles must not be promised to reach all hiking end points before service capability is confirmed. Prices, waiting policies, qualifications, reviews, or safety guarantees must not be fabricated.
 
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local shuttle. 5 people with camping or photography gear need to first confirm vehicle loading, activity entrances, and return waiting. Listing the four variables of people, gear, start and end points, and time usually makes the plan clearer.

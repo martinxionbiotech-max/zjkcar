@@ -80,11 +80,11 @@ Confirm hotels, resort shuttles and return trips as early as possible. When you 
 
 ## Related Content
 
-- [Beijing to Chongli Ski Transport](/guides/beijing-ski-transportation/)
-- [How to Choose a Chongli Ski Resort](/guides/chongli-ski-resorts-comparison/)
-- [Chongli Hotel to Ski Resort](/guides/chongli-hotel-to-ski-resorts/)
-- [Chongli Summer Outdoor](/guides/chongli-summer-outdoor-transportation/)
-- [Chongli Charter Car Service](/services/chongli-charter/)
+- [Beijing to Chongli Ski Transport](/en/guides/beijing-ski-transportation/)
+- [How to Choose a Chongli Ski Resort](/en/guides/chongli-ski-resorts-comparison/)
+- [Chongli Hotel to Ski Resort](/en/guides/chongli-hotel-to-ski-resorts/)
+- [Chongli Summer Outdoor](/en/guides/chongli-summer-outdoor-transportation/)
+- [Chongli Charter Car Service](/en/services/chongli-charter/)
 
 ## External Sources and Verification Standards
 

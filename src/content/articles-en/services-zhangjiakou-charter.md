@@ -551,7 +551,6 @@ If you are planning a trip to Zhangjiakou, Chongli, Grassland Sky Road, or Basha
 
 ---
 
-
 ## Scenario
 Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if using a chartered car, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different plans be compared.
 
@@ -594,71 +593,3 @@ The following pages are for verifying official information before departure and 
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page Type: Commercial Service
-- SEO Title: Zhangjiakou Chartered Car Service | Chauffeured Transfers, Chongli Skiing and Grassland Sky Road
-- Meta Description: Looking for a Zhangjiakou chauffeured charter service? We provide transfer consultation for Zhangjiakou urban area, Chongli, Grassland Sky Road, Bashang and surrounding outdoor travel, supporting one-way, round-trip, full-day and multi-day vehicle arrangements.
-
-### Content Positioning
-
-This page is the core commercial landing page for the Zhangjiakou region.
-
-Difference from Article 22:
-
-- Article 22: Transportation methods and route planning from Beijing to Zhangjiakou.
-- Article 23: Directly handling chauffeured charter inquiries for the Zhangjiakou region.
-
-If independent commercial pages for Chongli, Grassland Sky Road, Bashang, etc. are established later, they should separately address more specific search needs and should not directly copy the content of this page.
-
-### Page Design Suggestions
-
-We recommend that the first screen of the page include:
-
-1. Title: Zhangjiakou Chartered Car Service.
-2. Subtitle: Chongli, Grassland Sky Road, Bashang and surrounding outdoor travel transfers.
-3. Primary CTA: Get a charter quote.
-4. Secondary CTA: Send an itinerary inquiry.
-5. A real image of Zhangjiakou or a surrounding travel scene.
-
-The first screen should highlight "chauffeured charter" to avoid misleading users into thinking the website provides ordinary self-drive car rental.
-
-### Recommended Page Modules
-
-- Service area.
-- Service scenarios.
-- Service methods.
-- Vehicle types and passenger capacity details.
-- Cost breakdown.
-- Booking process.
-- FAQ.
-- Contact entry point.
-
-On mobile, make sure the contact entry point is easy to find, but do not use pop-ups that block the main content.
-
-### Structured Data
-
-- Service
-- Article (if the existing template uses article-style content for service pages, decide based on the actual template)
-- BreadcrumbList
-
-Do not fabricate:
-- Specific vehicle brands and models.
-- A fixed number of vehicles.
-- Unverified business addresses.
-- Customer reviews.
-- Service prices.
-- Driver qualifications and certifications.
-
-### Pre-Publication Verification
-
-- Confirm whether local pickup and drop-off in Zhangjiakou is actually provided.
-- Confirm vehicle dispatch capability from Beijing to Zhangjiakou.
-- Confirm the service boundaries for the different areas of Chongli, Caoyuan Tianlu, and Bashang.
-- Confirm the actual capability to arrange multi-day chartered vehicles.
-- Confirm vehicle passenger capacity and equipment space.
-- Confirm whether special needs such as pets and child seats can be accommodated.
-- Check all internal links.
-- Confirm that the `/contact/` contact entry point works properly.

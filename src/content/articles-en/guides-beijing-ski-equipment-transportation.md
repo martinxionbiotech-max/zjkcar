@@ -526,55 +526,6 @@ If you plan to bring skis, ski boots, and gear for multiple people to Chongli, p
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page type: Informational article (Informational Cluster)
-- Primary keyword: ski equipment transport
-- SEO Title: Beijing Ski Equipment Transport Guide | Chongli Resort Transfers and Ski Gear Loading
-- Meta Description: Traveling from Beijing to Chongli for skiing—how to transport skis, ski boots, helmets, and gear for multiple people? Learn about high-speed rail, self-driving, and charter-with-driver options for ski equipment transport, as well as high-speed rail station transfers, resort transfers, and vehicle space arrangements.
-
-### Content Differentiation
-
-This page focuses on solving ski equipment transport issues and divides responsibilities with existing pages:
-
-- Article 4: Overall transport options from Beijing to Chongli.
-- Article 10: Commercial ski charter services from Beijing to Chongli.
-- Article 19: How to transport ski equipment, how to load it, and how to arrange station transfers.
-
-Do not rewrite this page as a general Chongli skiing guide, and do not heavily repeat resort introductions.
-
-### Image Suggestions
-
-Use real ski equipment and transport scenes:
-
-1. Skis and ski bags.
-2. Ski boots, helmets, and protective gear neatly arranged.
-3. A ski group organizing gear beside a vehicle.
-4. Vehicle luggage space and ski gear loading scenes.
-5. Transport transfer scenes near Chongli ski resorts.
-
-If using vehicle images, ensure the images accurately match the actual service vehicles and do not imply dedicated ski equipment transport facilities that are not yet offered.
-
-### Structured Data
-
-- Use the website's existing applicable structured data such as Article and BreadcrumbList.
-- You may use the website's existing Article author, publish date, and modified date fields.
-- Do not fabricate ski equipment transport certifications, railway consignment policies, resort partnerships, or customer reviews.
-- Do not force in irrelevant structured data just to increase search result display.
-
-### Pre-Publishing Verification
-
-- Verify the railway department's current ski equipment carriage and transport regulations.
-- Verify information on relevant stations and transport transfers between Beijing and Chongli.
-- Verify the actual pickup and drop-off locations at ski resorts and hotels.
-- Confirm the vehicle's real loading space.
-- Confirm the vehicle's approved passenger capacity.
-- Confirm whether ski equipment transport requires additional protection.
-- Check whether all internal links have been published.
-- Check whether the commercial inquiry entry at `/services/beijing-ski-charter/` is valid.
-
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light gear can prioritize public transport plus local transfers. 5 people with camping or photography equipment need to first confirm vehicle loading, activity access points, and return waiting. Listing the four variables—people, equipment, origin/destination, and time—usually makes the plan clearer.
 

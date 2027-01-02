@@ -358,43 +358,6 @@ We will further confirm vehicle arrangements, service scope and fees based on th
 
 ---
 
-## SEO and Internal Link Configuration
-
-**Primary keyword:** Beijing family charter travel
-
-**Secondary Keywords:**
-- Beijing family charter with driver
-- Beijing charter for travel with elderly
-- Beijing familyregional trips
-- Beijing family outings with driver
-- Beijing family travel transfers
-
-**Suggested Meta Title:**
-Beijing Family Charter Travel Service | Transfers for Travel with Children and Elderly
-
-**Suggested Meta Description:**
-Beijing family charter service with driver, suitable for outings with children, travel with elderly companions, family weekend trips and multi-day tours. Vehicle arrangements are confirmed based on group size, child seat requirements, luggage space and travel route.
-
-**Suggested Internal Links:**
-
-- [Beijing Outdoor Charter Service](/en/services/beijing-outdoor-charter/)
-- [Beijing Small-Group Charter Service](/en/services/beijing-small-group-charter/)
-- [Beijing Multi-Day Outdoor Travel Charter Service](/en/services/beijing-multi-day-charter/)
-- [Beijing Airport and Railway Station Transfer Service](/en/services/beijing-station-airport-transfer/)
-- [Beijing to Datong Travel Transport Guide](/en/routes/beijing-to-datong/)
-- [Grassland Sky Road Travel and Transport Guide](/en/destinations/grassland-sky-road/)
-
-## Pre-Publication Editorial Verification Notes
-
-1. Confirm the vehicle types, service areas and booking coverage actually offered by the website.
-2. Child safety seats and special vehicle configurations must be based on actually available resources and must not be written as default configurations.
-3. Do not fabricate fixed prices, vehicle quantities, driver qualifications, customer reviews or service commitments.
-4. Check the actual pickup and transfer capabilities in Beijing, Zhangjiakou, Chongli, Grassland Sky Road and Datong.
-5. Check whether all internal link URLs have been published; do not generate broken links for unpublished pages for the time being.
-6. CTAs should consistently point to contact pages that actually exist on the website.
-7. Do not add Review, AggregateRating or LocalBusiness structured data without a genuine operational basis.
-8. Keep the page focused on family travel transport needs and do not expand it into a general family travel guide, to avoid keyword overlap with tourism content pages.
-
 ## Scenario
 Example: A family of 5 with 3 sets of ski equipment and children's luggage travels from Beijing to Chongli for two nights. Self-driving requires confirming winter tires and parking; high-speed rail requires solving station transfers; chartering requires factoring in ski equipment loading, hotel waiting and the return trip together. With the same number of people but different equipment, the vehicle type and cost will change.
 

@@ -81,11 +81,11 @@ It can be discussed, but it depends on roads, parking and driver time. It's advi
 
 ## Related content
 
-- [Beijing cycling event transport guide](/guides/beijing-cycling-transportation/)
-- [Beijing outdoor charter](/services/beijing-outdoor-charter/)
-- [Beijing small-group charter](/services/beijing-small-group-charter/)
-- [Outdoor gear transport checklist](/guides/outdoor-gear-transport-checklist/)
-- [Beijing multi-day charter](/services/beijing-multi-day-charter/)
+- [Beijing cycling event transport guide](/en/guides/beijing-cycling-transportation/)
+- [Beijing outdoor charter](/en/services/beijing-outdoor-charter/)
+- [Beijing small-group charter](/en/services/beijing-small-group-charter/)
+- [Outdoor gear transport checklist](/en/guides/outdoor-gear-transport-checklist/)
+- [Beijing multi-day charter](/en/services/beijing-multi-day-charter/)
 
 ## External sources and verification basis
 

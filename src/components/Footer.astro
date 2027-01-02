@@ -11,7 +11,7 @@ const prefix = isEn ? "/en" : "";
 <footer class="site-footer">
   <div class="shell footer-grid">
     <div class="footer-lead">
-      <BrandLogo light />
+      <BrandLogo light href={isEn ? "/en/" : "/"} />
       <p>{isEn ? "Driver-assisted transport planning for outdoor trips around Beijing, Zhangjiakou, Chongli, Bashang and Datong." : "北京、张家口、崇礼、坝上、大同及周边户外旅行的带司机交通规划。"}</p>
       <p class="footer-operator">{isEn ? `Operated by ${entity.legalNameEn}` : `由 ${entity.legalName} 运营`}</p>
       <p class="footer-contact">

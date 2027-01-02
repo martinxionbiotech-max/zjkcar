@@ -151,11 +151,7 @@ Actual arrangements should be confirmed based on the route, accommodation and ro
 
 Zhangjiakou's outdoor areas are widely distributed, and hiking transportation cannot simply be arranged according to one urban area or one scenic area.
 
-The following are areas that can serve as directions for content planning and route research.
-
 ### 1. Chongli and surrounding mountains
-
-<Image suggestion: woodland and mountain outdoor environment in the Chongli mountains>
 
 In addition to winter skiing, Chongli is also an important area for mountain outdoor activities.
 
@@ -175,8 +171,6 @@ Related content: [Chongli charter service](/en/services/chongli-charter/).
 
 ### 2. Zhangbei and the area around Grassland Sky Road
 
-<Image suggestion: grassland and environment along Grassland Sky Road in Zhangbei>
-
 Zhangbei and the area around Grassland Sky Road feature grasslands, hills and open terrain.
 
 For hiking activities in these areas, transportation arrangements usually need to focus on:
@@ -192,8 +186,6 @@ In particular, hiking along the route and multi-location activities should not b
 Related content: [Grassland Sky Road charter service](/en/services/grassland-sky-road-charter/).
 
 ### 3. Guyuan and the Bashang direction
-
-<Image suggestion: Bashang grassland, hills and outdoor hiking environment>
 
 Outdoor activities in Guyuan and the Bashang direction may involve longer-distance regional transportation.
 
@@ -213,8 +205,6 @@ Fengning Bashang, Guyuan, Zhangbei and other places cannot simply be regarded as
 Specific locations and addresses should be provided when booking transportation.
 
 ### 4. Outdoor areas around Zhangjiakou urban area
-
-<Image suggestion: mountain or suburban environment around Zhangjiakou>
 
 If the activity is relatively close to Zhangjiakou's urban area, transport arrangements are somewhat easier.
 
@@ -523,67 +513,6 @@ We provide driver-included charter and outdoor pickup consultation for Zhangjiak
 - [Beijing-area multi-day outdoor travel charter services](/en/services/beijing-multi-day-charter/)
 
 ---
-
-## Editorial and publishing notes
-
-### 1. Page positioning
-
-This page belongs to the Zhangjiakou-area hiking transport information cluster.
-
-It mainly answers the following questions:
-
-- How should transport be arranged for Zhangjiakou hiking routes?
-- What should be done if the trailhead and endpoint are different?
-- How should pickup be arranged for point-to-point hikes in Zhangjiakou?
-- How should gear be transported for group hikes?
-- How should the return trip be arranged after a hike?
-
-Do not make it a simple Zhangjiakou charter advertising page.
-
-### 2. Differences from existing pages
-
-| Page | Content focus |
-|---|---|
-| `/guides/beijing-hiking-routes-transportation/` | General guide to hiking transport around Beijing |
-| `/guides/beijing-mountain-hiking-transportation/` | Mountain hiking transport around Beijing |
-| `/guides/hiking-trip-return-transportation/` | Return trip after a hiking activity ends |
-| `/services/hiking-trailhead-pickup/` | Commercial Point A drop-off and Point B pickup services |
-| `/services/zhangjiakou-charter/` | Comprehensive charter services in the Zhangjiakou area |
-| Current page | Hiking transport planning in the Zhangjiakou area |
-
-### 3. Image suggestions
-
-Recommended to prepare:
-
-1. Chongli mountain hiking environment.
-2. Zhangbei grassland hiking environment.
-3. Bashang grassland hiking environment.
-4. Outdoor team gathering at the trailhead.
-5. Scene of hiking gear being loaded into a vehicle.
-6. Team gathering at the pickup location after the hike.
-
-Use real locations and actual activity images wherever possible. Do not mislabel ordinary scenery images as a specific hiking route.
-
-### 4. Structured data
-
-Recommended to use:
-
-- Article
-- WebPage
-- BreadcrumbList
-
-Consider FAQPage only if it complies with current search engine policies and the page actually displays the corresponding questions and answers.
-
-### 5. To be verified before publishing
-
-- Areas where pick-up and drop-off services are actually provided.
-- Mountain road and vehicle access conditions.
-- Legal vehicle stopping locations.
-- Management regulations for protected areas and scenic spots.
-- Multi-day service and vehicle waiting rules.
-- Actual vehicle and equipment space available on the website.
-
-Do not fabricate specific hiking routes, route difficulty, mileage, elevation, opening policies, or vehicle accessibility.
 
 ## Scenario
 Example: For the same "two days around Beijing," 2 people with light packs can prioritize public transport plus local transfers; 5 people with camping or photography gear need to first confirm vehicle loading, activity access points, and return-trip waiting. List the four variables—people, equipment, start/end points, and time—and the plan usually becomes clearer.

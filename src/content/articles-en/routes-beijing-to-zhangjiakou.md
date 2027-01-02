@@ -640,7 +640,6 @@ Whether it is a one-way transfer from Beijing to Zhangjiakou, pickup at Zhangjia
 
 ---
 
-
 ## Scenario
 Example: Departing Beijing at 18:00 on Friday, 2 people with light luggage should first compare high-speed rail plus shuttle; 5 people with ski equipment should compare a full-vehicle charter. If you must be back in Beijing before 16:00 on Sunday, calculate the return time backward from the skiing finish time, rather than looking only at one-way kilometers.
 
@@ -683,53 +682,3 @@ The following pages are for verifying official information before departure and 
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page type: Route / Destination Cluster
-- SEO Title: Beijing to Zhangjiakou Charter Guide | Transfers, Chongli and Grassland Sky Road Transport
-- Meta Description: Planning a trip from Beijing to Zhangjiakou? Learn the differences between high-speed rail, self-driving, and chauffeured charter, as well as transport arrangements for Zhangjiakou Station transfers, Chongli skiing, Grassland Sky Road, Bashang, and outdoor travel.
-
-### Content Differentiation
-
-The keyword intent of this page should be clearly distinguished from other pages:
-
-- This page: overall transport and regional connections from Beijing to Zhangjiakou.
-- Beijing to Chongli page: specific skiing routes from Beijing to Chongli.
-- Grassland Sky Road page: destination transport and itinerary planning for Grassland Sky Road.
-- Zhangjiakou charter commercial page (planned): directly addresses local Zhangjiakou charter demand.
-- Multi-day charter page: cross-regional continuous vehicle service.
-
-Do not extensively repeat specific content about Chongli skiing or Grassland Sky Road on this page. Access relevant details through internal links to dedicated pages.
-
-### Image Suggestions
-
-Recommended to prepare:
-
-1. Road scenes along the route from Beijing to Zhangjiakou.
-2. Zhangjiakou city and surrounding natural landscapes.
-3. Zhangjiakou Station transfer scenes.
-4. Chongli winter skiing transport scenes.
-5. Photography scenes along Grassland Sky Road.
-6. Scenes of hiking groups gathering at outdoor route start and end points.
-
-Use real photos of services and destinations where possible. Do not use vehicle images that cannot be confirmed to imply actual operating vehicles.
-
-### Structured Data
-
-- Article
-- BreadcrumbList
-- If the website has already established relevant service entities, appropriate Service structured data may be used.
-- Do not fabricate vehicle information, service addresses, prices, reviews, or business hours.
-- Do not incorrectly mark the entire Zhangjiakou region as a single physical business address.
-
-### Pre-publish Verification
-
-- Verify the actual name and transfer locations of Zhangjiakou Station.
-- Verify the specific routes between Zhangjiakou city, Chongli, and Grassland Sky Road.
-- Verify the actual service coverage area.
-- Verify service restrictions for winter roads and mountain roads.
-- Verify whether local Zhangjiakou transfers and multi-day services can be provided.
-- Check that all internal links are valid.
-- Confirm that the contact entry `/contact/` works properly.

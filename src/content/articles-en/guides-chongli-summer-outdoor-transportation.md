@@ -82,11 +82,11 @@ For light packing and short trips, high-speed rail plus shuttle works; for multi
 
 ## Related Content
 
-- [Chongli Chartered Vehicle Service](/services/chongli-charter/)
-- [Chongli Hotels to Ski Resorts](/guides/chongli-hotel-to-ski-resorts/)
-- [Chongli Ski Season Calendar](/guides/chongli-ski-season-calendar/)
-- [Beijing to Chongli Ski Transport](/guides/beijing-ski-transportation/)
-- [Beijing Cycling Event Transport](/guides/beijing-cycling-transportation/)
+- [Chongli Chartered Vehicle Service](/en/services/chongli-charter/)
+- [Chongli Hotels to Ski Resorts](/en/guides/chongli-hotel-to-ski-resorts/)
+- [Chongli Ski Season Calendar](/en/guides/chongli-ski-season-calendar/)
+- [Beijing to Chongli Ski Transport](/en/guides/beijing-ski-transportation/)
+- [Beijing Cycling Event Transport](/en/guides/beijing-cycling-transportation/)
 
 ## External Sources and Verification Standards
 

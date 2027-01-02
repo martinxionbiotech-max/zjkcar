@@ -509,59 +509,6 @@ We can confirm whether suitable chauffeured transport service can be arranged ba
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page type: Commercial Service Page
-- Primary keyword: Beijing pet charter
-- SEO Title: Beijing Pet Charter Services | Traveling with Dogs and Cats and Surrounding Trips
-- Meta Description: Pet-friendly charter services around Beijing, suitable for traveling with dogs, cats, and other pets. Confirm pet boarding, vehicle space, rest stops along the way, and destination acceptance conditions in advance. Chauffeured transport inquiries supported from Beijing to Zhangjiakou, Chongli, Bashang, and other areas.
-
-### Content Differentiation
-
-This page specifically addresses transport needs for traveling with pets, with key points including:
-
-- Whether the vehicle accepts pets.
-- Pet size and transport space.
-- Pet travel safety.
-- Rest stops and cleaning requirements along the way.
-- Confirmation of pet-friendly destinations.
-- Multi-day pet travel arrangements.
-
-Do not write this page as a general pet travel guide, and do not duplicate large amounts of content from the family charter page.
-
-### Image Suggestions
-
-Use real, natural pet travel scenes:
-
-1. Dogs and owners traveling outdoors.
-2. Pet carriers securely placed inside the vehicle.
-3. Owners walking pets on a leash in parking rest areas.
-4. Pets and owners at a campsite that allows pets.
-5. Reasonable storage of pet supplies and travel luggage.
-
-Images should not imply that vehicles already have unconfirmed pet-specific configurations.
-
-### Structured Data
-
-- Use the website's existing applicable structured data such as Article and BreadcrumbList.
-- If relevant services are actually provided, Service may be used according to the actual situation.
-- Do not fabricate pet transport qualifications, vehicle configurations, pet-friendly certifications, customer reviews, or business addresses.
-- Page FAQs may remain as regular body text; do not add unverified content for the sake of structured data.
-
-### Pre-Publication Verification
-
-- Confirm whether the actual service vehicles accept pets.
-- Confirm the permitted pet types, numbers, and sizes.
-- Confirm requirements for pet carriers or restraint devices.
-- Confirm cabin cleaning and additional fee rules.
-- Confirm pet rest arrangements.
-- Confirm whether the destination and accommodation allow pets.
-- Confirm driver accommodation, waiting, and fee rules for multi-day services.
-- Check whether the `/contact/` contact entry is valid.
-- Check whether all internal links have been published.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, start and end points, and waiting time before quoting can different options be compared.
 

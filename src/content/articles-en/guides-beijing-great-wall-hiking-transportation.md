@@ -82,11 +82,11 @@ Confirm two legal entrances, the connection between the exits, and vehicle acces
 
 ## Related Content
 
-- [Beijing hiking routes and transportation](/guides/beijing-hiking-routes-transportation/)
-- [Beijing autumn hiking transportation](/guides/beijing-autumn-hiking-transportation/)
-- [Beijing to Huairou hiking](/guides/beijing-huairou-hiking-transportation/)
-- [Beijing to Miyun hiking](/guides/beijing-miyun-hiking-transportation/)
-- [Hiking trailhead pickup](/services/hiking-trailhead-pickup/)
+- [Beijing hiking routes and transportation](/en/guides/beijing-hiking-routes-transportation/)
+- [Beijing autumn hiking transportation](/en/guides/beijing-autumn-hiking-transportation/)
+- [Beijing to Huairou hiking](/en/guides/beijing-huairou-hiking-transportation/)
+- [Beijing to Miyun hiking](/en/guides/beijing-miyun-hiking-transportation/)
+- [Hiking trailhead pickup](/en/services/hiking-trailhead-pickup/)
 
 ## External Sources and Verification Standards
 

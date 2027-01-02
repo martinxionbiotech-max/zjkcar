@@ -87,11 +87,11 @@ Agree in advance on contacts, waiting windows and backup pickup points; don't sc
 
 ## Related content
 
-- [Beijing Trail Running Transport Guide](/guides/beijing-trail-running-transportation/)
-- [Beijing Outdoor Charter](/services/beijing-outdoor-charter/)
-- [Beijing Small-Group Charter](/services/beijing-small-group-charter/)
-- [Hiking Finish-Line Pickup](/services/hiking-trailhead-pickup/)
-- [Outdoor Safety and Insurance](/guides/outdoor-safety-and-insurance/)
+- [Beijing Trail Running Transport Guide](/en/guides/beijing-trail-running-transportation/)
+- [Beijing Outdoor Charter](/en/services/beijing-outdoor-charter/)
+- [Beijing Small-Group Charter](/en/services/beijing-small-group-charter/)
+- [Hiking Finish-Line Pickup](/en/services/hiking-trailhead-pickup/)
+- [Outdoor Safety and Insurance](/en/guides/outdoor-safety-and-insurance/)
 
 ## External sources and verification basis
 

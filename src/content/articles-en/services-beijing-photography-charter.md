@@ -485,21 +485,6 @@ If you are preparing to depart from Beijing for photography in Zhangjiakou, the 
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, confirm the actual photography charter service areas, vehicle arrangements, equipment loading capacity, and multi-day service scope.
-2. Do not fabricate photography team partnerships, professional photography guidance, photography equipment rental, or drone shooting services.
-3. Do not promise that vehicles can enter closed roads, protected areas, or shooting locations without permission.
-4. Do not add specific opening hours, parking conditions, road mileage, or fixed driving times for shooting points before verification.
-5. Do not fabricate vehicle models, loading capacity, fixed prices, or customer reviews.
-6. Page CTAs should consistently point to the existing contact page or an actually available inquiry form.
-7. If the existing form supports it, fields such as shooting area, number of positions, number of people, equipment quantity, early-morning departure, and waiting time can be added.
-8. If the form does not support this information, do not claim that automatic quoting or online booking has been implemented.
-9. Images are recommended to feature real landscape photography, photography equipment loading, photography team travel, and mountain road scenes.
-10. Image Alt text should describe the actual scene and avoid mechanically repeating keywords.
-11. Follow the existing website's SEO, breadcrumb, and page structured data standards; do not fabricate reviews, star ratings, or business qualifications.
-12. This page should establish internal links with the Grassland Sky Road destination page and the outdoor charter general services page, creating a connection between destination information and photography transport services.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking the high-speed rail, the "station to hotel" and "hotel to ski resort" segments need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Only by separating the number of people, equipment, origin and destination, and waiting duration before quoting can different options be compared.
 

@@ -92,11 +92,11 @@ Arrange an endpoint pickup in advance, or change the route to a loop/out-and-bac
 
 ## Related Content
 
-- [Beijing Hiking Routes and Transportation](/guides/beijing-hiking-routes-transportation/)
-- [Beijing Autumn Hiking Transportation](/guides/beijing-autumn-hiking-transportation/)
-- [Beijing to Huairou Hiking](/guides/beijing-huairou-hiking-transportation/)
-- [Beijing to Mentougou Hiking](/guides/beijing-mentougou-hiking-transportation/)
-- [Hiking Trailhead Pickup](/services/hiking-trailhead-pickup/)
+- [Beijing Hiking Routes and Transportation](/en/guides/beijing-hiking-routes-transportation/)
+- [Beijing Autumn Hiking Transportation](/en/guides/beijing-autumn-hiking-transportation/)
+- [Beijing to Huairou Hiking](/en/guides/beijing-huairou-hiking-transportation/)
+- [Beijing to Mentougou Hiking](/en/guides/beijing-mentougou-hiking-transportation/)
+- [Hiking Trailhead Pickup](/en/services/hiking-trailhead-pickup/)
 
 ## External Sources and Verification Standards
 

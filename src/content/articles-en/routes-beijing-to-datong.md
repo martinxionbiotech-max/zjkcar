@@ -371,12 +371,6 @@ If you have already confirmed your travel dates and attractions, you can send us
 
 ---
 
-## Editorial and Publishing Notes
-
-This article focuses on transport options and travel connection planning from Beijing to Datong. Train schedules, fares, journey times, attraction opening conditions, reservation rules, road conditions, and local transport services may change. The latest information should be verified before publication and before actual travel.
-
-Do not add specific journey times, fixed prices, vehicle configurations, operating qualifications, or service commitments without confirmation.
-
 ## Scenario
 Example: Departing Beijing at 18:00 on Friday, two people with light luggage can first compare high-speed rail plus a transfer. Five people with ski equipment need to compare a full-vehicle charter. If you must be back in Beijing before 16:00 on Sunday, the return time should be calculated backward from the end of skiing, not based only on one-way kilometers.
 

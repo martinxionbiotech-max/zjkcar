@@ -127,7 +127,7 @@ const description = "Driver-assisted outdoor transport around Beijing, Zhangjiak
   <section class="section alt">
     <div class="shell">
       <div class="section-head"><div><span class="kicker">Services</span><h2>Transport for the real trip</h2></div><a class="section-link" href="/en/services/">All services →</a></div>
-      <div class="grid grid-3">{services.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+      <div class="grid grid-3">{services.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={`/en${entry.data.slug}`} type={entry.data.type} locale="en" />)}</div>
     </div>
   </section>
 
@@ -141,7 +141,7 @@ const description = "Driver-assisted outdoor transport around Beijing, Zhangjiak
         <p>Airport arrivals, meeting transfers, client visits and three-city roadshows. Confirm the time window, luggage, reception style and cost boundary before choosing a vehicle.</p>
       </div>
       <div class="grid grid-4">
-        {business.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}
+        {business.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={`/en${entry.data.slug}`} type={entry.data.type} locale="en" />)}
       </div>
     </div>
   </section>
@@ -149,14 +149,14 @@ const description = "Driver-assisted outdoor transport around Beijing, Zhangjiak
   <section class="section">
     <div class="shell">
       <div class="section-head"><div><span class="kicker">Routes</span><h2>Popular connections</h2></div><a class="section-link" href="/en/routes/">All routes →</a></div>
-      <div class="grid grid-4">{routes.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+      <div class="grid grid-4">{routes.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={`/en${entry.data.slug}`} type={entry.data.type} locale="en" />)}</div>
     </div>
   </section>
 
   <section class="section alt">
     <div class="shell">
       <div class="section-head"><div><span class="kicker">Field notes</span><h2>Read before you go</h2></div><a class="section-link" href="/en/guides/">All guides →</a></div>
-      <div class="grid grid-3">{guides.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={entry.data.slug} type={entry.data.type} locale="en" />)}</div>
+      <div class="grid grid-3">{guides.map((entry) => <ArticleCard title={entry.data.title} description={entry.data.description} href={`/en${entry.data.slug}`} type={entry.data.type} locale="en" />)}</div>
     </div>
   </section>
 

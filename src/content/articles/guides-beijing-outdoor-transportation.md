@@ -249,7 +249,6 @@ status: draft
 - [北京周边户外包车服务](/services/beijing-outdoor-charter/)
 - [徒步起点送达与终点接应](/services/hiking-trailhead-pickup/)
 
-> 编辑说明：本文涉及的具体路线、公共交通、景区开放、道路和接驳信息应在发布前核实，并在相关页面注明最后核实日期。案例中的人数和活动时长仅用于说明交通决策，不应作为实际路线承诺或报价依据。
 
 ## 情景
 

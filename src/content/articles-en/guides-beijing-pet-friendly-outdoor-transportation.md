@@ -94,11 +94,11 @@ Possibly. You need to state the pet type, shedding, mud, and whether it will be 
 
 ## Related content
 
-- [Beijing pet-friendly charter](/services/beijing-pet-friendly-charter/)
-- [Beijing camping transportation](/guides/beijing-camping-transportation/)
-- [Beijing family outdoor transportation](/guides/beijing-family-outdoor-transportation/)
-- [Outdoor safety and insurance](/guides/outdoor-safety-and-insurance/)
-- [Beijing outdoor charter](/services/beijing-outdoor-charter/)
+- [Beijing pet-friendly charter](/en/services/beijing-pet-friendly-charter/)
+- [Beijing camping transportation](/en/guides/beijing-camping-transportation/)
+- [Beijing family outdoor transportation](/en/guides/beijing-family-outdoor-transportation/)
+- [Outdoor safety and insurance](/en/guides/outdoor-safety-and-insurance/)
+- [Beijing outdoor charter](/en/services/beijing-outdoor-charter/)
 
 ## External sources and verification standards
 

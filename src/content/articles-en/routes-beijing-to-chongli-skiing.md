@@ -313,17 +313,8 @@ A smooth ski trip starts with transport planning before departure, not with figu
 - [Beijing outdoor charter services](/en/services/beijing-outdoor-charter/)
 - [Beijing ski charter services](/en/services/beijing-ski-charter/)
 
-The links above are target URLs in the site's content plan. Align them with the final page routes before official publication.
 
 ---
-
-## Editorial and publication verification notes
-
-This article covers Beijing-to-Chongli ski transportation planning. Before launch, if you add specific resort names, rail schedules, road distances, driving times, transfer services or opening dates, verify each item against the latest official information and note the verification date.
-
-Do not fabricate train schedules, resort opening status, hotel transfers, vehicle seating and equipment capacity, driver waiting policies, charter prices, service qualifications or customer reviews.
-
-If specific resorts are added later, create separate destination or resort topic pages and link them to this page through internal links.
 
 ## Scenario
 Example: two people with light luggage leaving Beijing at 18:00 on Friday should compare high-speed rail plus transfers first. Five people with ski gear need to compare a full-vehicle charter. If they must be back in Beijing before 16:00 on Sunday, calculate the return time backward from when skiing ends, not from one-way kilometers alone.

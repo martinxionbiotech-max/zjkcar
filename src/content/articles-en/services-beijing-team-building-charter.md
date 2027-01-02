@@ -491,21 +491,6 @@ If you are preparing to organize a company team-building event around Beijing, o
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, confirm the actual scope of team transportation services, vehicle supply, registered seating capacity, and multi-day service capability.
-2. Do not describe ordinary chauffeured charter service as already having large-scale passenger transport or tour bus qualifications; specific services must comply with local transportation regulations.
-3. Do not fabricate corporate clients, enterprise cooperation cases, team-building service qualifications, or customer reviews.
-4. Do not promise fixed vehicle numbers, specific vehicle models, fixed prices, or service durations without confirmation.
-5. Page CTAs should uniformly point to the existing contact page or an actually available inquiry form.
-6. If the existing form supports it, fields such as team size, number of meeting points, activity venue, trip duration, quantity of supplies, and waiting requirements can be added.
-7. If the form does not currently support this information, do not claim that automatic quoting or online booking has been implemented.
-8. For images, it is recommended to use real scenes of team travel, outdoor expansion, team gathering, vehicle transfers, and mountain activities.
-9. Image Alt text should accurately describe the actual scene and not mechanically repeat keywords.
-10. Follow the existing website's SEO, breadcrumb, and structured data standards; do not fabricate Review, AggregateRating, or unverified LocalBusiness information.
-11. This page should establish internal links with the main outdoor charter service page, camping charter service page, and destination guides.
-12. It is recommended to establish a separate inquiry process for corporate clients in the future, but the existing website forms and actual business processing capabilities should be confirmed first before deciding whether to develop it.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days' luggage. If traveling by high-speed rail, the "station to hotel" and "hotel to ski resort" transfer segments need to be calculated separately. If using a charter vehicle, confirm the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time. Before quoting, separate the number of people, equipment, origin/destination, and waiting time so different options can be compared.
 

@@ -110,8 +110,6 @@ When planning a hike, first determine the specific activity area, then study the
 
 ### 1. Around Zhangbei county town
 
-<Image suggestion: Grassland and natural scenery around Zhangbei>
-
 If it is your first time doing outdoor activities in Zhangbei, you can first use Zhangbei county town as a transport and accommodation reference point.
 
 The advantage is that it is convenient for gathering people, preparing supplies, and arranging return trips.
@@ -127,8 +125,6 @@ Before departure, confirm:
 
 ### 2. Areas along the Grassland Sky Road
 
-<Image suggestion: Grassland and road scenery along the Grassland Sky Road>
-
 The areas along the Grassland Sky Road have relatively rich natural scenery and are also a representative area for outdoor travel in Zhangbei.
 
 However, the Grassland Sky Road itself is a tourist road. It should not be directly equated with a complete through-hiking route that can be walked freely.
@@ -143,8 +139,6 @@ If planning hiking activities along the route, it is necessary to distinguish in
 In particular, confirm whether the route is permitted for entry, whether there is safe walking space, and whether vehicles can stop at agreed locations.
 
 ### 3. Zhangbei and surrounding grassland areas
-
-<Image suggestion: Open terrain in Zhangbei and the surrounding Bashang area>
 
 If hoping to organize longer-distance hiking activities, you can further study Zhangbei and the surrounding grassland areas.
 
@@ -495,69 +489,6 @@ We provide driver-included charter and outdoor pickup consultation for Zhangjiak
 - [Hiking start-point drop-off and end-point pickup service](/en/services/hiking-trailhead-pickup/)
 
 ---
-
-## Editorial and Publishing Notes
-
-### 1. Page Positioning
-
-This page is destination-type content for hiking in Zhangbei Grassland and mainly targets the following search intents:
-
-- Zhangbei Grassland hiking guide.
-- Zhangbei hiking routes.
-- Zhangbei Grassland outdoor activities.
-- Zhangbei hiking transport.
-- Zhangbei hiking charter and end-point pickup.
-
-The difference from the previous page is:
-
-The previous page introduces overall hiking transport planning for Zhangjiakou, while this page specifically discusses hiking route organization and transport issues in the Zhangbei Grassland environment.
-
-### 2. Page Differentiation Requirements
-
-Do not expand this article into a general grassland tourism guide.
-
-Focus on retaining the following content:
-
-- Transport differences between grassland hiking and mountain hiking.
-- Point A/B pickup for grassland hiking.
-- Grassland and land use management requirements.
-- Vehicle accessibility in grassland areas.
-- Equipment transport when combining hiking with camping and photography.
-
-### 3. Image Suggestions
-
-Recommended to prepare:
-
-1. Natural scenery of Zhangbei Grassland.
-2. Real environment along Grassland Sky Road.
-3. Scenes of grassland hiking teams walking.
-4. Grassland photography activity scenes.
-5. Outdoor equipment and vehicle loading scenes.
-
-Try to use real photographed images. Avoid mislabeling ordinary grassland stock images as specific hiking routes.
-
-### 4. Structured Data
-
-Recommended to use:
-
-- Article
-- WebPage
-- BreadcrumbList
-
-If the page contains genuinely displayed FAQs, FAQPage may be considered, but false questions and answers should not be added for the sake of structured data.
-
-### 5. Pre-Publication Verification
-
-Focus on verifying:
-
-- Specific activity areas and place names in Zhangbei.
-- Whether entry to grassland hiking routes is permitted.
-- Management requirements for grasslands, farmland, and protected areas.
-- Roads and pickup locations accessible to vehicles.
-- Local seasonal transport conditions.
-- The actual scope of services the website can provide.
-
-Special note: Do not interpret "a road exists on the map" as meaning vehicles can legally and safely pass. Do not describe all areas along Grassland Sky Road as open hiking areas.
 
 ## Scenario
 Example: Four people go to the same mountainous area for the weekend. Two want to hike a loop, and two want to wait at the end point for pickup. For the loop section, one vehicle can be shared for waiting; for a linear route, the end-point location, pickup time, and return method need to be listed separately. The destination is the same, but the route structure is different, so the transport plan is also different.

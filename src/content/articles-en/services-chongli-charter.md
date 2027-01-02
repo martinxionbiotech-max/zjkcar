@@ -528,7 +528,6 @@ Whether it's Beijing to Chongli, Zhangjiakou Station to the hotel, or transfers 
 
 ---
 
-
 ## Scenario
 Example: 6 people departing from Beijing, carrying 4 sets of ski equipment and two days' luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately; if chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting time, and return time need to be confirmed. Only by separating the number of people, equipment, start/end points, and waiting time before quoting can different plans be compared.
 
@@ -571,75 +570,3 @@ The following pages are used to verify official information before departure and
 
 ---
 
-## Editorial and Publishing Notes
-
-### SEO Settings
-
-- Page type: Commercial Service
-- SEO Title: Chongli Charter Services | Ski Resort Transfers, Hotel Transfers and Ski Equipment Transport
-- Meta Description: Looking for Chongli charter services? We provide Beijing-Chongli round trips, Zhangjiakou Station transfers, hotel and ski resort transfers, group ski team and ski equipment transport consultation, with support for one-way, round-trip and multi-day vehicle arrangements.
-
-### Page Positioning
-
-Differences between this page and existing pages:
-
-- `/routes/beijing-to-chongli-skiing/`: A guide to transport options and routes from Beijing to Chongli.
-- `/services/beijing-ski-charter/`: A commercial entry point for ski charters departing from Beijing.
-- `/services/chongli-charter/`: Local Chongli transfers, hotel and ski resort transfers, and regional transport services.
-
-Do not let the three pages reuse the same main content.
-
-### Page Above-the-Fold Suggestions
-
-Title: Chongli Charter Services
-
-Subtitle: Beijing round trips, Zhangjiakou Station transfers, hotel and ski resort transfers.
-
-Primary CTA: Inquire about charter quotes.
-
-Secondary CTA: Submit a ski itinerary.
-
-For the above-the-fold image, use real Chongli winter skiing and transport scenes, and avoid unrelated city car images.
-
-### Recommended Page Modules
-
-1. Service introduction.
-2. Service scenarios.
-3. Transfer areas.
-4. Service methods.
-5. Ski equipment transport notes.
-6. Passenger numbers and vehicle selection.
-7. Cost composition.
-8. Booking process.
-9. FAQ.
-10. Contact entry.
-
-### Structured Data
-
-- Service
-- BreadcrumbList
-
-If the website template uniformly uses Article for commercial service pages, it can also be handled according to the existing template specifications.
-
-Do not fabricate:
-
-- Vehicle brand and model.
-- Ski resort partnerships.
-- Fixed shuttle schedules.
-- Fixed pricing.
-- Customer reviews.
-- Vehicle count and inventory.
-- Driver qualifications or certifications.
-
-### Pre-Publication Verification
-
-- Whether local Chongli transfers can be provided.
-- Whether Beijing–Chongli round trips can be arranged.
-- Whether Zhangjiakou Station pickups can be arranged.
-- Whether transport between hotels and ski resorts can be provided.
-- Actual available vehicles and ski equipment loading space.
-- Winter road service restrictions.
-- Multi-day service capability.
-- Waiting and overtime fee rules.
-- Whether the contact form works properly.
-- Whether all internal links have been published.

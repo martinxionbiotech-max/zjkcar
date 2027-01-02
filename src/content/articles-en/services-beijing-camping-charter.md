@@ -532,20 +532,6 @@ Departing from Beijing for Zhangjiakou, Chongli, Grassland Sky Road, and other c
 
 ---
 
-## Editorial and Publishing Notes
-
-1. Before publishing, verify the actual service areas, available vehicles, equipment loading capacity, and multi-day service scope.
-2. Do not fabricate campsite partnerships, campsite access qualifications, or vehicle access permissions within campsites.
-3. Do not promise that vehicles can drive directly to tent setup areas without confirmation.
-4. Do not invent fixed quotes, vehicle models, luggage capacity, or specific driving times.
-5. Page CTAs should consistently point to the existing contact page or an actually available inquiry form.
-6. If the existing form supports it, add fields for departure point, campsite location, number of passengers, equipment quantity, itinerary days, and vehicle waiting requirements.
-7. If the form does not currently support these fields, do not claim that the website already provides automatic quotes or online booking.
-8. For images, use real scenes of camping equipment loading, tents, canopies, group departures, and campsite transport.
-9. Image alt text should accurately describe the actual scene, and keywords should not be mechanically repeated across all images.
-10. Follow the existing website's SEO, breadcrumb, and page structured data standards, and do not fabricate reviews, star ratings, or company qualifications.
-11. This page should establish internal links with the Beijing outdoor charter service and Grassland Sky Road travel pages to connect camping scenarios with regional destinations.
-
 ## Scenario
 Example: 6 people departing from Beijing with 4 sets of ski equipment and two days of luggage. If taking high-speed rail, the two segments of "station to hotel" and "hotel to ski resort" need to be calculated separately. If chartering a vehicle, the loading capacity of a 7-seat or 9-seat vehicle, driver waiting, and return time need to be confirmed. Before quoting, separate the number of people, equipment, start and end points, and waiting duration so different plans can be compared.
 
