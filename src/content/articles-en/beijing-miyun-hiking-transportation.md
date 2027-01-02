@@ -1,7 +1,7 @@
 ---
 {
   "title": "Beijing to Miyun Hiking Transport Guide",
-  "description": "Hiking from Beijing to Miyun? Compare public transportation, self-driving, and a chauffeured charter, and learn how to plan the trip.",
+  "description": "Hiking from Beijing to Miyun? Compare public transport, driving, and chauffeured cars, with trailhead access, reservoir-area rules, and the return journey.",
   "slug": "/guides/beijing-miyun-hiking-transportation/",
   "type": "destination-guide",
   "date": "2026-12-06",

@@ -1,6 +1,6 @@
 ---
 title: 坝上草原摄影交通怎么安排？
-description: 坝上草原摄影如何安排交通？本文介绍日出日落机位、摄影器材运输、多地点转场、住宿选择与包车等待。
+description: 坝上草原摄影如何安排交通？本文围绕日出日落机位、摄影器材运输、多地点转场、住宿选择与包车等待，说明天气变化下的行程调整。
 slug: /guides/bashang-photography-transportation/
 type: guide
 date: '2026-12-05'

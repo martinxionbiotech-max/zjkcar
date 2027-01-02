@@ -1,6 +1,6 @@
 ---
 title: "崇礼滑雪季节日历：开季、旺季与返程"
-description: "崇礼滑雪季节怎么安排？开季、旺季、雪况、节假日、交通和返程窗口的决策指南。"
+description: "崇礼滑雪季节怎么安排？本文按开季、旺季、节假日和雪况变化梳理不同时间窗口，并结合交通衔接与返程安排，帮助滑雪者选择合适的出行时段。"
 slug: /guides/chongli-ski-season-calendar/
 type: guide
 date: "2026-12-06"

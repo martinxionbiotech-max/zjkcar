@@ -1,7 +1,7 @@
 ---
 {
   "title": "Datong Transport Guide: Ancient City to Mount Heng",
-  "description": "Arrange transport around Datong, from the ancient city and Yungang Grottoes to the Hanging Temple and Mount Heng.",
+  "description": "Plan Datong transport from the ancient city and Yungang Grottoes to the Hanging Temple and Mount Heng, comparing day trips, two-day routes, and charters.",
   "slug": "/guides/datong-transportation/",
   "type": "guide",
   "date": "2026-12-06",

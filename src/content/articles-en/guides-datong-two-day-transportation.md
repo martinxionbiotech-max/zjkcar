@@ -1,7 +1,7 @@
 ---
 {
   "title": "Two Days in Datong: Transport and Route Options",
-  "description": "Plan transport for two days in Datong, comparing routes that combine the Yungang Grottoes, ancient city, Hanging Temple, and more.",
+  "description": "Plan two days in Datong, covering Yungang Grottoes, the ancient city, the Hanging Temple, and Mount Heng, with lodging, transfers, and return timing.",
   "slug": "/guides/datong-two-day-transportation/",
   "type": "guide",
   "date": "2026-12-06",

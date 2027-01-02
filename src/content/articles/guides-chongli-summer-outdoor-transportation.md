@@ -1,6 +1,6 @@
 ---
 title: "崇礼夏季户外交通：徒步、骑行与避暑"
-description: "崇礼夏季怎么安排交通？从北京到崇礼的徒步、山地骑行、避暑住宿、高铁接驳和多日用车说明。"
+description: "崇礼夏季怎么安排交通？本文围绕从北京出发的徒步、山地骑行和避暑住宿，说明高铁接驳、当地转场、多日用车选择以及不同行程的交通衔接。"
 slug: /guides/chongli-summer-outdoor-transportation/
 type: guide
 date: "2026-12-06"

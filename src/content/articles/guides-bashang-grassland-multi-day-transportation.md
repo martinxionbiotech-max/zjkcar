@@ -1,6 +1,6 @@
 ---
 title: 坝上草原多日交通怎么安排？住宿、转场与摄影路线
-description: 坝上草原多日行程如何安排交通？比较张北、沽源、丰宁的住宿与转场，说明摄影日出、司机住宿和返程规划。
+description: 坝上草原多日行程如何安排交通？从张北、沽源、丰宁的住宿与转场出发，说明如何统筹摄影日出、司机住宿、多日用车节奏和返程计划。
 slug: /guides/bashang-grassland-multi-day-transportation/
 type: guide
 date: '2026-12-05'

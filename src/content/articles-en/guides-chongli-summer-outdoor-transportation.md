@@ -1,7 +1,7 @@
 ---
 {
   "title": "Chongli Summer Outdoor Transport: Hiking, Cycling and",
-  "description": "How to arrange transport in Chongli in summer? Details on hiking, mountain biking, summer accommodation, high-speed rail connections and multi-day vehicle use",
+  "description": "How to arrange transport in Chongli in summer? Plan hiking, mountain biking, summer accommodation, high-speed rail connections, and multi-day vehicle use.",
   "slug": "/guides/chongli-summer-outdoor-transportation/",
   "type": "guide",
   "date": "2026-12-06",

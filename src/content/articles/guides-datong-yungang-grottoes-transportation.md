@@ -1,6 +1,6 @@
 ---
 title: 大同到云冈石窟怎么去？公交、自驾与包车交通
-description: 从大同市区到云冈石窟怎么安排交通？比较公交、出租车、自驾与带司机包车，并说明停车、参观时长和返程。
+description: 从大同市区到云冈石窟怎么安排交通？本文比较公交、出租车、自驾与带司机包车的耗时和便利性，并说明停车位置、参观时长、返程衔接及适合人群。
 slug: /guides/datong-yungang-grottoes-transportation/
 type: guide
 date: '2026-12-05'

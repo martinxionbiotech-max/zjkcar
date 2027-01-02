@@ -1,7 +1,7 @@
 ---
 {
   "title": "Beijing–Zhangjiakou–Datong Leisure Loop: Chartered Car and",
-  "description": "How to travel the Beijing–Zhangjiakou–Datong leisure loop? Multi-day routes, distances, and accommodation stops covering Chongli, Bashang, Datong Ancient City",
+  "description": "Plan a Beijing\u2013Zhangjiakou\u2013Datong leisure loop with multi-day routes, distances, and accommodation stops across Chongli, Bashang, and Datong Ancient City.",
   "slug": "/guides/beijing-zhangjiakou-datong-road-trip/",
   "type": "guide",
   "date": "2026-12-06",

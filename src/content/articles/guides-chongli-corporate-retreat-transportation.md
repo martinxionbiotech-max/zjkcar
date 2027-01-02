@@ -1,6 +1,6 @@
 ---
 title: "崇礼企业团建 / 奖励旅行商务包车：会议、滑雪与多日用车"
-description: "崇礼企业团建与奖励旅行包车：北京出发、会议酒店、滑雪装备、雪场接驳、多日司机与冬季道路确认。"
+description: "崇礼企业团建与奖励旅行如何安排包车？本文从北京出发，梳理会议酒店、滑雪装备、雪场接驳、多日司机安排和冬季道路确认，兼顾会议与滑雪日程。"
 slug: /guides/chongli-corporate-retreat-transportation/
 type: guide
 date: "2026-12-06"

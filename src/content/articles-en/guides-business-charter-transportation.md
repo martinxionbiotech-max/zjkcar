@@ -1,6 +1,6 @@
 ---
 title: "Business Charter in Beijing, Zhangjiakou and Datong"
-description: "Business charter for corporate travel in Beijing, Zhangjiakou and Datong: airport and rail transfers, multi-stop client visits, meetings, multi-day trips and invoicing."
+description: "Business charter for travel in Beijing, Zhangjiakou and Datong: airport and rail transfers, client visits, meetings, multi-day trips and invoicing details."
 slug: /guides/business-charter-transportation/
 type: guide
 date: "2026-12-06"

@@ -1,6 +1,6 @@
 ---
 title: "北京长城徒步交通：入口、停车与合法路线"
-description: "北京长城徒步交通怎么安排？慕田峪、金山岭、古北口等合法入口的停车、接驳、返程与限制区域说明。"
+description: "北京长城徒步交通怎么安排？先核实慕田峪、金山岭、古北口等合法入口，再了解停车、接驳以及穿越路线的返程，并明确未开放与限制区域的通行边界。"
 slug: /guides/beijing-great-wall-hiking-transportation/
 type: guide
 date: "2026-12-06"

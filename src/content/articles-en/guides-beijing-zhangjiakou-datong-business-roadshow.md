@@ -1,6 +1,6 @@
 ---
 title: "Beijing–Zhangjiakou–Datong Business Roadshow Transport"
-description: "Multi-city business roadshow transport across Beijing, Zhangjiakou and Datong: continuous vehicles, client visits, hotel changes, materials and driver planning."
+description: "Multi-city roadshow transport across Beijing, Zhangjiakou and Datong: continuous vehicles, client visits, hotel changes, materials and driver planning."
 slug: /guides/beijing-zhangjiakou-datong-business-roadshow/
 type: guide
 date: "2026-12-06"

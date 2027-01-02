@@ -1,6 +1,6 @@
 ---
 title: "北京—张家口—大同休闲环线：包车与自驾"
-description: "北京、张家口、大同休闲环线怎么走？崇礼、坝上、大同古城与云冈的多日路线、公里数和住宿节点。"
+description: "北京、张家口、大同休闲环线怎么走？本文比较两个行进方向，梳理崇礼、坝上、大同古城与云冈的四至五天路线、公里数、住宿节点和交通方式。"
 slug: /guides/beijing-zhangjiakou-datong-road-trip/
 type: guide
 date: "2026-12-06"

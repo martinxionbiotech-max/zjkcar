@@ -1,6 +1,6 @@
 ---
 title: 大同古城交通怎么安排？
-description: 大同古城怎么去、怎么逛、怎么接驳云冈石窟和悬空寺？本文介绍古城步行范围、停车、住宿位置与周边交通。
+description: 大同古城怎么去、怎么逛、怎么接驳云冈石窟和悬空寺？本文介绍古城步行范围、停车与住宿位置，并梳理从市区前往周边景点的交通方式和衔接建议。
 slug: /guides/datong-ancient-city-transportation/
 type: guide
 date: '2026-12-05'

@@ -1,6 +1,6 @@
 ---
 title: "北京海淀徒步怎么安排交通？凤凰岭、阳台山与西山方向"
-description: "北京海淀西部山区徒步交通：凤凰岭、阳台山和西山方向的公共交通、自驾停车、入口接驳和返程安排。"
+description: "北京海淀西部山区徒步怎么安排交通？围绕凤凰岭、阳台山和西山方向，梳理公共交通、自驾停车、景区与村道入口接驳，以及线性路线终点接应和返程。"
 slug: "/guides/beijing-haidian-hiking-transportation/"
 type: destination-guide
 date: "2026-12-06"

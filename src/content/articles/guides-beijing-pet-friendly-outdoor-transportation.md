@@ -1,6 +1,6 @@
 ---
 title: "北京带宠物户外交通：路线、住宿与乘车准备"
-description: "北京带宠物户外怎么安排？宠物友好路线、民宿与营地、车内固定、晕车、高温和清洁要求。"
+description: "北京带宠物户外交通怎么安排？先确认宠物友好路线、民宿与营地，再处理好车内固定、通风饮水、晕车、高温避让与清洁等乘车细节。"
 slug: /guides/beijing-pet-friendly-outdoor-transportation/
 type: guide
 date: "2026-12-06"

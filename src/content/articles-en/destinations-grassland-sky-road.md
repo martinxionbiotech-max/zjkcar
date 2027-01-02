@@ -1,7 +1,7 @@
 ---
 {
   "title": "Grassland Sky Road Travel and Transport Guide",
-  "description": "Plan a trip to Grassland Sky Road with route selection, start and end point arrangements, seasons and weather, parking, and more.",
+  "description": "Plan a trip to Grassland Sky Road covering route selection, start and end points, seasonal weather, parking, stops, hiking options, and return transport.",
   "slug": "/destinations/grassland-sky-road/",
   "type": "destination",
   "date": "2026-12-06",

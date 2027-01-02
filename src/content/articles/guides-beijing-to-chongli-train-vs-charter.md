@@ -1,6 +1,6 @@
 ---
 title: 北京到崇礼：高铁还是包车？
-description: 北京到崇礼滑雪，高铁和包车怎么选？比较时间、雪具、酒店接驳、人数和返程成本，给出不同场景的选择建议。
+description: 北京到崇礼滑雪，高铁和包车怎么选？从人数、雪具、酒店接驳、返程窗口和成本出发比较两种方式，并针对一日往返、两日以上及单程组合给出建议。
 slug: /guides/beijing-to-chongli-train-vs-charter/
 type: guide
 date: '2026-12-05'

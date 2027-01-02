@@ -1,6 +1,6 @@
 ---
 title: "北京周边过夜徒步交通：露营、民宿与两日穿越"
-description: "北京周边过夜徒步交通怎么安排？露营、民宿、两日穿越的起点、终点、装备运输、停车和返程。"
+description: "北京周边过夜徒步交通怎么安排？本文针对露营、民宿住宿和两日穿越，说明起点与营地接驳、装备运输、停车位置、车辆安排和返程时间。"
 slug: /guides/beijing-overnight-hiking-transportation/
 type: guide
 date: "2026-12-06"

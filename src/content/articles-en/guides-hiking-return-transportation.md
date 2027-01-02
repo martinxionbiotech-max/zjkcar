@@ -1,7 +1,7 @@
 ---
 {
   "title": "Getting Back After a Hike: Return Transport",
-  "description": "Plan your return after hiking around Beijing, covering mountain buses, delays, group pickup, and pickup at different points.",
+  "description": "Plan your return after hiking around Beijing, covering mountain buses, delays, chauffeured cars, group pickup, and transfers from different endpoints.",
   "slug": "/guides/hiking-trip-return-transportation/",
   "type": "scenario",
   "date": "2026-12-06",

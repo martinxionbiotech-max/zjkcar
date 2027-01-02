@@ -1,7 +1,7 @@
 ---
 {
   "title": "Datong Ancient City: Getting There and Around",
-  "description": "How to reach Datong Ancient City, get around it, and connect to the Yungang Grottoes and the Hanging Temple.",
+  "description": "How to reach Datong Ancient City, get around on foot, find parking and lodging, and connect to the Yungang Grottoes and the nearby Hanging Temple.",
   "slug": "/guides/datong-ancient-city-transportation/",
   "type": "guide",
   "date": "2026-12-06",

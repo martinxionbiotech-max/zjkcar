@@ -1,7 +1,7 @@
 ---
 {
   "title": "Datong One-Day Trip: Transport and Route Planning",
-  "description": "Plan a one-day Datong trip with site locations, transport options, route combinations, and time planning.",
+  "description": "Plan a one-day Datong trip with routes to Datong Ancient City, Yungang Grottoes, the Hanging Temple, and Mount Heng, plus transport options and timing.",
   "slug": "/guides/datong-one-day-trip-transportation/",
   "type": "guide",
   "date": "2026-12-06",

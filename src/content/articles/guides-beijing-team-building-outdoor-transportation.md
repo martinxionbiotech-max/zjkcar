@@ -1,6 +1,6 @@
 ---
 title: "北京周边团建户外交通怎么安排？"
-description: "公司团建去北京周边户外，车辆怎么安排？从集合、多车协调、物资运输、返程点名和活动转场说明团队交通结构。"
+description: "公司团建去北京周边户外，车辆怎么安排？从团队分组、集合出发、多车协调、物资运输、活动转场，到返程点名和车长分工，梳理完整交通结构。"
 slug: "/guides/beijing-team-building-outdoor-transportation/"
 type: guide
 date: "2026-12-06"

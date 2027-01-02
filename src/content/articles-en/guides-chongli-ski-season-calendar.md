@@ -1,7 +1,7 @@
 ---
 {
   "title": "Chongli Ski Season Calendar: Opening, Peak Season, and",
-  "description": "How to plan your Chongli ski season? A decision guide covering opening dates, peak season, snow conditions, holidays, transportation, and return travel windows.",
+  "description": "How to plan your Chongli ski season? A practical guide to opening dates, peak season, snow conditions, holidays, transport, and return windows.",
   "slug": "/guides/chongli-ski-season-calendar/",
   "type": "guide",
   "date": "2026-12-06",

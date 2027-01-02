@@ -1,7 +1,7 @@
 ---
 {
   "title": "Datong to the Hanging Temple Transport Options",
-  "description": "Compare public transportation, self-driving, and chauffeured car options for getting from Datong to the Hanging Temple.",
+  "description": "Compare public transport, self-driving, and chauffeured cars from Datong to the Hanging Temple in Hunyuan, with options to combine it with Mount Heng.",
   "slug": "/routes/datong-to-xuankong-temple/",
   "type": "route",
   "date": "2026-12-06",

@@ -1,6 +1,6 @@
 ---
 title: "北京周边家庭户外交通怎么安排？"
-description: "带孩子、老人或婴儿车去北京周边户外，交通怎么安排？从少换乘、装备、休息节奏和安全座椅说明家庭出行的决策结构。"
+description: "带孩子、老人或婴儿车去北京周边户外，交通怎么安排？本文从少换乘、装备携带、休息节奏与安全座椅等环节，梳理家庭出行的安排思路。"
 slug: "/guides/beijing-family-outdoor-transportation/"
 type: guide
 date: "2026-12-06"

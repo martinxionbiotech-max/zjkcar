@@ -1,6 +1,6 @@
 ---
 title: "Beijing Business Charter for Airports and Meetings"
-description: "Business charter in Beijing for airport and rail transfers, client visits, meetings and multi-day corporate travel. Confirm vehicle, waiting, parking and invoicing."
+description: "Business charter in Beijing for airport and rail transfers, client visits, meetings and multi-day trips. Confirm vehicle, waiting, parking and invoices."
 slug: /services/beijing-business-charter/
 type: service
 date: "2026-12-06"

@@ -1,6 +1,6 @@
 ---
 title: "Datong Business Charter and Client Visits"
-description: "Datong business charter for station and airport pickups, client visits, meetings and Yungang or Hunyuan add-ons. Confirm multi-stop timing, parking and invoicing."
+description: "Datong business charter for station and airport pickups, client visits, meetings and Yungang or Hunyuan add-ons. Confirm timing, parking and billing."
 slug: /services/datong-business-charter/
 type: service
 date: "2026-12-06"

@@ -1,6 +1,6 @@
 ---
 title: "北京周边日出摄影交通怎么安排？"
-description: "北京周边日出摄影交通：凌晨出发、机位停车、摄影器材运输、等待和返程安排，适合风光摄影与户外摄影团队。"
+description: "北京周边日出摄影如何安排交通？本文按光线倒推凌晨出发时间，并说明机位停车、摄影器材运输、现场等待、多机位转场与返程路线。"
 slug: "/guides/beijing-photography-sunrise-transportation/"
 type: guide
 date: "2026-12-06"

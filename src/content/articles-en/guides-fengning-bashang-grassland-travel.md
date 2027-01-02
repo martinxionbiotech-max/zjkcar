@@ -1,7 +1,7 @@
 ---
 {
   "title": "Fengning Bashang Grassland: Travel from Beijing",
-  "description": "A transport guide to Fengning Bashang Grassland, covering options from Beijing, grassland hiking, and photography.",
+  "description": "A transport guide to Fengning Bashang Grassland, covering Beijing departures, grassland hiking, photography, multi-stop touring, and multi-day charters.",
   "slug": "/guides/fengning-bashang-grassland-travel/",
   "type": "destination-guide",
   "date": "2026-12-06",

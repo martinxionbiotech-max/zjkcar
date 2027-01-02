@@ -1,6 +1,6 @@
 ---
 title: "北京会议 / 展会商务包车：多批次抵达、物料与返程"
-description: "北京会议、展会和年会商务包车：多批次抵达、酒店与场馆接驳、物料运输、统一联系人、返程分批和开票确认。"
+description: "北京会议、展会和年会商务包车如何安排？从多批次抵达、酒店与场馆接驳、物料运输，到统一联系人、车辆调度、分批返程和开票确认依次梳理。"
 slug: /guides/beijing-corporate-event-transportation/
 type: guide
 date: "2026-12-06"

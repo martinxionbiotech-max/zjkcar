@@ -1,6 +1,6 @@
 ---
 title: "北京周边冬季徒步交通怎么安排？"
-description: "北京周边冬季徒步的交通安排：日照短、路面结冰、装备多和撤退困难，如何确认入口、终点接应和返程窗口。"
+description: "北京周边冬季徒步怎么安排交通？围绕日照短、路面结冰、装备较多和撤退困难等问题，说明入口与停车确认、车型选择、终点接应和返程窗口。"
 slug: "/guides/beijing-winter-hiking-transportation/"
 type: guide
 date: "2026-12-06"

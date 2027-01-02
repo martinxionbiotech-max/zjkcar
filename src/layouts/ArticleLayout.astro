@@ -112,6 +112,13 @@ const schemas = [articleLd, breadcrumb, ...(faqLd ? [faqLd] : []), ...(serviceLd
         <span class="article-type">{label}</span>
         <h1 class="article-title">{title}</h1>
         <p class="article-lead">{description}</p>
+        <p class="article-meta">
+          {date
+            ? (isEn
+              ? `By the ZJK Outdoor Transit editorial team · Published ${date}`
+              : `由 ZJK Outdoor Transit 编辑组整理 · 发布 ${date}`)
+            : (isEn ? "By the ZJK Outdoor Transit editorial team" : "由 ZJK Outdoor Transit 编辑组整理")}
+        </p>
       </header>
 
       <div class="article-grid">

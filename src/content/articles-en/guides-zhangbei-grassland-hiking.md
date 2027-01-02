@@ -1,7 +1,7 @@
 ---
 {
   "title": "Zhangbei Grassland Hiking Guide: Routes and Logistics",
-  "description": "Plan a Zhangbei Grassland hike with guidance on route selection, trailhead locations, and endpoint pickup for linear routes.",
+  "description": "Plan a Zhangbei Grassland hike with guidance on route selection, trailhead locations, camping gear transport, and endpoint pickup on through-hikes.",
   "slug": "/guides/zhangbei-grassland-hiking/",
   "type": "destination-guide",
   "date": "2026-12-06",

@@ -1,7 +1,7 @@
 ---
 {
   "title": "Winter Hiking Near Beijing: Transport Planning",
-  "description": "Plan transport for winter hiking around Beijing, accounting for short daylight, icy roads, heavy gear, and hard-to-confirm trailheads.",
+  "description": "Plan transport for winter hiking around Beijing, accounting for short daylight, icy roads, heavy gear, trailhead checks, and a reliable return pickup.",
   "slug": "/guides/beijing-winter-hiking-transportation/",
   "type": "guide",
   "date": "2026-12-06",

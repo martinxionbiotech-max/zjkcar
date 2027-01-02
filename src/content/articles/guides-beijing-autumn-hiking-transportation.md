@@ -1,6 +1,6 @@
 ---
 title: "北京秋季徒步交通：红叶、山区入口与返程"
-description: "北京秋季徒步交通怎么安排？香山、坡峰岭、喇叭沟门、延庆和门头沟方向的红叶季节拥堵、停车、接驳与返程。"
+description: "北京秋季徒步交通怎么安排？围绕香山、坡峰岭、喇叭沟门、延庆和门头沟等红叶方向，分析拥堵、停车、入口接驳，并说明出发时间与穿越后的返程衔接。"
 slug: /guides/beijing-autumn-hiking-transportation/
 type: guide
 date: "2026-12-06"

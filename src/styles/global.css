@@ -154,6 +154,7 @@ p { margin: 0 0 1.15rem; }
 .article-type { font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; color: var(--trail); text-transform: uppercase; }
 .article-title { font-size: clamp(2.2rem, 4.6vw, 3.8rem); margin: .7rem 0 1rem; }
 .article-lead { color: var(--muted); font-size: 1.06rem; max-width: 780px; }
+.article-meta { margin-top: .9rem; color: var(--muted); font-family: var(--mono); font-size: .72rem; letter-spacing: .04em; }
 .article-grid { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 5rem; align-items: start; }
 .prose { max-width: 760px; font-size: 1.02rem; }
 .prose h2 { font-size: 2rem; margin-top: 2.8rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); }

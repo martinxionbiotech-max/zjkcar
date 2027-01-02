@@ -1,6 +1,6 @@
 ---
 title: "Beijing Corporate Event and Meeting Transport"
-description: "Beijing corporate event transport for conferences, exhibitions and annual meetings: arrival batches, hotel and venue transfers, materials and return dispatch."
+description: "Beijing corporate event transport for conferences, exhibitions and meetings: arrival batches, hotel and venue transfers, materials and return dispatch."
 slug: /guides/beijing-corporate-event-transportation/
 type: guide
 date: "2026-12-06"

@@ -1,6 +1,6 @@
 ---
 title: 户外装备运输清单：雪具、露营、自行车与摄影器材
-description: 户外包车如何确认装备空间？雪具、露营装备、自行车和摄影器材的运输清单、车型选择与装载注意事项。
+description: 户外包车如何确认装备空间？本文围绕雪具、露营装备、自行车和摄影器材，梳理运输清单、车型选择、装载方式及出发前需要确认的事项。
 slug: /guides/outdoor-gear-transport-checklist/
 type: guide
 date: '2026-12-05'

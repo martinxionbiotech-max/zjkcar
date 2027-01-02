@@ -1,6 +1,6 @@
 ---
 title: 北京到平谷徒步怎么安排交通？山区入口、接应与返程
-description: 北京到平谷徒步的交通规划：山区入口、公共交通末端接驳、线性路线终点接应、停车和返程安排。
+description: 北京到平谷徒步怎么安排交通？根据环线、原路往返或线性穿越，确认山区入口、公共交通末端接驳、自驾停车、终点接应和当天返程方式。
 slug: /guides/beijing-pinggu-hiking-transportation/
 type: destination-guide
 date: '2026-12-05'

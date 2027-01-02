@@ -1,6 +1,6 @@
 ---
 title: 崇礼雪具租赁与运输怎么安排？
-description: 去崇礼滑雪，雪具是租还是带？本文比较雪具租赁、运输、车辆装载和酒店存放，帮助家庭与团队安排滑雪交通。
+description: 去崇礼滑雪，雪具是租还是带？本文比较自带、当地租赁与混合方案，围绕高铁出行、车辆装载、酒店存放和租赁耗时，帮助家庭与团队安排滑雪交通。
 slug: /guides/chongli-ski-gear-rental-and-transport/
 type: guide
 date: '2026-12-05'

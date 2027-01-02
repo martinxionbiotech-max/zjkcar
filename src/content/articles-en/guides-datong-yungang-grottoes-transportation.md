@@ -1,7 +1,7 @@
 ---
 {
   "title": "Datong to Yungang Grottoes: Bus, Taxi, or Car",
-  "description": "Compare public buses, taxis, self-driving, and chauffeured cars from central Datong to the Yungang Grottoes.",
+  "description": "Compare public buses, taxis, self-driving, and chauffeured cars from Datong to the Yungang Grottoes, with parking, visit time, and return logistics.",
   "slug": "/guides/datong-yungang-grottoes-transportation/",
   "type": "guide",
   "date": "2026-12-06",

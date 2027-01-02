@@ -1,6 +1,6 @@
 ---
 title: "北京越野跑包车支持：起点、补给与终点接应"
-description: "北京越野跑活动包车：起点送达、补给点转运、终点接应、团队多车和返程安排。"
+description: "北京越野跑活动包车支持如何安排？本文结合跑团与赛事需求，介绍起点送达、补给点物资转运、终点接应、多车团队协作及赛后返程接送服务。"
 slug: /services/beijing-trail-running-support/
 type: service
 date: "2026-12-06"

@@ -1,7 +1,7 @@
 ---
 {
   "title": "Chongli Ski Gear: Rent or Bring Your Own?",
-  "description": "Skiing in Chongli? Compare renting versus bringing your own gear, plus transport, vehicle loading, and hotel storage.",
+  "description": "Skiing in Chongli? Compare renting locally, bringing your own gear, or a mix, plus high-speed rail, vehicle loading, hotel storage, and group transport.",
   "slug": "/guides/chongli-ski-gear-rental-and-transport/",
   "type": "guide",
   "date": "2026-12-06",

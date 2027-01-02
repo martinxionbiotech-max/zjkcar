@@ -1,7 +1,7 @@
 ---
 {
   "title": "Chongli Hotels to Ski Resorts: Getting There",
-  "description": "After checking into a Chongli hotel, reach Thaiwoo, Wanlong, and Genting by hotel shuttle, taxi, or ride-hailing.",
+  "description": "After checking into a Chongli hotel, compare shuttles, taxis, ride-hailing, and chauffeured cars for Thaiwoo, Wanlong, and Genting ski trips with gear.",
   "slug": "/guides/chongli-hotel-to-ski-resorts/",
   "type": "guide",
   "date": "2026-12-06",

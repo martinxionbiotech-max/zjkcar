@@ -1,7 +1,7 @@
 ---
 {
   "title": "Beijing Autumn Hiking Transport: Red Leaves, Mountain",
-  "description": "How to arrange transport for autumn hiking in Beijing? Congestion, parking, shuttles, and return trips during red-leaf season in the directions of Xiangshan",
+  "description": "Plan autumn hiking transport in Beijing around red-leaf season traffic, parking, shuttles, and return trips toward Xiangshan and nearby hills.",
   "slug": "/guides/beijing-autumn-hiking-transportation/",
   "type": "guide",
   "date": "2026-12-06",

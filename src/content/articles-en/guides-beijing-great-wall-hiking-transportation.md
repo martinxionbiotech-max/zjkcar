@@ -1,7 +1,7 @@
 ---
 {
   "title": "Beijing Great Wall Hiking Transportation: Entrances",
-  "description": "How to arrange transportation for Great Wall hiking in Beijing? Parking, shuttles, return trips, and restricted area information for legal entrances such as",
+  "description": "How to arrange transport for Great Wall hiking in Beijing: check legal entrances, plan parking, shuttles, and return trips, and avoid restricted areas.",
   "slug": "/guides/beijing-great-wall-hiking-transportation/",
   "type": "guide",
   "date": "2026-12-06",

@@ -1,6 +1,6 @@
 ---
 title: 坝上草原交通全指南：张北、沽源、丰宁与草原天路怎么走
-description: 坝上草原从北京怎么走？比较张北、沽源、丰宁和草原天路的入口、行车距离、住宿结构与多日交通安排。
+description: 坝上草原从北京怎么走？比较张北、沽源、丰宁和草原天路的入口、行车距离、住宿结构与多日交通安排，并兼顾季节道路变化和摄影时间。
 slug: /guides/bashang-grassland-transportation/
 type: guide
 date: '2026-12-05'

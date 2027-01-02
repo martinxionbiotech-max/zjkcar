@@ -1,6 +1,6 @@
 ---
 title: 北京顺义通州户外活动怎么安排交通？
-description: 顺义、通州周边露营、骑行、亲子户外和团队活动如何安排交通？比较自驾、公共交通与带司机包车的适用场景。
+description: 顺义、通州周边露营、骑行、亲子户外和团队活动如何安排交通？本文对比自驾、公共交通与带司机包车，结合集合点、装备运输和夜间返程，比较三种方式的适用性。
 slug: /guides/beijing-shunyi-tongzhou-outdoor-transportation/
 type: guide
 date: '2026-12-05'

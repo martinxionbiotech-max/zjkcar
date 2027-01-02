@@ -1,6 +1,6 @@
 ---
 title: "北京—张家口—大同商务路演包车：多城连续用车"
-description: "北京、张家口、大同三城商务路演包车：连续用车、会议与客户拜访、酒店转场、物料运输和多日司机安排。"
+description: "北京、张家口、大同三城商务路演包车怎么安排？本文梳理路线顺序、连续用车、会议与客户拜访、酒店转场、物料运输、司机休息和跨城衔接。"
 slug: /guides/beijing-zhangjiakou-datong-business-roadshow/
 type: guide
 date: "2026-12-06"

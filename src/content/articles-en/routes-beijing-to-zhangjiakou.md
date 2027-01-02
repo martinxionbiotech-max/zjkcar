@@ -1,7 +1,7 @@
 ---
 {
   "title": "Beijing to Zhangjiakou Charter Car Guide",
-  "description": "Compare high-speed rail, self-driving, and charter car with driver options for traveling from Beijing to Zhangjiakou.",
+  "description": "Compare high-speed rail, self-driving, and chauffeured charters from Beijing to Zhangjiakou, with station pickups and side trips to Chongli and Bashang.",
   "slug": "/routes/beijing-to-zhangjiakou/",
   "type": "route",
   "date": "2026-12-06",

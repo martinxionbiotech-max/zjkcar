@@ -1,6 +1,6 @@
 ---
 title: "Chongli Corporate Retreat and Ski Incentive Transport"
-description: "Chongli corporate retreat transport from Beijing: meeting hotels, ski gear, resort transfers, multi-day drivers and winter road checks."
+description: "Chongli corporate retreat transport from Beijing: meeting hotels, ski gear, resort transfers, shared schedules, multi-day drivers and winter road planning."
 slug: /guides/chongli-corporate-retreat-transportation/
 type: guide
 date: "2026-12-06"

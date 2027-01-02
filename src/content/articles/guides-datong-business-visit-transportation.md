@@ -1,6 +1,6 @@
 ---
 title: "大同客户访问商务包车：云冈、古城与浑源两日安排"
-description: "大同客户访问商务包车：高铁站、云冈机场、古城酒店、云冈石窟与浑源方向的两日接送和行程节奏。"
+description: "大同客户访问商务包车如何安排？本文覆盖大同南站、云冈机场、古城酒店、客户拜访、云冈石窟与浑源方向，梳理两日接送、行程节奏和多点用车。"
 slug: /guides/datong-business-visit-transportation/
 type: guide
 date: "2026-12-06"

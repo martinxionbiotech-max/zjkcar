@@ -1,7 +1,7 @@
 ---
 {
   "title": "Getting Between Chongli Ski Resorts",
-  "description": "Compare hotel shuttles, self-driving, taxis, and chauffeured cars for transfers between Chongli's ski resorts.",
+  "description": "Compare hotel shuttles, self-driving, taxis, and chauffeured cars for transfers between Chongli ski resorts, hotels, and rail stations, including ski gear.",
   "slug": "/guides/chongli-ski-resort-transfer/",
   "type": "guide",
   "date": "2026-12-06",

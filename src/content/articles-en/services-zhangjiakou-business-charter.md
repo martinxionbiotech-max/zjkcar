@@ -1,6 +1,6 @@
 ---
 title: "Zhangjiakou and Chongli Business Charter"
-description: "Business charter from Beijing to Zhangjiakou and Chongli: station pickups, meetings, corporate retreats, ski incentives, multi-day vehicles and winter road checks."
+description: "Business charter from Beijing to Zhangjiakou and Chongli: station pickups, meetings, retreats, ski incentives, multi-day vehicles and winter road checks."
 slug: /services/zhangjiakou-business-charter/
 type: service
 date: "2026-12-06"
